@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="capturia-manual-version" content="2026-12-01">
+<meta name="capturia-manual-version" content="2026-12-03">
 <title>Capturia user guide</title>
 <link rel="icon" href="/assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -133,6 +133,7 @@
   ol { margin: 6px 0; padding-inline-start: 22px; }
   .tabla-scroll { overflow-x:auto; }
   [dir="rtl"] th, [dir="rtl"] td { text-align: right; }
+  .solo-pro[hidden] { display: none !important; }
 </style>
 <style>/* barra-capturia */
 .cw-barra{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:12px;padding:8px 16px;background:#0b2f40;color:#f7f1e1;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
@@ -149,7 +150,7 @@
 
 <header>
   <h1>🎣 Capturia user guide</h1>
-  <p>Updated on 22 November 2026</p>
+  <p>Updated on 3 December 2026</p>
   <nav class="idiomas"><a href="es.html" hreflang="es">Español</a> <a href="en.html" hreflang="en" class="activo">English</a> <a href="fr.html" hreflang="fr">Français</a> <a href="it.html" hreflang="it">Italiano</a> <a href="pt.html" hreflang="pt">Português</a> <a href="de.html" hreflang="de">Deutsch</a> <a href="ar.html" hreflang="ar">العربية</a></nav>
 </header>
 
@@ -157,329 +158,363 @@
      (con copia guardada para leerlo sin conexión). Generado a partir del manual en Claude Docs. -->
 <main id="contenido-manual">
 <div class="tarjeta">
-    <h2 id="indice">Contents</h2>
-    <ul class="indice">
-      <li><a href="#welcome">Welcome</a></li>
-      <li><a href="#getting-started">Getting started</a></li>
-      <li><a href="#getting-around-the-app">Getting around the app</a></li>
-      <li><a href="#spots">Spots</a></li>
-      <li><a href="#my-profile">My profile</a></li>
-      <li><a href="#catches">Catches</a></li>
-      <li><a href="#blanks-and-big-bites">Blanks and big bites</a></li>
-      <li><a href="#calendar">Calendar</a></li>
-      <li><a href="#species">Species</a></li>
-      <li><a href="#que-pez-es">What fish is it?</a></li>
-      <li><a href="#estadisticas">Advanced statistics</a></li>
-      <li><a href="#capturas-publicas">Public catches</a></li>
-      <li><a href="#planificando">Forecast, weather and tides</a></li>
-      <li><a href="#alertas">Alerts</a></li>
-      <li><a href="#aprendiendo">Knots and guides</a></li>
-      <li><a href="#equipment">Equipment</a></li>
-      <li><a href="#mis-documentos">My documents</a></li>
-      <li><a href="#my-annotations">My annotations</a></li>
-      <li><a href="#buddies">Buddies</a></li>
-      <li><a href="#plans">Plans</a></li>
-      <li><a href="#settings">Settings</a></li>
-      <li><a href="#about-capturia">About Capturia</a></li>
-      <li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
-    </ul>
-  </div>
-
-  <div class="tarjeta">
-    <h2 id="welcome">Welcome</h2>
-    <p>Capturia is your digital fishing log: record your fishing spots, your catches (with photos, weight and the day's conditions) and also those days when nothing bit. Everything is stored on your phone and, if you like, backed up to the cloud. Over time it becomes your own fishing history: which species bites best at which spot, with which tide, with which wind.</p>
-    <p>This guide grows little by little as the app grows.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="getting-started">Getting started</h2>
-    <ol>
-      <li>When you open the app you choose the language (your phone's is suggested; you can change it later in Settings) and whether you <strong>already have an account</strong> or <strong>are new</strong>. If you already have an account, you sign in with <strong>Continue with Google</strong> or with your email and go straight to Home.</li>
-      <li>If you are new, pick your <strong>fishing area</strong> by hand (continent, country and, in Spain, region), where you usually fish and the look of the app (light or dark, which you can change whenever you like in Settings).</li>
-      <li>Choose your <strong>angler type</strong>: shore, river, boat or spearfishing. The catch form adapts to the way you fish (see My profile).</li>
-      <li>Choose your <strong>username</strong>: the app checks right away whether it is free. Once set, it can no longer be changed. On the same screen you enter your country and city and whether you want other anglers to find you. Then you create your account with Google or with your email.</li>
-      <li>Your catalogue starts with five species already loaded: Gilthead bream, Sea bass, Squid, Octopus and Salmon.</li>
-      <li>You start on the Free plan. Your plan is in the avatar menu &gt; Subscription and plan.</li>
-    </ol>
-  </div>
-  <div class="tarjeta">
-    <h2 id="getting-around-the-app">Getting around the app</h2>
-    <ul>
-      <li><strong>Home</strong>: at the top, today's forecast for your main spot and the <strong>Learn how to use Capturia</strong> and <strong>What fish is it?</strong> buttons (hide them in Settings &gt; Top buttons). Below, a grid of shortcuts to what you use most; the ones your plan doesn't include show a padlock. With Premium you can choose which shortcuts you see and in what order: press and hold one, or go to Settings &gt; Home screen layout.</li>
-      <li><strong>Bottom bar</strong>, with five buttons. Four of them open a drop-down with their options (tap one to go to it; those with ⌄ expand) and the one in the middle, with the Capturia logo, opens a fan with quick actions. To close, tap outside or the same button. The tab for the screen you're on stays highlighted.
+<h2 id="indice">Contents</h2>
+<ul class="indice">
+<li><a href="#welcome">Welcome</a></li>
+<li><a href="#getting-started">Getting started</a></li>
+<li><a href="#getting-around-the-app">Getting around the app</a></li>
+<li><a href="#spots">Spots</a></li>
+<li><a href="#my-profile">My profile</a></li>
+<li><a href="#catches">Catches</a></li>
+<li><a href="#blanks-and-big-bites">Blanks and big bites</a></li>
+<li><a href="#calendar">Calendar</a></li>
+<li><a href="#species">Species</a></li>
+<li><a href="#que-pez-es">What fish is it?</a></li>
+<li><a href="#estadisticas">Advanced statistics</a></li>
+<li><a href="#capturas-publicas">Public catches</a></li>
+<li><a href="#planificando">Forecast, weather and tides</a></li>
+<li><a href="#alertas">Alerts</a></li>
+<li><a href="#jornada">Fishing day</a></li>
+<li><a href="#aprendiendo">Knots and guides</a></li>
+<li><a href="#equipment">Equipment</a></li>
+<li><a href="#mis-documentos">My documents</a></li>
+<li><a href="#my-annotations">My annotations</a></li>
+<li><a href="#buddies">Buddies</a></li>
+<li><a href="#profesionales">Professionals</a></li><li class="solo-pro" hidden=""><a href="#mi-ficha-profesional">🔧 Your professional profile</a></li>
+<li><a href="#plans">Plans</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#about-capturia">About Capturia</a></li>
+<li><a href="#frequently-asked-questions">Frequently asked questions</a></li>
+</ul>
+</div>
+<div class="tarjeta">
+<h2 id="welcome">Welcome</h2>
+<p>Capturia is your digital fishing log: record your fishing spots, your catches (with photos, weight and the day's conditions) and also those days when nothing bit. Everything is stored on your phone and, if you like, backed up to the cloud. Over time it becomes your own fishing history: which species bites best at which spot, with which tide, with which wind.</p>
+<p>This guide grows little by little as the app grows.</p>
+</div>
+<div class="tarjeta">
+<h2 id="getting-started">Getting started</h2>
+<ol>
+<li>When you open the app you choose the language (your phone's is suggested; you can change it later in Settings) and whether you <strong>already have an account</strong> or <strong>are new</strong>. If you already have an account, you sign in with <strong>Continue with Google</strong> or with your email and go straight to Home.</li>
+<li>If you are new, pick your <strong>fishing area</strong> by hand (continent, country and, in Spain, region), where you usually fish and the look of the app (light or dark, which you can change whenever you like in Settings).</li>
+<li>Choose your <strong>angler type</strong>: shore, river, boat or spearfishing. The catch form adapts to the way you fish (see My profile).</li>
+<li>Choose your <strong>username</strong>: the app checks right away whether it is free. Once set, it can no longer be changed. On the same screen you enter your country and city and whether you want other anglers to find you. Then you create your account with Google or with your email.</li>
+<li>Your catalogue starts with five species already loaded: Gilthead bream, Sea bass, Squid, Octopus and Salmon.</li>
+<li>You start on the Free plan. Your plan is in the avatar menu &gt; Subscription and plan.</li>
+</ol>
+</div>
+<div class="tarjeta">
+<h2 id="getting-around-the-app">Getting around the app</h2>
+<ul>
+<li><strong>Home</strong>: at the top, today's forecast for your main spot and the <strong>Learn how to use Capturia</strong> and <strong>What fish is it?</strong> buttons (hide them in Settings &gt; Top buttons). Below, a grid of shortcuts to what you use most; the ones your plan doesn't include show a padlock. With Premium you can choose which shortcuts you see and in what order: press and hold one, or go to Settings &gt; Home screen layout.</li>
+<li><strong>Bottom bar</strong>, with five buttons. Four of them open a drop-down with their options (tap one to go to it; those with ⌄ expand) and the one in the middle, with the Capturia logo, opens a fan with quick actions. To close, tap outside or the same button. The tab for the screen you're on stays highlighted.
         <ul>
-          <li><strong>My fishing</strong>: My gear (rods, reels and lines, baits and lures, and other), Calendar, Blanks and big bites, Species, Spots and Catches.</li>
-          <li><strong>Plan</strong>: My alerts, Statistics, Tide tables, Fishing forecast, Weather forecast and Fishing day (coming soon).</li>
-          <li><strong>Capturia button</strong> (middle): Home, Import photo, New catch (the big button), What fish is it? and Public account (coming soon).</li>
-          <li><strong>Community</strong>: My buddies, Messages, View groups, Find groups, Create groups and Meetups.</li>
-          <li><strong>Professionals</strong>: Guide, Influencer, Repairs, Craftsman and Shop (being prepared).</li>
-        </ul>
+<li><strong>My fishing</strong>: My gear (rods, reels and lines, baits and lures, and other), Calendar, Blanks and big bites, Species, Spots and Catches.</li>
+<li><strong>Plan</strong>: My alerts, Statistics, Tide tables, Fishing activity, Weather &amp; sea and Fishing day.</li>
+<li><strong>Capturia button</strong> (middle): a fan with 5 shortcuts. By default they are Home, Import photo, New catch (the big button), What fish is it? and Public profile. With Premium you choose which ones appear in Settings &gt; Centre bar button.</li>
+<li><strong>Community</strong>: My buddies, My public profile, Messages, View groups, Find groups, Create groups and Meetups.</li>
+<li><strong>Professionals</strong>: Guide, Spearfishing (spearfishing shops), Influencer, Repairs, Craftsman, Shop and My favourites.</li>
+</ul>
         Options from another plan show their label (Plus or Premium) and, when you tap them, tell you which plan includes them. Public catches and the Public species list are among the Home shortcuts.</li>
-      <li><strong>Side menu</strong> (☰), in collapsible sections (only one open at a time):
+<li><strong>Side menu</strong> (☰), in collapsible sections (only one open at a time):
         <ul>
-          <li><strong>Your links</strong>: your favourite websites, one tap away (Free 3, Plus 5 and Premium 8).</li>
-          <li><strong>Backup</strong>: save and restore your fishing data in the cloud (from Plus).</li>
-          <li><strong>Learning</strong>: step-by-step knots and fishing guides.</li>
-          <li><strong>Help</strong>: FAQ and this manual.</li>
-        </ul>
+<li><strong>Your links</strong>: your favourite websites, one tap away (Free 3, Plus 5 and Premium 8).</li>
+<li><strong>Backup</strong>: save and restore your fishing data in the cloud (from Plus).</li>
+<li><strong>Learning</strong>: step-by-step knots and fishing guides.</li>
+<li><strong>Help</strong>: FAQ and this manual.</li>
+</ul>
         You can change the order of the sections in Settings &gt; Side menu order. At the top there's a shortcut to 🏠 Home.</li>
-      <li><strong>Avatar menu</strong> (your photo, top right): 🏠 Home, My profile, Settings, Subscription &amp; plan, My documents, My annotations, About Capturia and Log out.</li>
-    </ul>
-  </div>
-  <div class="tarjeta">
-    <h2 id="my-profile">My profile</h2>
-    <p>Your profile is your card in Capturia. It's in the avatar menu (your photo, top right) &gt; <strong>My profile</strong>.</p>
-    <ul>
-      <li><strong>Photo</strong>: tap it to take one with the camera, pick one from the gallery or delete it. Below it you see your current plan.</li>
-      <li><strong>Email and username</strong>: your email is hidden; tap it and confirm with your fingerprint, Face ID or phone lock to see it. Your username is unique, it's how others find you and it can't be changed.</li>
-      <li><strong>Angler type</strong>: tap your <strong>main profile</strong> (shore, river, boat or spearfishing), which your new catches start with, and tick below the <strong>other ways</strong> you fish so you can choose them on each catch. It's saved instantly. If you change the main one, the previous one moves to “other ways”.</li>
-      <li><strong>My area</strong>: your country and your city or town. At the bottom of the card, the <strong>Visible to other users</strong> switch decides whether others can find you from Buddies &gt; Search by area.</li>
-      <li><strong>Delete my account</strong>: at the bottom of the profile. To confirm you type DELETE. Your account and everything you have in the cloud are deleted forever.</li>
-    </ul>
-  </div>
-  <div class="tarjeta">
-    <h2 id="spots">Spots</h2>
-    <p>A spot is a place where you fish: a reservoir, a stretch of river, a beach. From Spots, tap <strong>+ New</strong> and fill in:</p>
-    <ul>
-      <li><strong>Name</strong> and <strong>spot type</strong> (reservoir, river, sea, etc.).</li>
-      <li><strong>Photo</strong>, optional.</li>
-      <li><strong>Location</strong>: your current GPS position or a point you mark on the map.</li>
-      <li><strong>Visibility</strong>: public or private. A public spot can be seen by anyone who receives a catch of yours made there; a private one cannot.</li>
-    </ul>
-    <p>Each spot shows how many catches and blanks you have recorded there. Tap the card to open <strong>View spot</strong>: at the top you have <strong>Edit</strong>, <strong>Delete</strong> and <strong>✈️ Send</strong> (Premium plan); at the bottom, the coordinates and <strong>Open in maps</strong> to get there. You can't have two spots with the same name: if you repeat one, the app asks you to change it. If you delete a spot that has catches, blanks or big bites, they are not deleted: they are left without a spot, marked as pending, and you can assign them another one later. With the <strong>magnifying glass</strong>, next to "All spots", you search a spot by name as you type.</p>
-    <p><strong>Your own types ★</strong> (from the Plus plan): if none of Capturia's types fits, tap <strong>+ New</strong> when choosing the type and write your own (for example, “Breakwater”). It is marked with ★ next to the usual ones, saved with your data and in your cloud copy, and counted in the statistics. With <strong>My spot types</strong>, in the same picker, you rename or delete them; if you delete one, the spots using it switch to “Other”. When you send a spot to a buddy, its custom type reaches them by name.</p>
-  <p><strong>Import from Google Maps</strong>: in Google Maps, press and hold the point where you fish (or open a place), tap <strong>Share</strong> and choose Capturia. <strong>New spot</strong> opens with the name and location already filled in: choose the type and tap Create spot. From the spot form you can also pick one of your places saved in Maps. This way you can save spots you've seen on the map without having to go there.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="catches">Catches</h2>
-    <p>From Catches, tap <strong>+🎣</strong>, next to the search bar (or with the Capturia button in the middle of the bottom bar &gt; New catch), to record a fish. You can add:</p>
-    <ul>
-      <li><strong>Species</strong> and <strong>spot</strong> (required), <strong>weight</strong> and <strong>length</strong>.</li>
-      <li><strong>Mode</strong>: each new catch starts with the main profile from My profile; if you ticked other ways of fishing, you can change it for that catch at the top. The techniques and details change with the mode:
+<li><strong>Avatar menu</strong> (your photo, top right): 🏠 Home, My profile, 🔧 My professional profile, App settings, Subscription &amp; plan, My documents, My annotations, About Capturia and Log out.</li>
+</ul>
+</div>
+<div class="tarjeta">
+<h2 id="my-profile">My profile</h2>
+<p>Your profile is your card in Capturia. It's in the avatar menu (your photo, top right) &gt; <strong>My profile</strong>.</p>
+<ul>
+<li><strong>Photo</strong>: tap it to take one with the camera, pick one from the gallery or delete it. Below it you see your current plan.</li>
+<li><strong>Email and username</strong>: your email is hidden; tap it and confirm with your fingerprint, Face ID or phone lock to see it. Your username is unique, it's how others find you and it can't be changed.</li>
+<li><strong>Angler type</strong>: tap your <strong>main profile</strong> (shore, river, boat or spearfishing), which your new catches start with, and tick below the <strong>other ways</strong> you fish so you can choose them on each catch. It's saved instantly. If you change the main one, the previous one moves to “other ways”.</li>
+<li><strong>My area</strong>: your country and your city or town. At the bottom of the card, the <strong>Visible to other users</strong> switch decides whether others can find you from Buddies &gt; Search by area.</li>
+<li><strong>Professional who recommended Capturia to you</strong>: if a shop, a guide or another professional told you about Capturia, choose their type in the drop-down and find them among the professionals of that type. You can only be linked to a professional once.</li>
+<li><strong>Delete my account</strong>: at the bottom of the profile. To confirm you type DELETE. Your account and everything you have in the cloud are deleted forever.</li>
+</ul>
+</div>
+<div class="tarjeta">
+<h2 id="spots">Spots</h2>
+<p>A spot is a place where you fish: a reservoir, a stretch of river, a beach. From Spots, tap <strong>+ New</strong> and fill in:</p>
+<ul>
+<li><strong>Name</strong> and <strong>spot type</strong> (reservoir, river, sea, etc.).</li>
+<li><strong>Photo</strong>, optional.</li>
+<li><strong>Location</strong>: your current GPS position or a point you mark on the map.</li>
+<li><strong>Visibility</strong>: public or private. A public spot can be seen by anyone who receives a catch of yours made there; a private one cannot.</li>
+</ul>
+<p>Each spot shows how many catches and blanks you have recorded there. Tap the card to open <strong>View spot</strong>: at the top you have <strong>Edit</strong>, <strong>Delete</strong> and <strong>✈️ Send</strong> (Premium plan); at the bottom, the coordinates and <strong>Open in maps</strong> to get there. You can't have two spots with the same name: if you repeat one, the app asks you to change it. If you delete a spot that has catches, blanks or big bites, they are not deleted: they are left without a spot, marked as pending, and you can assign them another one later. With the <strong>magnifying glass</strong>, next to "All spots", you search a spot by name as you type.</p>
+<p><strong>Your own types ★</strong> (from the Plus plan): if none of Capturia's types fits, tap <strong>+ New</strong> when choosing the type and write your own (for example, “Breakwater”). It is marked with ★ next to the usual ones, saved with your data and in your cloud copy, and counted in the statistics. With <strong>My spot types</strong>, in the same picker, you rename or delete them; if you delete one, the spots using it switch to “Other”. When you send a spot to a buddy, its custom type reaches them by name.</p>
+<p><strong>Import from Google Maps</strong>: in Google Maps, press and hold the point where you fish (or open a place), tap <strong>Share</strong> and choose Capturia. <strong>New spot</strong> opens with the name and location already filled in: choose the type and tap Create spot. From the spot form you can also pick one of your places saved in Maps. This way you can save spots you've seen on the map without having to go there.</p>
+</div>
+<div class="tarjeta">
+<h2 id="catches">Catches</h2>
+<p>From Catches, tap <strong>+🎣</strong>, next to the search bar (or with the Capturia button in the middle of the bottom bar &gt; New catch), to record a fish. You can add:</p>
+<ul>
+<li><strong>Species</strong> and <strong>spot</strong> (required), <strong>weight</strong> and <strong>length</strong>.</li>
+<li><strong>Mode</strong>: each new catch starts with the main profile from My profile; if you ticked other ways of fishing, you can change it for that catch at the top. The techniques and details change with the mode:
         <ul>
-          <li><strong>Shore</strong>: shore techniques (surfcasting, spinning, rockfishing…), depth and casting distance.</li>
-          <li><strong>River</strong>: no tide or waves; instead, the <strong>Water conditions</strong> card (type of stretch, flow and water temperature).</li>
-          <li><strong>Boat</strong>: boat techniques (anchored, drifting, trolling, jigging…), depth, water temperature and the status of your on-board documents according to My documents. In Spain there is also the <strong>Documents and PescaREC</strong> card: inland or outer waters, whether it was in a marine reserve and whether you have already declared it in PescaREC.</li>
-          <li><strong>Spearfishing</strong>: no bait, lure or “Released” box; you note the depth, visibility, water temperature, current and whether you went in from the shore or from a boat.</li>
-        </ul>
+<li><strong>Shore</strong>: shore techniques (surfcasting, spinning, rockfishing…), depth and casting distance.</li>
+<li><strong>River</strong>: no tide or waves; instead, the <strong>Water conditions</strong> card (type of stretch, flow and water temperature).</li>
+<li><strong>Boat</strong>: boat techniques (anchored, drifting, trolling, jigging…), depth, water temperature and the status of your on-board documents according to My documents. In Spain there is also the <strong>Documents and PescaREC</strong> card: inland or outer waters, whether it was in a marine reserve and whether you have already declared it in PescaREC.</li>
+<li><strong>Spearfishing</strong>: no bait, lure or “Released” box; you note the depth, visibility, water temperature, current and whether you went in from the shore or from a boat.</li>
+</ul>
         In every mode except spearfishing you can tick <strong>Released</strong> if you returned the fish to the water. Changing the mode clears the chosen technique.</li>
-      <li><strong>Minimum size</strong>: once you’ve chosen the species and spot, below the length you’ll see the minimum size for that area, in red if your fish is below it (see Species).</li>
-      <li><strong>Photos or video</strong> of the catch.</li>
-      <li><strong>Multiple catch</strong>: if you caught several fish at once, record them as a single entry; in that case you enter the <strong>quantity</strong> instead of the length.</li>
-      <li><strong>Lure and bait</strong> (below the quantity or length): pick the ones you used from your Equipment list. They are optional; if you haven't created any yet, the field tells you to do so in Equipment.</li>
-      <li><strong>Day's conditions</strong>: with the weather button, from the spot or your location, the weather (wind, rain, cloud cover and moon phase) and the sea (sea state, swell and its direction, wave period, tide and tide type) are filled in automatically. You note water clarity and colour yourself, and you can correct any value. Everything is optional, but the more you fill in, the more useful your history becomes over time.</li>
-      <li><strong>Annotations</strong> (at the end, before visibility): anything you want to remember about that catch (how it bit, the rig, what you'd change…). It's <strong>always private</strong>: only you see it, even if the catch is visible to your buddies or goes on the map, and it isn't included when you send or share the catch. It also appears in My annotations.</li>
-      <li><strong>Visibility</strong>, with four levels you can change whenever you like:
+<li><strong>Minimum size</strong>: once you’ve chosen the species and spot, below the length you’ll see the minimum size for that area, in red if your fish is below it (see Species).</li>
+<li><strong>Photos or video</strong> of the catch.</li>
+<li><strong>Multiple catch</strong>: if you caught several fish at once, record them as a single entry; in that case you enter the <strong>quantity</strong> instead of the length.</li>
+<li><strong>Lure and bait</strong> (below the quantity or length): pick the ones you used from your Equipment list. They are optional; if you haven't created any yet, the field tells you to do so in Equipment.</li>
+<li><strong>Day's conditions</strong>: with the weather button, from the spot or your location, the weather (wind, rain, cloud cover and moon phase) and the sea (sea state, swell and its direction, wave period, tide and tide type) are filled in automatically. You note water clarity and colour yourself, and you can correct any value. Everything is optional, but the more you fill in, the more useful your history becomes over time.</li>
+<li><strong>Annotations</strong> (at the end, before visibility): anything you want to remember about that catch (how it bit, the rig, what you'd change…). It's <strong>always private</strong>: only you see it, even if the catch is visible to your buddies or goes on the map, and it isn't included when you send or share the catch. It also appears in My annotations.</li>
+<li><strong>Visibility</strong>, with four levels you can change whenever you like:
         <ul>
-          <li><strong>Private</strong>: only you see it. Every new catch is created like this.</li>
-          <li><strong>Buddies</strong>: the buddies in My buddies see it. They see the photo, the species and the weight; when you choose it, Capturia asks what else you want to show (date and time, spot, length, weather and sea, bait and lure, other photos).</li>
-          <li><strong>Public (map)</strong>: added anonymously to the Public catches map; nobody knows it's yours and your buddies don't see it. Only the species, weight, place, date and time are sent, without photos or video.</li>
-          <li><strong>Buddies and public</strong>: both at once.</li>
-        </ul>
+<li><strong>Private</strong>: only you see it. Every new catch is created like this.</li>
+<li><strong>Buddies</strong>: the buddies in My buddies see it. They see the photo, the species and the weight; when you choose it, Capturia asks what else you want to show (date and time, spot, length, weather and sea, bait and lure, other photos).</li>
+<li><strong>Public (map)</strong>: added anonymously to the Public catches map; nobody knows it's yours and your buddies don't see it. Only the species, weight, place, date and time are sent, without photos or video.</li>
+<li><strong>Buddies and public</strong>: both at once.</li>
+</ul>
         To go on the map, the catch needs a spot with a location, date, time and weight; if something is missing, Capturia tells you what. Catches for buddies or for the map are uploaded to the cloud even if you don't have automatic upload.</li>
-    </ul>
-    <p>The bar at the top of Catches has two rows. In the first you filter by <strong>species</strong> or <strong>spot</strong>, and with <strong>+ Filters</strong> you get advanced filters (dates, weight, catch type, lure, bait and specific conditions), available from the Premium plan. In the second you have the <strong>search bar</strong>, which filters by species name as you type, the <strong>+🎣</strong> button to record a catch and the <strong>👥🎣</strong> button for your buddies' catches.</p>
-    <p>Your buddies' catches are <strong>never mixed with yours</strong>, so you can show your list to anyone. To see them, tap <strong>👥🎣</strong>: its border turns red and the list shows only your buddies' catches. The ones they sent you and you saved have a <strong>red border on the left</strong>; your buddies' public ones (from Premium) have a <strong>light blue border</strong> and the name of who recorded them. Tap the button again to see yours. Buddies' catches can be viewed (and the received ones deleted), but not edited or forwarded.</p>
-    <p>On your catches, <strong>👥 Shared with buddies</strong> means your buddies can see it (Buddies or Buddies and public visibility) and <strong>✅ Posted on the map</strong> means it appears on the public catches map. Among your buddies' catches, public ones show <strong>Posted by</strong> and the name of who logged it, and received ones show <strong>Sent by</strong>. If a buddy sent you a catch they have also posted, it appears only once, with “Sent by … · also posted”. In <strong>+ Filters</strong>, the <strong>👥 Fishing buddies</strong> card lets you tick which buddies' catches you want to see; with none ticked, you see everyone's. When you send a catch, it goes with its lure (and its type, even a custom one).</p>
-    <h3>Share on social media</h3>
-    <p>Show off your catches on WhatsApp, Instagram, Facebook or wherever you like with an image prepared by Capturia. In the list, press and hold the catch's card (or tap ⋮) and choose <strong>Share</strong>; inside a catch, use the share button at the top, next to Send. You choose how the image looks:</p>
-    <ul>
-      <li><strong>Photo only</strong>: as it is, with a small Capturia mark in one corner. From inside the catch, all its photos are shared.</li>
-      <li><strong>Photo with my details</strong>: the cover photo with a band below showing the species, weight, length and date, the verified photo badge if it has one and a QR code to download Capturia.</li>
-      <li><strong>Story</strong>: the same card in portrait, for stories and statuses. You can change the top text (“Fish on! 🎣”) or leave it empty.</li>
-    </ul>
-    <p>The spot only appears if you tick it: your spot is yours. The “Made with Capturia” mark and the QR code are always included; with Premium you can remove them. The images go out without the photo's GPS location, and anyone who sees them can scan the QR code to reach capturia.es.</p>
-    <h3>Verified photos ✅</h3>
-    <p>When you add a photo to a catch, Capturia asks whether you want to <strong>take the photo</strong> now or <strong>choose it from the gallery</strong>. Photos you take at that moment with the camera from Capturia are <strong>verified</strong>: they carry the ✅ badge in the catch and the card shows “Verified photo”. Gallery photos (and those from Import from my gallery) do not get the badge, because they may come from anywhere or be edited. If you want your buddies to know your fish is real, take the photo from Capturia.</p>
-    <h3>Viewing, editing or deleting a catch</h3>
-    <p>Tap a card to open <strong>View catch</strong>. At the top you have <strong>Edit</strong>, <strong>Delete</strong> and the send icon. When you tap Edit, "Edit" becomes <strong>Save</strong> (enabled as soon as you change something, including photos, the cover or the video) and "Delete" becomes <strong>Cancel</strong> (discards the changes). Species and Spots work the same way.</p>
-    <p>When deleting, the <strong>"Also delete from the cloud"</strong> box (ticked by default) decides whether your cloud copy is deleted too, not just the one on your phone. If you are offline at that moment, the app warns you and does it by itself as soon as you are back online or reopen the app. The same applies to Spots, Species, Blanks and Big bites.</p>
-    <p><strong>Delete several at once</strong>: long-press a card (or tap ⋮) and choose <strong>Delete several</strong>, the last option in the menu. The screen switches to selection mode with that card already ticked: tap any others you want, use <strong>All</strong> to tick or untick them all and press the red 🗑 button with the number. You confirm once, with the same cloud checkbox, and they are deleted with the same rules as one by one. <strong>Cancel</strong> leaves selection mode. It is available in Catches, Species (with the “Also delete their catches” checkbox: if you leave it unticked, species with catches are not deleted), Spots, Blanks, Baits and lures and the rest of Equipment.</p>
-    <h3>Import my catches</h3>
-    <p>Do you have photos in your gallery of fish from before you used Capturia? With the Capturia button (middle of the bottom bar) &gt; <strong>🖼️ Import photo</strong> (or with <strong>Share → Capturia</strong> from the gallery) you pick the photos and the app groups them into catches by the time they were taken; before importing you can split or merge them. On Android you can also pick a whole folder. Imported catches come in without a spot and marked as <strong>pending</strong> (yellow border in the list) until you complete them. They don't carry the ✅ badge and they follow your plan's limits.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="blanks-and-big-bites">Blanks and big bites</h2>
-    <p>Not everything is catches: in Blanks you also keep the days when nothing bit. A <strong>blank</strong> records the date, the spot, the fishing hours and the day's conditions, just like a catch but without a fish. Over time it helps you learn which conditions do not work at each spot.</p>
-    <p>A <strong>big bite</strong> is the one that got away: you felt the pull or your line broke, but the fish never came out. You can note the species you suspect it was and whether the line broke. Both are recorded from the same screen, with the big-bite switch, and the list is filtered with <strong>All / Blanks / Bites</strong>.</p>
-    <p>In a blank you can set the <strong>species</strong> you were after; if you do not choose one, it stays as <strong>All</strong>. At the top of the list, next to the <strong>Spots</strong> filter, there is a <strong>Species</strong> filter: it shows the blanks for that species (and those set to «All») and the big bites where you marked it as a suspect. To record a new one, tap the <strong>+ 👎</strong> button.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="calendar">Calendar</h2>
-    <p><strong>Calendar</strong> (bottom bar &gt; My fishing) opens a monthly view with a coloured dot for every day you recorded something: catches, blanks and big bites. Tap a day to see what you noted and open that record read-only.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="species">Species</h2>
-    <p>The Species screen shows <strong>your catalogue</strong>: the species on your phone (the five you start with, the ones you add from the public list and the ones you create yourself). Each card shows the photo, the type, how many catches you have and the <strong>minimum size for your area</strong>. It syncs with your cloud copy manually or automatically, depending on Settings.</p>
-    <p>Use the <strong>magnifying glass</strong>, next to “All species”, to search by common or scientific name. Tap a card to open <strong>View species</strong>: at the top you have <strong>Edit</strong>, <strong>Delete</strong> and the icon to send it to a buddy. Deleting a species shows the same notice as Spots and Catches, with the option to delete it from the cloud too. If it has catches, they are deleted with it: the app tells you how many and asks you to type the confirmation word.</p>
-    <h3>Public species list (official catalogue)</h3>
-    <p>This is Capturia’s official catalogue, reviewed by the team and with a photo of each species. It’s on Home, in the <strong>🐟 Official catalog</strong> shortcut, from the Plus plan.</p>
-    <ul>
-      <li><strong>Area</strong>: the list is filtered by area (European Atlantic, Cantabrian Sea, Mediterranean…). Yours is selected when you open it; you can pick another one or “All zones”. You can also search by name and filter by type.</li>
-      <li><strong>More information</strong>: tap a species’ name (or the ▾ arrow) to expand its card, with a large photo, the name, the scientific name, the type, where it lives and the minimum size. <strong>📖 In depth</strong> opens its full profile: key facts, how to recognise it, where it lives, what it eats, how it breeds, how to fish for it and a fun fact. If it has no profile yet, the button is dimmed.</li>
-      <li><strong>Add to your catalogue</strong>: tap ⊕. You get your own copy, which you can edit or remove whenever you like. Species you already have don’t appear in the list; turn on “Also show the ones I already have” to see them marked with ✓.</li>
-    </ul>
-    <p><strong>Official species or your own?</strong> If the species is in the public list, add it from there: it comes with its photo, its name in your language, its scientific name and its minimum sizes by area, kept up to date by the Capturia team. Only create one yourself if it isn’t there; if you make it public, you propose it for the catalogue and the team reviews it. When you choose an official species in a catch (also with What fish is it?), it’s added to your catalogue automatically, without duplicates if you already had it. If the catalogue changes the photo of a species you have, editing it offers <strong>Use the official photo</strong>: your photo is never changed unless you choose to.</p>
-    <p>If you create a species by hand and its name matches one in the official catalogue, the app warns you: <strong>Use the official one</strong> adds it to your species with its photo, sizes and fact sheet, and <strong>Create mine</strong> carries on with yours. If you propose as public a species that was already in the catalogue, the team will let you know instead of verifying it.</p>
-    <h3>Minimum size for your area</h3>
-    <p>The same species can have different minimum sizes depending on where it’s caught (for example, the axillary seabream: 17 cm in general and 25 cm in the Cantabrian Sea). That’s why official species have a size for each area, and the <strong>In depth</strong> profile shows all of them, with yours highlighted.</p>
-    <ul>
-      <li><strong>Your area</strong> comes from the country and region you chose when you started. Change it in Settings &gt; <strong>My fishing area</strong>.</li>
-      <li><strong>In a catch</strong>, below the length you’ll see the minimum size for the chosen spot (its area is worked out from the spot’s location). If the length or weight is below it, the notice turns red.</li>
-      <li>The area is worked out on your phone and is not sent anywhere.</li>
-    </ul>
-    <p>Sizes are a guide only: always check the current regulations for your area. Species you create yourself have a single size, the one you type.</p>
-    <p>How many species you can have in your catalogue depends on your plan (see Plans). Official catalogue names are shown in your language when a translation exists; species you create are shown as you wrote them.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="que-pez-es">What fish is it? AI identification</h2>
-    <p>Caught a fish and don't know what it is? Take a photo and the AI tells you which species it is. The tool is on Home (the <strong>What fish is it?</strong> button, which you can hide in Settings &gt; Top buttons), in the Capturia button (middle of the bottom bar) and inside <strong>New catch</strong> and <strong>New species</strong>, next to the species field.</p>
-    <p>Take a photo with the camera or pick one from your gallery and tap <strong>Identify species</strong>. In a few seconds you see up to 3 possible species, from most to least likely, with the % confidence, your photo next to the official catalogue one, the features it looks at and the approximate minimum size for your area (always check it against current regulations). For better results: the whole fish, side-on, in good light, with the fins clearly visible.</p>
-    <p>From a catch, <strong>That's it</strong> fills in the species and, if it is from the official catalogue, adds it to your species. When creating a species, <strong>Use this species</strong> fills in the name, scientific name and type. From the standalone tool you can <strong>share</strong> the result with a friend. If you're not convinced, <strong>Try Google Lens</strong> gives you a free second opinion.</p>
-    <p>Identifications per month: Free 2, Plus 10 and Premium 50. The counter resets every month and, if an identification fails because of an error, it isn't counted. The photo is sent reduced and without hidden data (EXIF) only to analyse it, and it isn't stored; for the minimum size your approximate area is used, never your exact location. It needs an internet connection.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="estadisticas">Advanced statistics</h2>
-    <p>Advanced statistics (<strong>Premium</strong> only) analyse your catches to tell you when and in which conditions you catch the most. They are in the bottom bar &gt; Plan &gt; <strong>📊 Statistics</strong> and in the Home shortcut.</p>
-    <p>At the top you choose the species (all or one) and the period (last year, last 3 years or all). The <strong>summary</strong> shows the number of catches, different spots, average weight and heaviest weight, and <strong>When they bite most</strong> tells you what repeats most often (time, moon, tide, wind…) when there are at least 3 catches with that data.</p>
-    <p>Below you have catches by month (the best month highlighted), by time of day (morning 6–14 h, afternoon 14–21 h, night 21–6 h) and two collapsible sections for weather and sea: wind, rain, clouds, moon phase, sea state, swell, wave period, tide, water clarity and colour. The more data you record in your catches, the more accurate they get. <strong>All users</strong> mode shows statistics for everyone's public catches around your location, a point on the map or one of your spots (10 to 100 km, official catalogue species only). The data is anonymous, with no names or exact points, and you need to contribute at least 3 public catches to see it.</p>
-    <p><strong>By spot type</strong> and <strong>By lure type</strong> show how many catches you have and their average weight for each type (beach, rocks, harbour…; soft plastic, jig, minnow…), including your own types ★. Only catches with a lure count in the lure one.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="capturas-publicas">Public catches</h2>
-    <p>A map of the public catches of every Capturia angler, grouped by area: which species are caught in each area, how many and at what average weight. It's on Home, in the <strong>🌍 Public catches</strong> shortcut, and it's a <strong>Premium</strong> feature.</p>
-    <ul>
-      <li><strong>To see it</strong> you need to have contributed at least 3 public catches: set a catch's visibility to <strong>Public (map)</strong> or <strong>Buddies and public</strong>. It needs a spot with a location, date, time and weight. Any plan can contribute.</li>
-      <li><strong>Period</strong>: month, 3 months, year or all. <strong>Area size</strong>: 10, 25, 50 or 100 km.</li>
-      <li>Tap an area to see the total and, by species, the number of catches and the average weight.</li>
-    </ul>
-    <p>It's always anonymous: only areas with at least 3 catches from 2 different anglers are shown, and nobody ever sees who caught what or the exact spot. When you contribute a catch, Capturia keeps an anonymous copy (species, weight, place, date and time, no photos) even if you later delete it or make it private.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="planificando">Forecast, weather and tides</h2>
-    <p>The <strong>Plan</strong> tab of the bottom bar helps you decide when and where to go. You need spots with a location (GPS or map).</p>
-    <h3>🔮 Fishing forecast</h3>
-    <p>It scores each hour from 0 to 100 at your spots by combining solunar periods, sunrise and sunset, moonrise and moonset, the moon phase, pressure, wind and, at sea, tides and waves. At the top you choose the spot and the day (each day with its stars, from 1 to 5); the chart has one bar per hour and, when you tap it, explains what adds and what subtracts. Below are up to 3 highlighted time windows and, at sea, the high and low tides. With Premium the forecast also learns from your catch history at that spot. The last spot you check becomes your main spot: it appears on the Home card and is the one used for your best-hour alert (switch at the bottom of the screen).</p>
-    <h3>🌦️ Weather forecast</h3>
-    <p>Plan your session: choose the spot, day, start time and duration, and you'll see a summary (average wind and gusts, waves, water temperature), danger warnings (thunderstorm, strong gusts, rough sea, swell, fog), the rain with the longest dry window, the tides that fall within your session, the weather hour by hour and how the pressure changes. Beyond 5 days it's only a trend. Weather and sea data come from Stormglass.</p>
-    <h3>🌊 Tide tables</h3>
-    <p>For your sea spots: each high and low tide with its approximate time to the minute and its height, plus the day's range and curve. If the pressure is low or high, the table tells you how many centimetres higher or lower the sea will be. These are the tides of the nearest station (Stormglass) and, on coasts with tides, you also see the <strong>coefficient</strong>, calculated from the Brest tides as in the official tables. They are approximate: they don't replace the official port tables for navigation.</p>
-    <p>Forecast days: <strong>Plus 4</strong> and <strong>Premium 8</strong> (fishing, weather and tides). With Free you can see what each screen offers and its plan.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="alertas">Condition alerts</h2>
-    <p>Tell Capturia what sea, weather and tide you're looking for at one of your spots and it will send you a notification, even with the app closed, when the forecast matches. They're in the bottom bar &gt; Plan &gt; <strong>🔔 My alerts</strong> and on each spot with a location (<strong>Condition alerts</strong> card). They're a <strong>Premium</strong> feature: up to 3 active at a time.</p>
-    <ul>
-      <li><strong>Conditions</strong> (choose only the ones you care about): wave height and period, swell direction, sky (clear or cloudy), rain (none, light or heavy), maximum wind and tide (rising, falling, high or low tide ±1 h). Rivers, reservoirs and lakes have no sea data.</li>
-      <li><strong>Before and after</strong>: before a sharp pressure change (3, 4 or 6 hPa in the next 6 hours), after a storm (several days of big waves that ended yesterday or the day before) or after several days of rain.</li>
-      <li><strong>Time window</strong> (optional), <strong>minimum duration</strong> in a row and how far ahead to check the forecast: today, until tomorrow or the next 3 days.</li>
-    </ul>
-    <p>We check the forecast every 6 hours and alert you only once per alert and day; tap the notification to see the time window, why it's met and the hour-by-hour data. Each alert lasts 1 month: a few days before it ends we remind you to <strong>renew</strong> it with one tap. You can pause it whenever you like; paused or expired alerts don't count towards the limit. To check it we store the spot's name and coordinates on our server, and they're deleted when you delete the alert.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="aprendiendo">Knots and fishing guides</h2>
-    <p>In the menu (☰) &gt; <strong>Learning</strong>, for every plan and offline:</p>
-    <ul>
-      <li><strong>🪢 Knots</strong>: the most common ones, grouped by use (tying the hook, joining lines, loops, and lures and spade-end hooks), each drawn step by step. The braid is blue and the leader orange.</li>
-      <li><strong>Fishing guides</strong>: Gear (hooks, rods, reels and accessories), Baits and lures (natural baits, hard and soft lures) and Getting ready (how to read forecasts). They keep growing little by little.</li>
-    </ul>
-    <p>On Home, <strong>Learn how to use Capturia</strong> also has visual guides for every part of the app.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="equipment">Equipment</h2>
-    <p>In the bottom bar &gt; My fishing, <strong>My gear</strong> gathers what you take fishing: baits and lures, rods, reels and lines, and Other.</p>
-    <h3>Baits and lures</h3>
-    <p>Here you keep your own catalogue of baits (worms, sardine, squid…) and lures (soft plastics, minnows, jigs…). The button at the top switches the filter between <strong>All</strong>, <strong>Lures</strong> and <strong>Baits</strong>, and next to it <strong>+ New</strong> creates one:</p>
-    <ul>
-      <li>Choose whether it is a <strong>lure</strong> or a <strong>bait</strong> (this can't be changed later).</li>
-      <li><strong>Name</strong> and <strong>description</strong> (colour, size, weight, how you use it…).</li>
-      <li>For a lure, its <strong>type</strong> (popper, soft plastic, spoon, jig, minnow…), optional.</li>
-      <li><strong>Photo</strong>, optional.</li>
-    </ul>
-    <p>Each card shows the photo, name, description and in <strong>how many catches</strong> you've used it. When you record a catch, pick the lure and/or bait you caught it with (both optional) and, over time, you'll see which one works best for you. If you delete one you've already used, your catches are not deleted: they simply no longer have that bait or lure.</p>
-    <p>Limits: 5 baits and lures in total on Free, 100 on Plus and unlimited on Premium.</p>
-    <p><strong>Your own lure types ★</strong> (from the Plus plan): if your lure doesn't fit any type, tap <strong>+ New</strong> in the type picker and create your own (for example, “Squid jig”). With <strong>My lure types</strong> you rename or delete them; if you delete one, the lures using it switch to “Other”, which is also among Capturia's types.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="mis-documentos">My documents</h2>
-    <p>Store your fishing licence, insurance or permits so you always have them at hand, even without signal. They're in the avatar menu (your photo, top right) &gt; <strong>🪪 My documents</strong>.</p>
-    <ul>
-      <li><strong>Type</strong> (sea, freshwater or federation licence, insurance, fishing-area permit, boat papers, boating licence or other), name, number, issuer, area, issue and expiry dates, linked spot, notes and up to 4 photos.</li>
-      <li><strong>Expiry</strong>: each document shows whether it's valid, expiring soon or already expired. We remind you 30 days before, 7 days before and on the day itself, at 10:00. If a permit linked to a spot has expired, we remind you when you log a catch there.</li>
-      <li><strong>Lock</strong>: turn on "Ask for fingerprint or PIN to open" and your phone's fingerprint, face or PIN will be required to open them.</li>
-    </ul>
-    <p>Your documents and their photos are stored <strong>only on this phone</strong>: they aren't uploaded to the cloud, aren't included in the backup and can't be shared. If you uninstall the app or change phones, they're lost. Limit: Free 2, Plus 10 and Premium unlimited.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="my-annotations">My annotations</h2>
-    <p>Your fishing notebook: jot down anything you want to remember (rigs, ideas, what another angler told you, what to try next time…). It's in the avatar menu (your photo, top right) &gt; <strong>📝 My annotations</strong>, on every plan.</p>
-    <ul>
-      <li><strong>+ New</strong> creates an annotation with an optional title and the text. Tap one to view it: at the top you have Edit and Delete.</li>
-      <li>Your <strong>catch annotations</strong> (the Annotations field of the form) also appear here, with the species and date; from the annotation you can open the catch. If you delete the catch, its annotation is deleted with it.</li>
-      <li>At the top you search by any word and filter between <strong>All</strong>, <strong>Standalone</strong> and <strong>Catches</strong>.</li>
-    </ul>
-    <p>Annotations are <strong>always private</strong>: your buddies don't see them, they aren't sent, they don't go on the Public catches map and they don't appear when you share. They're saved on your phone and, if you have backup (from Plus), in your cloud copy too, so you get them back on a new phone.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="buddies">Buddies</h2>
-    <p>From the Premium plan you can add buddies (bottom bar &gt; Community &gt; My buddies, searching by username) and send them, with the <strong>Send</strong> button on each record, catches with all their information (including weather and sea data), spots, species and big bites. Users on Plus or higher can receive them.</p>
-    <ul>
-      <li><strong>When you receive something</strong>, the app tells you when you open it (or right away, if it is already open). You can save it or discard it. If you already have that species or spot, yours is reused instead of creating a duplicate.</li>
-      <li><strong>When someone adds you as a buddy</strong>, you get a notice right away (even with the app open), with the option to <strong>Add them too</strong> if your plan allows it.</li>
-      <li><strong>Pending requests</strong>: at the very top of My buddies you always have the requests card. Under <strong>Received</strong>, people who have added you and you haven't answered yet: accept (and, if your plan allows it, add them too) or decline (you leave their list; it isn't a block). Under <strong>Sent</strong>, people you've added who haven't accepted you yet; until then they don't receive what you send, and you can cancel the request. In your list, anyone who hasn't accepted you yet has the ⏳ Pending label. If you're not Premium, received requests are in Community &gt; Buddy requests.</li>
-      <li><strong>Search by area</strong>: below the search bar, tap <strong>Search by area</strong>, choose the country and, if you like, type the city. You see the anglers in that area who have filled in My area and have “Visible to other users” turned on. Fill in yours so they can find you too.</li>
-      <li><strong>Hide</strong> from public search by turning off “Visible to other users” in My profile (at the bottom of the My area card) if you want to use Capturia just as a fishing log: nobody will be able to find you to add you.</li>
-      <li><strong>Remove</strong> (X): they stop being your buddy.</li>
-      <li><strong>Block</strong> (padlock, under the X): besides removing them, they can no longer add you or send you anything. Items they had not accepted from you yet are cancelled, and the catches and big bites they already accepted are deleted from their cloud and from their phone the next time they open the app. If someone sends you something you don't want, you can also block and report them from the notice itself.</li>
-      <li><strong>Unblock</strong>: in the expandable "Blocked users" card. They don't become your buddy again automatically, and what was deleted when blocking is not recovered.</li>
-    </ul>
-    <p><strong>What you share</strong>: in My buddies, each row has a share icon. Tapping it shows two tabs: <strong>You share</strong>, your catches with Buddies or Buddies and public visibility (all your buddies see them), and <strong>Shares with you</strong>, the ones that buddy lets their buddies see. What you have sent each other directly still appears when you tap the row.</p>
-    <h3>Messages</h3>
-    <p>A message is a one-off notice, without opening a chat: your phone number (contact card), a short text or a meeting point on the map. They're in the bottom bar &gt; Community &gt; <strong>✉️ Messages</strong>, and from Plus you can send and receive them. The same message can go to several buddies at once (up to 5 with Plus and up to 50 with Premium) or to a whole group from its chat. When you get one, you can reply, call, write on WhatsApp, open the point on the map or remove it. In <strong>Sent messages</strong> you see who has read it. If there's no connection, the message stays pending and is sent automatically when you're back online. Don't confuse them with <strong>My annotations</strong>, which are personal notes only you can see.</p>
-    <h3>Groups</h3>
-    <p>Groups are chats between anglers. From the Plus plan you can see your groups, <strong>find</strong> public groups (filtering by water: fresh, salt or general, and by area) and join them, up to 2 public and 2 private at a time. From Premium you can <strong>create groups</strong> (up to 3, with up to 50 members), public or private, and invite your buddies first and then anyone you search for by username. The group's creator can moderate the chat and delete messages. Catches, spots and species shared in the chat are only shown in full to Premium users.</p>
-    <h3>Meetups</h3>
-    <p>A meetup is a fishing plan with a date, time, place (or your location) and a comment. From Premium you create it in the bottom bar &gt; Community &gt; <strong>📍 Meetups</strong> and invite your buddies; from Plus you can receive invitations and reply <strong>I'm in</strong> or <strong>Can't make it</strong>. In the list you see who's going (✓), who isn't (✕) and who hasn't replied (?). You can change your answer and the organiser can cancel it. Meetups are deleted automatically 3 days after their date.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="plans">Plans</h2>
-    <p>Capturia has three plans. These are their main limits:</p>
-    <div class="tabla-scroll"><table>
-      <tr><th>Plan</th><th>Spots and species</th><th>Catches, blanks and big bites</th><th>Photos per catch</th><th>Cloud</th></tr>
-      <tr><td>Free</td><td>5 of each</td><td>10 of each</td><td>1</td><td>No cloud</td></tr>
-      <tr><td>Plus</td><td>250 spots / 200 species</td><td>500 of each</td><td>3</td><td>500 MB</td></tr>
-      <tr><td>Premium</td><td>Unlimited</td><td>Unlimited</td><td>8 + video</td><td>2 GB</td></tr>
-    </table></div>
-    <p><strong>Plus</strong> adds backup, the official catalogue, groups and messages, app backgrounds, and 4 days of fishing, weather and tide forecasts. <strong>Premium</strong> adds everything without limits, video, advanced filters, buddies (sending catches, spots and species), creating groups and meetups, advanced statistics, the public catches map, condition alerts, 8 forecast days, arranging your Home screen and your own background photo.</p>
-    <p><strong>Plus and Premium are subscriptions</strong>, monthly or yearly (yearly works out cheaper). If you've never had a subscription, the first month of a monthly plan is free (one trial per person). You pay with your Google Play or App Store account; the subscription renews automatically unless you cancel it at least 24 hours before the end of the period, and if you cancel you keep your plan until the paid period ends. You can go straight from Free to Premium. Everything is in the avatar menu &gt; <strong>Subscription &amp; plan</strong>, where you can also manage or cancel your subscription and <strong>restore purchases</strong> on a new phone.</p>
-    <p>Offline, the app respects your plan until the date when what you paid for or were given ends (for up to 30 days without connecting); as soon as there's a connection, the server has the final say.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="settings">Settings</h2>
-    <p>From your avatar menu you open Settings, where you can change:</p>
-    <ul>
-      <li>The app's <strong>language</strong> and <strong>theme</strong> (light or dark).</li>
-      <li><strong>Colour customisation</strong>: colour of the header and bottom bar, bar icons in white or black (all plans; in dark mode they turn white automatically) and card colour (from Plus). "Restore original colours" brings back the defaults.</li>
-      <li><strong>App background</strong>: preset backgrounds or a colour (from Plus), or your own photo from the camera or gallery (from Premium). Preset backgrounds come from Pixabay.</li>
-      <li><strong>Top buttons</strong>: what appears at the top of Home (today's forecast, Learn how to use Capturia and What fish is it?).</li>
-      <li><strong>Home screen layout</strong> (Premium): which shortcuts appear on Home and in what order; <strong>Reset</strong> brings back the usual grid. It's saved on this phone.</li>
-      <li><strong>Side menu order</strong>: drag the side menu sections into the order you want.</li>
-      <li><strong>Card actions</strong>: if you want to see the pencil and bin again in the lists, or the send and share icons.</li>
-      <li><strong>Automatic upload</strong> to the cloud (from Plus). If you don't turn it on, you can save and restore your copy manually from the side menu &gt; Backup or from Home.</li>
-      <li><strong>My fishing area</strong>: the area used to show minimum sizes. By default it's "Automatic", based on the country and region you chose when you started. It's only saved on this phone.</li>
-    </ul>
-    <p><strong>Notifications</strong>: they have their own card in Settings (tap it to expand it), with a <strong>main switch</strong> and, below it, one for each type of alert. Everything is on by default. Your phone alerts you even when Capturia is closed when <strong>your best fishing hour starts</strong> (days with 3★ or more at your main Forecast spot) and, from Plus, when a buddy sends you something (catch, spot, species or big bite), you get a private message or a meetup, someone adds you as a buddy or invites you to a group, one of your species is reviewed or, with Premium, one of your alerts is met or about to expire. From Plus you choose which of these alerts you want to get; that choice is saved in your account and applies to all your phones. <strong>If you turn off the main switch, you get no alerts at all</strong>, not even the best-hour one. When you log out, that phone stops receiving them. Expiry reminders for My documents come from the phone itself.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="about-capturia">About Capturia</h2>
-    <p>In the avatar menu (your photo, top right) &gt; 🧭 About Capturia (or the About button on Home) you'll find the installed version, what's new, the privacy policy, credits and licences, and how to write to us, rate the app or share it with your friends.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="frequently-asked-questions">Frequently asked questions</h2>
-    <p><strong>Do I lose my data if I delete the app or change phones?</strong> No, as long as you have your copy in the cloud: your data is saved on your phone first and, with the backup, in the cloud too. On a new phone, sign in and use Restore fishing data (side menu &gt; Backup, or the Home button).</p>
-    <p><strong>If I delete a catch that is already in the cloud, is it deleted there too?</strong> Yes, if you leave the "Also delete from the cloud" box ticked when confirming the deletion.</p>
-    <p><strong>Can I use Capturia offline?</strong> Yes, to record and look up your data. Syncing with the cloud (uploads, backups and pending deletions) happens by itself as soon as you are back online.</p>
-    <p><strong>What does the ✅ on a photo mean?</strong> That the photo was taken with the camera from Capturia when the catch was recorded, not uploaded from the gallery. It is not absolute proof, but it is a good sign that the photo is genuine.</p>
-  </div>
+</ul>
+<p>The bar at the top of Catches has two rows. In the first you filter by <strong>species</strong> or <strong>spot</strong>, and with <strong>+ Filters</strong> you get advanced filters (dates, weight, catch type, lure, bait and specific conditions), available from the Premium plan. In the second you have the <strong>search bar</strong>, which filters by species name as you type, the <strong>+🎣</strong> button to record a catch and the <strong>👥🎣</strong> button for your buddies' catches.</p>
+<p>Your buddies' catches are <strong>never mixed with yours</strong>, so you can show your list to anyone. To see them, tap <strong>👥🎣</strong>: its border turns red and the list shows only your buddies' catches. The ones they sent you and you saved have a <strong>red border on the left</strong>; your buddies' public ones (from Premium) have a <strong>light blue border</strong> and the name of who recorded them. Tap the button again to see yours. Buddies' catches can be viewed (and the received ones deleted), but not edited or forwarded.</p>
+<p>On your catches, <strong>👥 Shared with buddies</strong> means your buddies can see it (Buddies or Buddies and public visibility) and <strong>✅ Posted on the map</strong> means it appears on the public catches map. Among your buddies' catches, public ones show <strong>Posted by</strong> and the name of who logged it, and received ones show <strong>Sent by</strong>. If a buddy sent you a catch they have also posted, it appears only once, with “Sent by … · also posted”. In <strong>+ Filters</strong>, the <strong>👥 Fishing buddies</strong> card lets you tick which buddies' catches you want to see; with none ticked, you see everyone's. When you send a catch, it goes with its lure (and its type, even a custom one).</p>
+<h3>Share on social media</h3>
+<p>Show off your catches on WhatsApp, Instagram, Facebook or wherever you like with an image prepared by Capturia. In the list, press and hold the catch's card (or tap ⋮) and choose <strong>Share</strong>; inside a catch, use the share button at the top, next to Send. You choose how the image looks:</p>
+<ul>
+<li><strong>Photo only</strong>: as it is, with a small Capturia mark in one corner. From inside the catch, all its photos are shared.</li>
+<li><strong>Photo with my details</strong>: the cover photo with a band below showing the species, weight, length and date, the verified photo badge if it has one and a QR code to download Capturia.</li>
+<li><strong>Story</strong>: the same card in portrait, for stories and statuses. You can change the top text (“Fish on! 🎣”) or leave it empty.</li>
+</ul>
+<p>The spot only appears if you tick it: your spot is yours. The “Made with Capturia” mark and the QR code are always included; with Premium you can remove them. The images go out without the photo's GPS location, and anyone who sees them can scan the QR code to reach capturia.es.</p>
+<h3>Verified photos ✅</h3>
+<p>When you add a photo to a catch, Capturia asks whether you want to <strong>take the photo</strong> now or <strong>choose it from the gallery</strong>. Photos you take at that moment with the camera from Capturia are <strong>verified</strong>: they carry the ✅ badge in the catch and the card shows “Verified photo”. Gallery photos (and those from Import from my gallery) do not get the badge, because they may come from anywhere or be edited. If you want your buddies to know your fish is real, take the photo from Capturia.</p>
+<h3>Viewing, editing or deleting a catch</h3>
+<p>Tap a card to open <strong>View catch</strong>. At the top you have <strong>Edit</strong>, <strong>Delete</strong> and the send icon. When you tap Edit, "Edit" becomes <strong>Save</strong> (enabled as soon as you change something, including photos, the cover or the video) and "Delete" becomes <strong>Cancel</strong> (discards the changes). Species and Spots work the same way.</p>
+<p>When deleting, the <strong>"Also delete from the cloud"</strong> box (ticked by default) decides whether your cloud copy is deleted too, not just the one on your phone. If you are offline at that moment, the app warns you and does it by itself as soon as you are back online or reopen the app. The same applies to Spots, Species, Blanks and Big bites.</p>
+<p><strong>Delete several at once</strong>: long-press a card (or tap ⋮) and choose <strong>Delete several</strong>, the last option in the menu. The screen switches to selection mode with that card already ticked: tap any others you want, use <strong>All</strong> to tick or untick them all and press the red 🗑 button with the number. You confirm once, with the same cloud checkbox, and they are deleted with the same rules as one by one. <strong>Cancel</strong> leaves selection mode. It is available in Catches, Species (with the “Also delete their catches” checkbox: if you leave it unticked, species with catches are not deleted), Spots, Blanks, Baits and lures and the rest of Equipment.</p>
+<h3>Import my catches</h3>
+<p>Do you have photos in your gallery of fish from before you used Capturia? With the Capturia button (middle of the bottom bar) &gt; <strong>🖼️ Import photo</strong> (or with <strong>Share → Capturia</strong> from the gallery) you pick the photos and the app groups them into catches by the time they were taken; before importing you can split or merge them. On Android you can also pick a whole folder. Imported catches come in without a spot and marked as <strong>pending</strong> (yellow border in the list) until you complete them. They don't carry the ✅ badge and they follow your plan's limits.</p>
+</div>
+<div class="tarjeta">
+<h2 id="blanks-and-big-bites">Blanks and big bites</h2>
+<p>Not everything is catches: in Blanks you also keep the days when nothing bit. A <strong>blank</strong> records the date, the spot, the fishing hours and the day's conditions, just like a catch but without a fish. Over time it helps you learn which conditions do not work at each spot.</p>
+<p>A <strong>big bite</strong> is the one that got away: you felt the pull or your line broke, but the fish never came out. You can note the species you suspect it was and whether the line broke. Both are recorded from the same screen, with the big-bite switch, and the list is filtered with <strong>All / Blanks / Bites</strong>.</p>
+<p>In a blank you can set the <strong>species</strong> you were after; if you do not choose one, it stays as <strong>All</strong>. At the top of the list, next to the <strong>Spots</strong> filter, there is a <strong>Species</strong> filter: it shows the blanks for that species (and those set to «All») and the big bites where you marked it as a suspect. To record a new one, tap the <strong>+ 👎</strong> button.</p>
+</div>
+<div class="tarjeta">
+<h2 id="calendar">Calendar</h2>
+<p><strong>Calendar</strong> (bottom bar &gt; My fishing) opens a monthly view with a coloured dot for every day you recorded something: catches, blanks and big bites. Tap a day to see what you noted and open that record read-only.</p>
+</div>
+<div class="tarjeta">
+<h2 id="species">Species</h2>
+<p>The Species screen shows <strong>your catalogue</strong>: the species on your phone (the five you start with, the ones you add from the public list and the ones you create yourself). Each card shows the photo, the type, how many catches you have and the <strong>minimum size for your area</strong>. It syncs with your cloud copy manually or automatically, depending on Settings.</p>
+<p>Use the <strong>magnifying glass</strong>, next to “All species”, to search by common or scientific name. Tap a card to open <strong>View species</strong>: at the top you have <strong>Edit</strong>, <strong>Delete</strong> and the icon to send it to a buddy. Deleting a species shows the same notice as Spots and Catches, with the option to delete it from the cloud too. If it has catches, they are deleted with it: the app tells you how many and asks you to type the confirmation word.</p>
+<h3>Public species list (official catalogue)</h3>
+<p>This is Capturia’s official catalogue, reviewed by the team and with a photo of each species. It’s on Home, in the <strong>🐟 Official catalog</strong> shortcut, from the Plus plan.</p>
+<ul>
+<li><strong>Area</strong>: the list is filtered by area (European Atlantic, Cantabrian Sea, Mediterranean…). Yours is selected when you open it; you can pick another one or “All zones”. You can also search by name and filter by type.</li>
+<li><strong>More information</strong>: tap a species’ name (or the ▾ arrow) to expand its card, with a large photo, the name, the scientific name, the type, where it lives and the minimum size. <strong>📖 In depth</strong> opens its full profile: key facts, how to recognise it, where it lives, what it eats, how it breeds, how to fish for it and a fun fact. If it has no profile yet, the button is dimmed.</li>
+<li><strong>Add to your catalogue</strong>: tap ⊕. You get your own copy, which you can edit or remove whenever you like. Species you already have don’t appear in the list; turn on “Also show the ones I already have” to see them marked with ✓.</li>
+</ul>
+<p><strong>Official species or your own?</strong> If the species is in the public list, add it from there: it comes with its photo, its name in your language, its scientific name and its minimum sizes by area, kept up to date by the Capturia team. Only create one yourself if it isn’t there; if you make it public, you propose it for the catalogue and the team reviews it. When you choose an official species in a catch (also with What fish is it?), it’s added to your catalogue automatically, without duplicates if you already had it. If the catalogue changes the photo of a species you have, editing it offers <strong>Use the official photo</strong>: your photo is never changed unless you choose to.</p>
+<p>If you create a species by hand and its name matches one in the official catalogue, the app warns you: <strong>Use the official one</strong> adds it to your species with its photo, sizes and fact sheet, and <strong>Create mine</strong> carries on with yours. If you propose as public a species that was already in the catalogue, the team will let you know instead of verifying it.</p>
+<h3>Minimum size for your area</h3>
+<p>The same species can have different minimum sizes depending on where it’s caught (for example, the axillary seabream: 17 cm in general and 25 cm in the Cantabrian Sea). That’s why official species have a size for each area, and the <strong>In depth</strong> profile shows all of them, with yours highlighted.</p>
+<ul>
+<li><strong>Your area</strong> comes from the country and region you chose when you started. Change it in Settings &gt; <strong>My fishing area</strong>.</li>
+<li><strong>In a catch</strong>, below the length you’ll see the minimum size for the chosen spot (its area is worked out from the spot’s location). If the length or weight is below it, the notice turns red.</li>
+<li>The area is worked out on your phone and is not sent anywhere.</li>
+</ul>
+<p>Sizes are a guide only: always check the current regulations for your area. Species you create yourself have a single size, the one you type.</p>
+<p>How many species you can have in your catalogue depends on your plan (see Plans). Official catalogue names are shown in your language when a translation exists; species you create are shown as you wrote them.</p>
+</div>
+<div class="tarjeta">
+<h2 id="que-pez-es">What fish is it? AI identification</h2>
+<p>Caught a fish and don't know what it is? Take a photo and the AI tells you which species it is. The tool is on Home (the <strong>What fish is it?</strong> button, which you can hide in Settings &gt; Top buttons), in the Capturia button (middle of the bottom bar) and inside <strong>New catch</strong> and <strong>New species</strong>, next to the species field.</p>
+<p>Take a photo with the camera or pick one from your gallery and tap <strong>Identify species</strong>. In a few seconds you see up to 3 possible species, from most to least likely, with the % confidence, your photo next to the official catalogue one, the features it looks at and the approximate minimum size for your area (always check it against current regulations). For better results: the whole fish, side-on, in good light, with the fins clearly visible.</p>
+<p>From a catch, <strong>That's it</strong> fills in the species and, if it is from the official catalogue, adds it to your species. When creating a species, <strong>Use this species</strong> fills in the name, scientific name and type. From the standalone tool you can <strong>share</strong> the result with a friend. If you're not convinced, <strong>Try Google Lens</strong> gives you a free second opinion.</p>
+<p>Identifications per month: Free 2, Plus 10 and Premium 50. The counter resets every month and, if an identification fails because of an error, it isn't counted. The photo is sent reduced and without hidden data (EXIF) only to analyse it, and it isn't stored; for the minimum size your approximate area is used, never your exact location. It needs an internet connection.</p>
+</div>
+<div class="tarjeta">
+<h2 id="estadisticas">Advanced statistics</h2>
+<p>Advanced statistics (<strong>Premium</strong> only) analyse your catches to tell you when and in which conditions you catch the most. They are in the bottom bar &gt; Plan &gt; <strong>📊 Statistics</strong> and in the Home shortcut.</p>
+<p>At the top you choose the species (all or one) and the period (last year, last 3 years or all). The <strong>summary</strong> shows the number of catches, different spots, average weight and heaviest weight, and <strong>When they bite most</strong> tells you what repeats most often (time, moon, tide, wind…) when there are at least 3 catches with that data.</p>
+<p>Below you have catches by month (the best month highlighted), by time of day (morning 6–14 h, afternoon 14–21 h, night 21–6 h) and two collapsible sections for weather and sea: wind, rain, clouds, moon phase, sea state, swell, wave period, tide, water clarity and colour. The more data you record in your catches, the more accurate they get. <strong>All users</strong> mode shows statistics for everyone's public catches around your location, a point on the map or one of your spots (10 to 100 km, official catalogue species only). The data is anonymous, with no names or exact points, and you need to contribute at least 3 public catches to see it.</p>
+<p><strong>By spot type</strong> and <strong>By lure type</strong> show how many catches you have and their average weight for each type (beach, rocks, harbour…; soft plastic, jig, minnow…), including your own types ★. Only catches with a lure count in the lure one.</p>
+</div>
+<div class="tarjeta">
+<h2 id="capturas-publicas">Public catches</h2>
+<p>A map of the public catches of every Capturia angler, grouped by area: which species are caught in each area, how many and at what average weight. It's on Home, in the <strong>🌍 Public catches</strong> shortcut, and it's a <strong>Premium</strong> feature.</p>
+<ul>
+<li><strong>To see it</strong> you need to have contributed at least 3 public catches: set a catch's visibility to <strong>Public (map)</strong> or <strong>Buddies and public</strong>. It needs a spot with a location, date, time and weight. Any plan can contribute.</li>
+<li><strong>Period</strong>: month, 3 months, year or all. <strong>Area size</strong>: 10, 25, 50 or 100 km.</li>
+<li>Tap an area to see the total and, by species, the number of catches and the average weight.</li>
+</ul>
+<p>It's always anonymous: only areas with at least 3 catches from 2 different anglers are shown, and nobody ever sees who caught what or the exact spot. When you contribute a catch, Capturia keeps an anonymous copy (species, weight, place, date and time, no photos) even if you later delete it or make it private.</p>
+</div>
+<div class="tarjeta">
+<h2 id="planificando">Forecast, weather and tides</h2>
+<p>The <strong>Plan</strong> tab of the bottom bar helps you decide when and where to go. You need spots with a location (GPS or map).</p>
+<h3>🔮 Fishing activity</h3>
+<p>It scores each hour from 0 to 100 at your spots by combining solunar periods, sunrise and sunset, moonrise and moonset, the moon phase, pressure, wind and, at sea, tides and waves. At the top you choose the spot and the day (each day with its stars, from 1 to 5); the chart has one bar per hour and, when you tap it, explains what adds and what subtracts. Below are up to 3 highlighted time windows and, at sea, the high and low tides. With Premium the forecast also learns from your catch history at that spot. The last spot you check becomes your main spot: it appears on the Home card and is the one used for your best-hour alert (switch at the bottom of the screen).</p>
+<h3>🌦️ Weather &amp; sea</h3>
+<p>Plan your session: choose the spot, day, start time and duration, and you'll see a summary (average wind and gusts, waves, water temperature), danger warnings (thunderstorm, strong gusts, rough sea, swell, fog), the rain with the longest dry window, the tides that fall within your session, the weather hour by hour and how the pressure changes. Beyond 5 days it's only a trend. Weather and sea data come from Stormglass.</p>
+<h3>🌊 Tide tables</h3>
+<p>For your sea spots: each high and low tide with its approximate time to the minute and its height, plus the day's range and curve. If the pressure is low or high, the table tells you how many centimetres higher or lower the sea will be. These are the tides of the nearest station (Stormglass) and, on coasts with tides, you also see the <strong>coefficient</strong>, calculated from the Brest tides as in the official tables. They are approximate: they don't replace the official port tables for navigation.</p>
+<p>Forecast days: <strong>Plus 4</strong> and <strong>Premium 8</strong> (fishing, weather and tides). With Free you can see what each screen offers and its plan.</p>
+</div>
+<div class="tarjeta">
+<h2 id="alertas">Condition alerts</h2>
+<p>Tell Capturia what sea, weather and tide you're looking for at one of your spots and it will send you a notification, even with the app closed, when the forecast matches. They're in the bottom bar &gt; Plan &gt; <strong>🔔 My alerts</strong> and on each spot with a location (<strong>Condition alerts</strong> card). They're a <strong>Premium</strong> feature: up to 3 active at a time.</p>
+<ul>
+<li><strong>Conditions</strong> (choose only the ones you care about): wave height and period, swell direction, sky (clear or cloudy), rain (none, light or heavy), maximum wind and tide (rising, falling, high or low tide ±1 h). Rivers, reservoirs and lakes have no sea data.</li>
+<li><strong>Before and after</strong>: before a sharp pressure change (3, 4 or 6 hPa in the next 6 hours), after a storm (several days of big waves that ended yesterday or the day before) or after several days of rain.</li>
+<li><strong>Time window</strong> (optional), <strong>minimum duration</strong> in a row and how far ahead to check the forecast: today, until tomorrow or the next 3 days.</li>
+</ul>
+<p>We check the forecast every 6 hours and alert you only once per alert and day; tap the notification to see the time window, why it's met and the hour-by-hour data. Each alert lasts 1 month: a few days before it ends we remind you to <strong>renew</strong> it with one tap. You can pause it whenever you like; paused or expired alerts don't count towards the limit. To check it we store the spot's name and coordinates on our server, and they're deleted when you delete the alert.</p>
+</div>
+<div class="tarjeta">
+<h2 id="jornada">Fishing day</h2>
+<p>For when you're out fishing: bottom bar &gt; Plan &gt; <strong>🏁 Fishing day</strong>. Choose the spot (if you're within 300 m of one, it's already selected) and, if you're out with a Capturia guide, the guide. Then tap <strong>Start fishing day</strong>.</p>
+<ul>
+<li>At the top you see the spot (tap it to change it if you move) and how long you've been fishing. While it lasts, Home shows the “Fishing day in progress” banner.</li>
+<li><strong>Conditions now</strong> (from Plus): air temperature, wind, waves and the next high or low tide. On rivers and reservoirs, only air and wind.</li>
+<li><strong>Log catch</strong> opens New catch with the spot filled in and takes you back to the fishing day when you save. Today's catches you log from anywhere else in the app while a fishing day is in progress are saved in it too.</li>
+<li><strong>Blank</strong> opens the form with the spot, start time and hours so far; <strong>What fish is it?</strong> identifies a species from a photo, and <strong>Quick photo</strong> takes the photo and saves it straight away as a pending catch, so you can complete it later from Catches.</li>
+<li><strong>End fishing day</strong>: you can add a note. If you haven't logged anything, it offers to record it as a blank.</li>
+</ul>
+<p>Below “Start fishing day” you'll find your <strong>previous fishing days</strong> (date, spot, duration and fish); tap one to delete it, and its catches and blanks are not deleted. Fishing days are stored on your phone and uploaded with your backup. If you went with a guide, the day counts, anonymously, towards the stats on their profile.</p>
+</div>
+<div class="tarjeta">
+<h2 id="aprendiendo">Knots and fishing guides</h2>
+<p>In the menu (☰) &gt; <strong>Learning</strong>, for every plan and offline:</p>
+<ul>
+<li><strong>🪢 Knots</strong>: the most common ones, grouped by use (tying the hook, joining lines, loops, and lures and spade-end hooks), each drawn step by step. The braid is blue and the leader orange.</li>
+<li><strong>Fishing guides</strong>: Gear (hooks, rods, reels and accessories), Baits and lures (natural baits, hard and soft lures) and Getting ready (how to read forecasts). They keep growing little by little.</li>
+</ul>
+<p>On Home, <strong>Learn how to use Capturia</strong> also has visual guides for every part of the app.</p>
+</div>
+<div class="tarjeta">
+<h2 id="equipment">Equipment</h2>
+<p>In the bottom bar &gt; My fishing, <strong>My gear</strong> gathers what you take fishing: baits and lures, rods, reels and lines, and Other.</p>
+<h3>Baits and lures</h3>
+<p>Here you keep your own catalogue of baits (worms, sardine, squid…) and lures (soft plastics, minnows, jigs…). The button at the top switches the filter between <strong>All</strong>, <strong>Lures</strong> and <strong>Baits</strong>, and next to it <strong>+ New</strong> creates one:</p>
+<ul>
+<li>Choose whether it is a <strong>lure</strong> or a <strong>bait</strong> (this can't be changed later).</li>
+<li><strong>Name</strong> and <strong>description</strong> (colour, size, weight, how you use it…).</li>
+<li>For a lure, its <strong>type</strong> (popper, soft plastic, spoon, jig, minnow…), optional.</li>
+<li><strong>Photo</strong>, optional.</li>
+</ul>
+<p>Each card shows the photo, name, description and in <strong>how many catches</strong> you've used it. When you record a catch, pick the lure and/or bait you caught it with (both optional) and, over time, you'll see which one works best for you. If you delete one you've already used, your catches are not deleted: they simply no longer have that bait or lure.</p>
+<p>Limits: 5 baits and lures in total on Free, 100 on Plus and unlimited on Premium.</p>
+<p><strong>Your own lure types ★</strong> (from the Plus plan): if your lure doesn't fit any type, tap <strong>+ New</strong> in the type picker and create your own (for example, “Squid jig”). With <strong>My lure types</strong> you rename or delete them; if you delete one, the lures using it switch to “Other”, which is also among Capturia's types.</p>
+<p><strong>Craftsman lures</strong>: if your lure is a piece from the catalogue of a Capturia craftsman, choose it in the lure form and it will be linked to it. The craftsman only sees anonymous stats of the catches made with their pieces.</p>
+<h3>🔧 Rod and reel servicing</h3>
+<p>On each rod or reel, the <strong>Servicing</strong> card keeps its history: date, workshop (one of Capturia's workshops or a name you type), work done, price, days at the workshop and how long the warranty lasts. With <strong>Remind me to service it</strong> (every 3, 6, 12 or 24 months) your phone lets you know when it's due. It's stored on your phone and uploaded with your backup. If you choose a Capturia workshop, your repair counts towards its anonymous stats, never who you are. If you delete the rod or reel, its history is deleted too.</p>
+</div>
+<div class="tarjeta">
+<h2 id="mis-documentos">My documents</h2>
+<p>Store your fishing licence, insurance or permits so you always have them at hand, even without signal. They're in the avatar menu (your photo, top right) &gt; <strong>🪪 My documents</strong>.</p>
+<ul>
+<li><strong>Type</strong> (sea, freshwater or federation licence, insurance, fishing-area permit, boat papers, boating licence or other), name, number, issuer, area, issue and expiry dates, linked spot, notes and up to 4 photos.</li>
+<li><strong>Expiry</strong>: each document shows whether it's valid, expiring soon or already expired. We remind you 30 days before, 7 days before and on the day itself, at 10:00. If a permit linked to a spot has expired, we remind you when you log a catch there.</li>
+<li><strong>Lock</strong>: turn on "Ask for fingerprint or PIN to open" and your phone's fingerprint, face or PIN will be required to open them.</li>
+</ul>
+<p>Your documents and their photos are stored <strong>only on this phone</strong>: they aren't uploaded to the cloud, aren't included in the backup and can't be shared. If you uninstall the app or change phones, they're lost. Limit: Free 2, Plus 10 and Premium unlimited.</p>
+</div>
+<div class="tarjeta">
+<h2 id="my-annotations">My annotations</h2>
+<p>Your fishing notebook: jot down anything you want to remember (rigs, ideas, what another angler told you, what to try next time…). It's in the avatar menu (your photo, top right) &gt; <strong>📝 My annotations</strong>, on every plan.</p>
+<ul>
+<li><strong>+ New</strong> creates an annotation with an optional title and the text. Tap one to view it: at the top you have Edit and Delete.</li>
+<li>Your <strong>catch annotations</strong> (the Annotations field of the form) also appear here, with the species and date; from the annotation you can open the catch. If you delete the catch, its annotation is deleted with it.</li>
+<li>At the top you search by any word and filter between <strong>All</strong>, <strong>Standalone</strong> and <strong>Catches</strong>.</li>
+</ul>
+<p>Annotations are <strong>always private</strong>: your buddies don't see them, they aren't sent, they don't go on the Public catches map and they don't appear when you share. They're saved on your phone and, if you have backup (from Plus), in your cloud copy too, so you get them back on a new phone.</p>
+</div>
+<div class="tarjeta">
+<h2 id="buddies">Buddies</h2>
+<p>From the Premium plan you can add buddies (bottom bar &gt; Community &gt; My buddies, searching by username) and send them, with the <strong>Send</strong> button on each record, catches with all their information (including weather and sea data), spots, species and big bites. Users on Plus or higher can receive them.</p>
+<ul>
+<li><strong>When you receive something</strong>, the app tells you when you open it (or right away, if it is already open). You can save it or discard it. If you already have that species or spot, yours is reused instead of creating a duplicate.</li>
+<li><strong>When someone adds you as a buddy</strong>, you get a notice right away (even with the app open), with the option to <strong>Add them too</strong> if your plan allows it.</li>
+<li><strong>Pending requests</strong>: at the very top of My buddies you always have the requests card. Under <strong>Received</strong>, people who have added you and you haven't answered yet: accept (and, if your plan allows it, add them too) or decline (you leave their list; it isn't a block). Under <strong>Sent</strong>, people you've added who haven't accepted you yet; until then they don't receive what you send, and you can cancel the request. In your list, anyone who hasn't accepted you yet has the ⏳ Pending label. If you're not Premium, received requests are in Community &gt; Buddy requests.</li>
+<li><strong>Search by area</strong>: below the search bar, tap <strong>Search by area</strong>, choose the country and, if you like, type the city. You see the anglers in that area who have filled in My area and have “Visible to other users” turned on. Fill in yours so they can find you too.</li>
+<li><strong>Hide</strong> from public search by turning off “Visible to other users” in My profile (at the bottom of the My area card) if you want to use Capturia just as a fishing log: nobody will be able to find you to add you.</li>
+<li><strong>Remove</strong> (X): they stop being your buddy.</li>
+<li><strong>Block</strong> (padlock, under the X): besides removing them, they can no longer add you or send you anything. Items they had not accepted from you yet are cancelled, and the catches and big bites they already accepted are deleted from their cloud and from their phone the next time they open the app. If someone sends you something you don't want, you can also block and report them from the notice itself.</li>
+<li><strong>Unblock</strong>: in the expandable "Blocked users" card. They don't become your buddy again automatically, and what was deleted when blocking is not recovered.</li>
+</ul>
+<p><strong>What you share</strong>: in My buddies, each row has a share icon. Tapping it shows two tabs: <strong>You share</strong>, your catches with Buddies or Buddies and public visibility (all your buddies see them), and <strong>Shares with you</strong>, the ones that buddy lets their buddies see. What you have sent each other directly still appears when you tap the row.</p>
+<h3>🌍 Public profile</h3><p>From Plus you can create your <strong>public profile</strong>, a page so other anglers can get to know you, in Community &gt; <strong>My public profile</strong> (or from the 🌍 in the centre button). It has a background image, your avatar, your area and how long you have been fishing, your fishing styles, a short description, up to 3 featured catches (only a copy of the photo, species and weight is published; never the spot or the date), your favourite species and gear, and your social media. If you want, also your numbers (catches, species, fishing days and best catch) and the professionals you follow, and you earn <strong>badges</strong> from your catches. You choose whether <strong>only your buddies</strong> or <strong>everyone</strong> on Plus or higher can see it, and you can turn it off at any time. <strong>Share my profile</strong> creates a card to post on social media.</p><p>If someone has a public profile you can see, a 🌍 appears next to their name in My buddies and in the search results. From their profile you can add them as a buddy, send them a message if you are already buddies, report them or block them. Numbers and badges come from the catches saved in the cloud.</p><h3>Messages</h3>
+<p>A message is a one-off notice, without opening a chat: your phone number (contact card), a short text or a meeting point on the map. They're in the bottom bar &gt; Community &gt; <strong>✉️ Messages</strong>, and from Plus you can send and receive them. The same message can go to several buddies at once (up to 5 with Plus and up to 50 with Premium) or to a whole group from its chat. When you get one, you can reply, call, write on WhatsApp, open the point on the map or remove it. In <strong>Sent messages</strong> you see who has read it. If there's no connection, the message stays pending and is sent automatically when you're back online. Don't confuse them with <strong>My annotations</strong>, which are personal notes only you can see.</p>
+<h3>Groups</h3>
+<p>Groups are chats between anglers. From the Plus plan you can see your groups, <strong>find</strong> public groups (filtering by water: fresh, salt or general, and by area) and join them, up to 2 public and 2 private at a time. From Premium you can <strong>create groups</strong> (up to 3, with up to 50 members), public or private, and invite your buddies first and then anyone you search for by username. The group's creator can moderate the chat and delete messages. Catches, spots and species shared in the chat are only shown in full to Premium users.</p>
+<h3>Meetups</h3>
+<p>A meetup is a fishing plan with a date, time, place (or your location) and a comment. From Premium you create it in the bottom bar &gt; Community &gt; <strong>📍 Meetups</strong> and invite your buddies; from Plus you can receive invitations and reply <strong>I'm in</strong> or <strong>Can't make it</strong>. In the list you see who's going (✓), who isn't (✕) and who hasn't replied (?). You can change your answer and the organiser can cancel it. Meetups are deleted automatically 3 days after their date.</p>
+</div>
+<div class="tarjeta">
+<h2 id="profesionales">Professionals</h2>
+<p>In the bottom bar &gt; <strong>Professionals</strong> you have the directory of guides, spearfishing shops, influencers, repair workshops, craftsmen and fishing shops verified by Capturia. Each profile shows what the professional has chosen to publish: contact, opening hours and whether it is open now, what they offer, languages and social media. <strong>Get directions</strong> opens their Google Maps listing or, if they have none, searches for their name and address.</p>
+<ul>
+<li><strong>🚤 Guides</strong>: trips with duration and price, what's included, techniques and species, season, level, whether it suits children, meeting point, boat and how to book. The <strong>🛡️ Documents checked by Capturia</strong> badge means we've checked their qualification and insurance, and it's only shown while the insurance is valid. When you start a fishing day you can say which guide you're out with.</li><li><strong>🤿 Spearfishing</strong>: shops specialised in spearfishing, with the same profile as a shop (opening hours, services, brands…).</li>
+<li><strong>🔧 Repairs</strong>: what they repair, which brands they're an official service centre for, quote, turnaround, warranty, shipping, guide prices, gallery and the shops where you can drop off and collect your gear.</li>
+<li><strong>🪝 Craftsmen</strong>: specialities, how they sell (made to order, in stock, personalised, shipping) and their catalogue of pieces, which you can link to your lures.</li>
+<li><strong>📱 Influencers</strong>: their social networks with followers, the content they make, featured videos, discount codes (tap to copy) and whether they work with brands. The <strong>✔️ Followers checked by Capturia</strong> badge means we've checked their numbers.</li>
+<li><strong>🏪 Shops</strong>: opening hours, holiday closures, services (live bait, licences, line spooling…) and the workshops that use them as a drop-off point.</li>
+</ul><p><strong>Filters</strong>: in Shops and Spearfishing you can filter by open now, online shop, service, fishing style and province; in Guides, by fishing style and province.</p>
+<p><strong>Anonymous stats</strong>: a guide's profile shows data from the fishing days spent with them; a workshop's, from the servicing logged with them; and a craftsman's, from the catches made with their pieces. They're only shown with data from several different people and never reveal who anyone is.</p>
+<p><strong>Follow</strong>: with the <strong>Follow</strong> button on a profile you get the updates that professional sends (2 a week at most): a new video, a giveaway, a trip… They only know how many people follow them, never who. You can see them, and unfollow, in Settings &gt; Professionals you follow.</p>
+<p><strong>Hide</strong>: if you don't want to see a professional, open their profile and tap <strong>Don't show this professional</strong>; you can also hide a whole type. Undo it in Settings &gt; Hidden professionals.</p>
+<p><strong>Are you a professional?</strong> With Premium you can create your profile, of any type, in the avatar menu &gt; <strong>🔧 My professional profile</strong>. It stays pending until we verify it: write to us by WhatsApp or email with the buttons on that screen. Once it is verified, a section with everything you can do as a professional will appear in this manual.</p>
+</div><div class="tarjeta solo-pro" hidden=""><h2 id="mi-ficha-profesional">🔧 Your professional profile</h2><p>You only see this section in the app because your professional profile is verified.</p><ul><li><strong>Changes</strong>: whatever you change in My professional profile is published straight away and we review it afterwards. Guides, workshops, craftsmen and influencers also have a section with their own details; internal data (billing, documents, rates for brands…) is only seen by you and the Capturia team.</li><li><strong>Get directions</strong>: paste your business’s <strong>Google Maps link</strong> (in Google Maps, find your business and tap Share &gt; Copy link). The “Find my business in Google Maps” button opens the search for you. Without it, your name and address are searched instead.</li><li><strong>📱 Your QR to link customers</strong>: in My professional profile, below the profile status, you have your QR and your code. Whoever scans it lands on capturia.es with your code and, if they sign up with it, they are linked to you; if they already use Capturia, they can link in My profile &gt; Professional who recommended Capturia. Tap it to see it full screen or share it to print it. The profile card shows how many users have come through you.</li><li><strong>My QR at hand</strong>: add the <strong>📱 My QR</strong> shortcut to your Home screen (Settings &gt; Home screen layout) or to the centre button (Settings &gt; Centre bar button) to open it full size in two taps.</li><li><strong>Notices to your followers</strong>: from My professional profile you can send notices to the people who follow you (at most 2 a week).</li><li><strong>Guides</strong>: we remind you 30 and 7 days before your insurance expires, and on the day it expires.</li></ul></div>
+<div class="tarjeta">
+<h2 id="plans">Plans</h2>
+<p>Capturia has three plans. These are their main limits:</p>
+<div class="tabla-scroll"><table>
+<tr><th>Plan</th><th>Spots and species</th><th>Catches, blanks and big bites</th><th>Photos per catch</th><th>Cloud</th></tr>
+<tr><td>Free</td><td>5 of each</td><td>10 of each</td><td>1</td><td>No cloud</td></tr>
+<tr><td>Plus</td><td>250 spots / 200 species</td><td>500 of each</td><td>3</td><td>500 MB</td></tr>
+<tr><td>Premium</td><td>Unlimited</td><td>Unlimited</td><td>8 + video</td><td>2 GB</td></tr>
+</table></div>
+<p><strong>Plus</strong> adds backup, the official catalogue, groups and messages, app backgrounds, and 4 days of fishing, weather and tide forecasts. <strong>Premium</strong> adds everything without limits, video, advanced filters, buddies (sending catches, spots and species), creating groups and meetups, advanced statistics, the public catches map, condition alerts, 8 forecast days, arranging your Home screen and your own background photo.</p><p>From <strong>Plus</strong> you also get your <strong>public profile</strong>, and with <strong>Premium</strong> you choose the shortcuts of the <strong>centre button</strong> in the bar.</p>
+<p><strong>Plus and Premium are subscriptions</strong>, monthly or yearly (yearly works out cheaper). If you've never had a subscription, the first month of a monthly plan is free (one trial per person). You pay with your Google Play or App Store account; the subscription renews automatically unless you cancel it at least 24 hours before the end of the period, and if you cancel you keep your plan until the paid period ends. You can go straight from Free to Premium. Everything is in the avatar menu &gt; <strong>Subscription &amp; plan</strong>, where you can also manage or cancel your subscription and <strong>restore purchases</strong> on a new phone.</p>
+<p>Offline, the app respects your plan until the date when what you paid for or were given ends (for up to 30 days without connecting); as soon as there's a connection, the server has the final say.</p>
+</div>
+<div class="tarjeta">
+<h2 id="settings">Settings</h2>
+<p>From your avatar menu you open Settings, where you can change:</p>
+<ul>
+<li>The app's <strong>language</strong> and <strong>theme</strong> (light or dark).</li>
+<li><strong>Colour customisation</strong>: colour of the header and bottom bar, bar icons in white or black (all plans; in dark mode they turn white automatically) and card colour (from Plus). "Restore original colours" brings back the defaults.</li>
+<li><strong>App background</strong>: preset backgrounds or a colour (from Plus), or your own photo from the camera or gallery (from Premium). Preset backgrounds come from Pixabay.</li>
+<li><strong>Top buttons</strong>: what appears at the top of Home (today's forecast, Learn how to use Capturia and What fish is it?).</li>
+<li><strong>Home screen layout</strong> (Premium): which shortcuts appear on Home and in what order; <strong>Reset</strong> brings back the usual grid. It's saved on this phone.</li><li><strong>Centre bar button</strong> (Premium): which 5 shortcuts appear when you tap the centre button; position 3 is the big one. “Restore” brings back the defaults. Saved on this phone.</li>
+<li><strong>Side menu order</strong>: drag the side menu sections into the order you want.</li>
+<li><strong>Card actions</strong>: if you want to see the pencil and bin again in the lists, or the send and share icons.</li>
+<li><strong>Automatic upload</strong> to the cloud (from Plus). If you don't turn it on, you can save and restore your copy manually from the side menu &gt; Backup or from Home.</li>
+<li><strong>My fishing area</strong>: the area used to show minimum sizes. By default it's "Automatic", based on the country and region you chose when you started. It's only saved on this phone.</li>
+<li><strong>Hidden professionals</strong>: which types of professional you see and the professionals you've hidden, with “Show again”.</li>
+<li><strong>Professionals you follow</strong>: who you follow, with “Unfollow”.</li>
+</ul>
+<p><strong>Notifications</strong>: they have their own card in Settings (tap it to expand it), with a <strong>main switch</strong> and, below it, one for each type of alert. Everything is on by default. Your phone alerts you even when Capturia is closed when <strong>your best fishing hour starts</strong> (days with 3★ or more at your main Forecast spot) and, from Plus, when a buddy sends you something (catch, spot, species or big bite), you get a private message or a meetup, someone adds you as a buddy or invites you to a group, one of your species is reviewed or, with Premium, one of your alerts is met or about to expire. From Plus you choose which of these alerts you want to get; that choice is saved in your account and applies to all your phones. <strong>If you turn off the main switch, you get no alerts at all</strong>, not even the best-hour one. When you log out, that phone stops receiving them. Expiry reminders for My documents come from the phone itself.</p>
+</div>
+<div class="tarjeta">
+<h2 id="about-capturia">About Capturia</h2>
+<p>In the avatar menu (your photo, top right) &gt; 🧭 About Capturia (or the About button on Home) you'll find the installed version, what's new, the privacy policy, credits and licences, and how to write to us, rate the app or share it with your friends.</p>
+</div>
+<div class="tarjeta">
+<h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<p><strong>Do I lose my data if I delete the app or change phones?</strong> No, as long as you have your copy in the cloud: your data is saved on your phone first and, with the backup, in the cloud too. On a new phone, sign in and use Restore fishing data (side menu &gt; Backup, or the Home button).</p>
+<p><strong>If I delete a catch that is already in the cloud, is it deleted there too?</strong> Yes, if you leave the "Also delete from the cloud" box ticked when confirming the deletion.</p>
+<p><strong>Can I use Capturia offline?</strong> Yes, to record and look up your data. Syncing with the cloud (uploads, backups and pending deletions) happens by itself as soon as you are back online.</p>
+<p><strong>What does the ✅ on a photo mean?</strong> That the photo was taken with the camera from Capturia when the catch was recorded, not uploaded from the gallery. It is not absolute proof, but it is a good sign that the photo is genuine.</p>
+</div>
 </main>
 
 <footer>

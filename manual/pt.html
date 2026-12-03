@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="capturia-manual-version" content="2026-12-01">
+<meta name="capturia-manual-version" content="2026-12-03">
 <title>Manual do utilizador do Capturia</title>
 <link rel="icon" href="/assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -133,6 +133,7 @@
   ol { margin: 6px 0; padding-inline-start: 22px; }
   .tabla-scroll { overflow-x:auto; }
   [dir="rtl"] th, [dir="rtl"] td { text-align: right; }
+  .solo-pro[hidden] { display: none !important; }
 </style>
 <style>/* barra-capturia */
 .cw-barra{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:12px;padding:8px 16px;background:#0b2f40;color:#f7f1e1;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
@@ -149,7 +150,7 @@
 
 <header>
   <h1>🎣 Manual do utilizador do Capturia</h1>
-  <p>Atualizado a 22 de novembro de 2026</p>
+  <p>Atualizado a 3 de dezembro de 2026</p>
   <nav class="idiomas"><a href="es.html" hreflang="es">Español</a> <a href="en.html" hreflang="en">English</a> <a href="fr.html" hreflang="fr">Français</a> <a href="it.html" hreflang="it">Italiano</a> <a href="pt.html" hreflang="pt" class="activo">Português</a> <a href="de.html" hreflang="de">Deutsch</a> <a href="ar.html" hreflang="ar">العربية</a></nav>
 </header>
 
@@ -157,329 +158,363 @@
      (con copia guardada para leerlo sin conexión). Generado a partir del manual en Claude Docs. -->
 <main id="contenido-manual">
 <div class="tarjeta">
-    <h2 id="indice">Índice</h2>
-    <ul class="indice">
-      <li><a href="#bem-vindo">Bem-vindo</a></li>
-      <li><a href="#primeiros-passos">Primeiros passos</a></li>
-      <li><a href="#navegar-na-app">Navegar na app</a></li>
-      <li><a href="#pesqueiros">Pesqueiros</a></li>
-      <li><a href="#o-meu-perfil">O meu perfil</a></li>
-      <li><a href="#capturas">Capturas</a></li>
-      <li><a href="#zeros-e-grandes-fisgadas">Zeros e grandes fisgadas</a></li>
-      <li><a href="#calendario">Calendário</a></li>
-      <li><a href="#especies">Espécies</a></li>
-      <li><a href="#que-pez-es">Que peixe é?</a></li>
-      <li><a href="#estadisticas">Estatísticas avançadas</a></li>
-      <li><a href="#capturas-publicas">Capturas públicas</a></li>
-      <li><a href="#planificando">Previsão, tempo e marés</a></li>
-      <li><a href="#alertas">Alertas</a></li>
-      <li><a href="#aprendiendo">Nós e guias</a></li>
-      <li><a href="#equipamento">Equipamento</a></li>
-      <li><a href="#mis-documentos">Os meus documentos</a></li>
-      <li><a href="#as-minhas-anotacoes">As minhas anotações</a></li>
-      <li><a href="#companheiros">Companheiros</a></li>
-      <li><a href="#planos">Planos</a></li>
-      <li><a href="#definicoes">Definições</a></li>
-      <li><a href="#sobre-o-capturia">Sobre o Capturia</a></li>
-      <li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
-    </ul>
-  </div>
-
-  <div class="tarjeta">
-    <h2 id="bem-vindo">Bem-vindo</h2>
-    <p>O Capturia é o teu diário de pesca digital: regista os teus pesqueiros, as tuas capturas (com fotos, peso e as condições do dia) e também aqueles dias em que nada picou. Tudo fica guardado no teu telemóvel e, se quiseres, com cópia na nuvem. Com o tempo, torna-se o teu próprio histórico de pesca: que espécie pica melhor em que pesqueiro, com que maré, com que vento.</p>
-    <p>Este manual vai crescendo aos poucos, à medida que a app cresce.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="primeiros-passos">Primeiros passos</h2>
-    <ol>
-      <li>Ao abrir a app escolhes o idioma (aparece o do teu telemóvel; podes mudá-lo depois nas Definições) e se <strong>já tens conta</strong> ou <strong>és novo</strong>. Se já tens conta, inicias sessão com <strong>Continuar com o Google</strong> ou com o teu email e passas diretamente para o Início.</li>
-      <li>Se és novo, escolhe à mão a tua <strong>zona de pesca</strong> (continente, país e, em Espanha, comunidade autónoma), onde costumas pescar e o aspeto da app (claro ou escuro, que mudas quando quiseres nas Definições).</li>
-      <li>Escolhe o teu <strong>tipo de pescador</strong>: costa, rio, embarcação ou caça submarina. O formulário de captura adapta-se à tua forma de pescar (vê O meu perfil).</li>
-      <li>Escolhe o teu <strong>nome de utilizador</strong>: a app verifica logo se está livre. Depois de definido, já não pode ser alterado. No mesmo ecrã indicas o teu país e a tua cidade e se queres que outros pescadores te encontrem. Depois crias a tua conta com o Google ou com o teu email.</li>
-      <li>O teu catálogo começa com cinco espécies já carregadas: Dourada, Robalo, Lula, Polvo e Salmão.</li>
-      <li>Começas no plano Free. O teu plano está no menu do avatar &gt; Subscrição e plano.</li>
-    </ol>
-  </div>
-  <div class="tarjeta">
-    <h2 id="navegar-na-app">Navegar na app</h2>
-    <ul>
-      <li><strong>Início</strong>: em cima, a previsão de hoje do teu pesqueiro principal e os botões <strong>Aprende a utilizar o Capturia</strong> e <strong>Que peixe é?</strong> (ocultas-os em Definições &gt; Botões superiores). Por baixo, uma grelha de atalhos para o que mais usas; os que o teu plano não inclui têm um cadeado. Com Premium escolhes que atalhos vês e por que ordem: mantém um premido ou vai a Definições &gt; Organização do ecrã inicial.</li>
-      <li><strong>Barra inferior</strong>, com cinco botões. Quatro abrem uma lista com as suas opções (toca numa para lá ires; as que têm ⌄ abrem-se) e o do centro, com o logótipo do Capturia, abre um leque com as ações rápidas. Para fechar, toca fora ou no mesmo botão. O separador do ecrã onde estás fica destacado.
+<h2 id="indice">Índice</h2>
+<ul class="indice">
+<li><a href="#bem-vindo">Bem-vindo</a></li>
+<li><a href="#primeiros-passos">Primeiros passos</a></li>
+<li><a href="#navegar-na-app">Navegar na app</a></li>
+<li><a href="#pesqueiros">Pesqueiros</a></li>
+<li><a href="#o-meu-perfil">O meu perfil</a></li>
+<li><a href="#capturas">Capturas</a></li>
+<li><a href="#zeros-e-grandes-fisgadas">Zeros e grandes fisgadas</a></li>
+<li><a href="#calendario">Calendário</a></li>
+<li><a href="#especies">Espécies</a></li>
+<li><a href="#que-pez-es">Que peixe é?</a></li>
+<li><a href="#estadisticas">Estatísticas avançadas</a></li>
+<li><a href="#capturas-publicas">Capturas públicas</a></li>
+<li><a href="#planificando">Previsão, tempo e marés</a></li>
+<li><a href="#alertas">Alertas</a></li>
+<li><a href="#jornada">Jornada de pesca</a></li>
+<li><a href="#aprendiendo">Nós e guias</a></li>
+<li><a href="#equipamento">Equipamento</a></li>
+<li><a href="#mis-documentos">Os meus documentos</a></li>
+<li><a href="#as-minhas-anotacoes">As minhas anotações</a></li>
+<li><a href="#companheiros">Companheiros</a></li>
+<li><a href="#profesionales">Profissionais</a></li><li class="solo-pro" hidden=""><a href="#mi-ficha-profesional">🔧 A tua ficha profissional</a></li>
+<li><a href="#planos">Planos</a></li>
+<li><a href="#definicoes">Definições</a></li>
+<li><a href="#sobre-o-capturia">Sobre o Capturia</a></li>
+<li><a href="#perguntas-frequentes">Perguntas frequentes</a></li>
+</ul>
+</div>
+<div class="tarjeta">
+<h2 id="bem-vindo">Bem-vindo</h2>
+<p>O Capturia é o teu diário de pesca digital: regista os teus pesqueiros, as tuas capturas (com fotos, peso e as condições do dia) e também aqueles dias em que nada picou. Tudo fica guardado no teu telemóvel e, se quiseres, com cópia na nuvem. Com o tempo, torna-se o teu próprio histórico de pesca: que espécie pica melhor em que pesqueiro, com que maré, com que vento.</p>
+<p>Este manual vai crescendo aos poucos, à medida que a app cresce.</p>
+</div>
+<div class="tarjeta">
+<h2 id="primeiros-passos">Primeiros passos</h2>
+<ol>
+<li>Ao abrir a app escolhes o idioma (aparece o do teu telemóvel; podes mudá-lo depois nas Definições) e se <strong>já tens conta</strong> ou <strong>és novo</strong>. Se já tens conta, inicias sessão com <strong>Continuar com o Google</strong> ou com o teu email e passas diretamente para o Início.</li>
+<li>Se és novo, escolhe à mão a tua <strong>zona de pesca</strong> (continente, país e, em Espanha, comunidade autónoma), onde costumas pescar e o aspeto da app (claro ou escuro, que mudas quando quiseres nas Definições).</li>
+<li>Escolhe o teu <strong>tipo de pescador</strong>: costa, rio, embarcação ou caça submarina. O formulário de captura adapta-se à tua forma de pescar (vê O meu perfil).</li>
+<li>Escolhe o teu <strong>nome de utilizador</strong>: a app verifica logo se está livre. Depois de definido, já não pode ser alterado. No mesmo ecrã indicas o teu país e a tua cidade e se queres que outros pescadores te encontrem. Depois crias a tua conta com o Google ou com o teu email.</li>
+<li>O teu catálogo começa com cinco espécies já carregadas: Dourada, Robalo, Lula, Polvo e Salmão.</li>
+<li>Começas no plano Free. O teu plano está no menu do avatar &gt; Subscrição e plano.</li>
+</ol>
+</div>
+<div class="tarjeta">
+<h2 id="navegar-na-app">Navegar na app</h2>
+<ul>
+<li><strong>Início</strong>: em cima, a previsão de hoje do teu pesqueiro principal e os botões <strong>Aprende a utilizar o Capturia</strong> e <strong>Que peixe é?</strong> (ocultas-os em Definições &gt; Botões superiores). Por baixo, uma grelha de atalhos para o que mais usas; os que o teu plano não inclui têm um cadeado. Com Premium escolhes que atalhos vês e por que ordem: mantém um premido ou vai a Definições &gt; Organização do ecrã inicial.</li>
+<li><strong>Barra inferior</strong>, com cinco botões. Quatro abrem uma lista com as suas opções (toca numa para lá ires; as que têm ⌄ abrem-se) e o do centro, com o logótipo do Capturia, abre um leque com as ações rápidas. Para fechar, toca fora ou no mesmo botão. O separador do ecrã onde estás fica destacado.
         <ul>
-          <li><strong>A minha pesca</strong>: O meu equipamento (canas, carretos e linhas, iscos e amostras, e outros), Calendário, Zeros e grandes picadas, Espécies, Pesqueiros e Capturas.</li>
-          <li><strong>Planear</strong>: Os meus alertas, Estatísticas, Tabelas de marés, Previsão de pesca, Previsão do tempo e Jornada de pesca (em breve).</li>
-          <li><strong>Botão do Capturia</strong> (centro): Início, Importar foto, Nova captura (o botão grande), Que peixe é? e Conta pública (em breve).</li>
-          <li><strong>Comunidade</strong>: Os meus companheiros, Mensagens, Ver grupos, Procurar grupos, Criar grupos e Pescarias.</li>
-          <li><strong>Profissionais</strong>: Guia, Influencer, Reparações, Artesão e Loja (em preparação).</li>
-        </ul>
+<li><strong>A minha pesca</strong>: O meu equipamento (canas, carretos e linhas, iscos e amostras, e outros), Calendário, Zeros e grandes picadas, Espécies, Pesqueiros e Capturas.</li>
+<li><strong>Planear</strong>: Os meus alertas, Estatísticas, Tabelas de marés, Atividade de pesca, Tempo e mar e Jornada de pesca.</li>
+<li><strong>Botão do Capturia</strong> (centro): um leque com 5 atalhos. Por defeito são Início, Importar foto, Nova captura (o botão grande), Que peixe é? e Perfil público. Com o Premium escolhes quais aparecem em Definições &gt; Botão central da barra.</li>
+<li><strong>Comunidade</strong>: Os meus companheiros, O meu perfil público, Mensagens, Ver grupos, Procurar grupos, Criar grupos e Pescarias.</li>
+<li><strong>Profissionais</strong>: Guia, Caça submarina (lojas de caça submarina), Influencer, Reparações, Artesão, Loja e Os meus favoritos.</li>
+</ul>
         As opções de outro plano mostram a sua etiqueta (Plus ou Premium) e, ao tocares nelas, dizem-te que plano as inclui. As Capturas públicas e a Lista pública de espécies estão nos atalhos do Início.</li>
-      <li><strong>Menu lateral</strong> (☰), em secções que se expandem (só uma aberta de cada vez):
+<li><strong>Menu lateral</strong> (☰), em secções que se expandem (só uma aberta de cada vez):
         <ul>
-          <li><strong>Os teus links</strong>: os teus sites favoritos, à distância de um toque (Free 3, Plus 5 e Premium 8).</li>
-          <li><strong>Cópia de segurança</strong>: guardar e recuperar os teus dados de pesca na nuvem (a partir do Plus).</li>
-          <li><strong>Aprender</strong>: nós passo a passo e guias de pesca.</li>
-          <li><strong>Ajuda</strong>: perguntas frequentes e este manual.</li>
-        </ul>
+<li><strong>Os teus links</strong>: os teus sites favoritos, à distância de um toque (Free 3, Plus 5 e Premium 8).</li>
+<li><strong>Cópia de segurança</strong>: guardar e recuperar os teus dados de pesca na nuvem (a partir do Plus).</li>
+<li><strong>Aprender</strong>: nós passo a passo e guias de pesca.</li>
+<li><strong>Ajuda</strong>: perguntas frequentes e este manual.</li>
+</ul>
         Podes mudar a ordem das secções em Definições &gt; Ordem do menu lateral. Em cima tens um atalho para 🏠 Início.</li>
-      <li><strong>Menu do avatar</strong> (a tua foto, no canto superior direito): 🏠 Início, O meu perfil, Definições, Subscrição e plano, Os meus documentos, As minhas anotações, Sobre o Capturia e Terminar sessão.</li>
-    </ul>
-  </div>
-  <div class="tarjeta">
-    <h2 id="o-meu-perfil">O meu perfil</h2>
-    <p>O teu perfil é o teu cartão no Capturia. Está no menu do avatar (a tua foto, em cima à direita) &gt; <strong>O meu perfil</strong>.</p>
-    <ul>
-      <li><strong>Foto</strong>: toca nela para tirares uma com a câmara, escolheres uma da galeria ou apagá-la. Por baixo vês o teu plano atual.</li>
-      <li><strong>Email e nome de utilizador</strong>: o teu email aparece oculto; toca nele e confirma com a impressão digital, o Face ID ou o bloqueio do telemóvel para o veres. O nome de utilizador é único, é com ele que os outros te encontram e não pode ser alterado.</li>
-      <li><strong>Tipo de pescador</strong>: toca no teu <strong>perfil principal</strong> (costa, rio, embarcação ou caça submarina), com o qual começam as tuas capturas novas, e marca por baixo as <strong>outras formas</strong> em que pescas para as poderes escolher em cada captura. Fica guardado na hora. Se mudares o principal, o anterior passa para «outras formas».</li>
-      <li><strong>A minha zona</strong>: o teu país e a tua cidade ou localidade. No fundo do cartão, o interruptor <strong>Visível para outros utilizadores</strong> decide se os outros te podem encontrar a partir de Companheiros &gt; Procurar por zona.</li>
-      <li><strong>Eliminar a minha conta</strong>: no fundo do perfil. Para confirmar escreves ELIMINAR. A tua conta e tudo o que tens na nuvem são apagados para sempre.</li>
-    </ul>
-  </div>
-  <div class="tarjeta">
-    <h2 id="pesqueiros">Pesqueiros</h2>
-    <p>Um pesqueiro é um sítio onde pescas: uma barragem, um troço de rio, uma praia. Em Pesqueiros, toca em <strong>+ Novo</strong> e preenche:</p>
-    <ul>
-      <li><strong>Nome</strong> e <strong>tipo de pesqueiro</strong> (barragem, rio, mar, etc.).</li>
-      <li><strong>Foto</strong>, opcional.</li>
-      <li><strong>Localização</strong>: a tua posição GPS atual ou um ponto que marcas no mapa.</li>
-      <li><strong>Visibilidade</strong>: público ou privado. Um pesqueiro público pode ser visto por quem receber uma captura tua feita lá; um privado, não.</li>
-    </ul>
-    <p>Cada pesqueiro mostra quantas capturas e zeros tens registados nele. Toca no cartão para abrir <strong>Ver local</strong>: em cima tens <strong>Editar</strong>, <strong>Eliminar</strong> e <strong>✈️ Enviar</strong> (plano Premium); em baixo, as coordenadas e <strong>Abrir nos mapas</strong> para lá chegares. Não pode haver dois pesqueiros com o mesmo nome: se repetires um, a app pede-te para o mudar. Se apagares um pesqueiro com capturas, zeros ou grandes picadas, estes não são apagados: ficam sem pesqueiro, marcados como pendentes, e depois podes atribuir-lhes outro. Com a <strong>lupa</strong>, junto a «Todos os pesqueiros», procuras um pesqueiro pelo nome enquanto escreves.</p>
-    <p><strong>Tipos próprios ★</strong> (a partir do plano Plus): se nenhum tipo do Capturia te servir, ao escolher o tipo toca em <strong>+ Novo</strong> e escreve o teu (por exemplo, «Esporão»). Aparece marcado com ★ junto aos habituais, fica guardado com os teus dados e na tua cópia na nuvem e conta nas estatísticas. Com <strong>Os meus tipos de local</strong>, no mesmo seletor, mudas-lhes o nome ou elimina-los; se eliminares um, os pesqueiros que o usavam passam a «Outro». Quando envias um pesqueiro a um companheiro, o tipo próprio chega-lhe pelo nome.</p>
-  <p><strong>Importar do Google Maps</strong>: no Google Maps, mantém premido o ponto onde pescas (ou abre um lugar), toca em <strong>Partilhar</strong> e escolhe o Capturia. Abre-se <strong>Novo pesqueiro</strong> com o nome e a localização já preenchidos: escolhe o tipo e toca em Criar pesqueiro. No formulário do pesqueiro também podes escolher um dos teus locais guardados no Maps. Assim guardas pesqueiros que viste no mapa sem teres de lá ir.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="capturas">Capturas</h2>
-    <p>Em Capturas, toca em <strong>+🎣</strong>, ao lado da pesquisa (ou com o botão do Capturia, no centro da barra inferior &gt; Nova captura), para registar um peixe. Podes adicionar:</p>
-    <ul>
-      <li><strong>Espécie</strong> e <strong>pesqueiro</strong> (obrigatórios), <strong>peso</strong> e <strong>medida</strong>.</li>
-      <li><strong>Modalidade</strong>: cada captura nova começa com o teu perfil principal de O meu perfil; se lá marcaste outras formas de pescar, em cima podes mudá-la para essa captura. Consoante a modalidade, mudam as técnicas e os dados:
+<li><strong>Menu do avatar</strong> (a tua foto, no canto superior direito): 🏠 Início, O meu perfil, 🔧 A minha ficha profissional, Definições da app, Subscrição e plano, Os meus documentos, As minhas anotações, Sobre o Capturia e Terminar sessão.</li>
+</ul>
+</div>
+<div class="tarjeta">
+<h2 id="o-meu-perfil">O meu perfil</h2>
+<p>O teu perfil é o teu cartão no Capturia. Está no menu do avatar (a tua foto, em cima à direita) &gt; <strong>O meu perfil</strong>.</p>
+<ul>
+<li><strong>Foto</strong>: toca nela para tirares uma com a câmara, escolheres uma da galeria ou apagá-la. Por baixo vês o teu plano atual.</li>
+<li><strong>Email e nome de utilizador</strong>: o teu email aparece oculto; toca nele e confirma com a impressão digital, o Face ID ou o bloqueio do telemóvel para o veres. O nome de utilizador é único, é com ele que os outros te encontram e não pode ser alterado.</li>
+<li><strong>Tipo de pescador</strong>: toca no teu <strong>perfil principal</strong> (costa, rio, embarcação ou caça submarina), com o qual começam as tuas capturas novas, e marca por baixo as <strong>outras formas</strong> em que pescas para as poderes escolher em cada captura. Fica guardado na hora. Se mudares o principal, o anterior passa para «outras formas».</li>
+<li><strong>A minha zona</strong>: o teu país e a tua cidade ou localidade. No fundo do cartão, o interruptor <strong>Visível para outros utilizadores</strong> decide se os outros te podem encontrar a partir de Companheiros &gt; Procurar por zona.</li>
+<li><strong>Profissional que te recomendou o Capturia</strong>: se uma loja, um guia ou outro profissional te falou do Capturia, escolhe o tipo na lista e procura-o entre os desse tipo. Só te podes associar uma vez a um profissional.</li>
+<li><strong>Eliminar a minha conta</strong>: no fundo do perfil. Para confirmar escreves ELIMINAR. A tua conta e tudo o que tens na nuvem são apagados para sempre.</li>
+</ul>
+</div>
+<div class="tarjeta">
+<h2 id="pesqueiros">Pesqueiros</h2>
+<p>Um pesqueiro é um sítio onde pescas: uma barragem, um troço de rio, uma praia. Em Pesqueiros, toca em <strong>+ Novo</strong> e preenche:</p>
+<ul>
+<li><strong>Nome</strong> e <strong>tipo de pesqueiro</strong> (barragem, rio, mar, etc.).</li>
+<li><strong>Foto</strong>, opcional.</li>
+<li><strong>Localização</strong>: a tua posição GPS atual ou um ponto que marcas no mapa.</li>
+<li><strong>Visibilidade</strong>: público ou privado. Um pesqueiro público pode ser visto por quem receber uma captura tua feita lá; um privado, não.</li>
+</ul>
+<p>Cada pesqueiro mostra quantas capturas e zeros tens registados nele. Toca no cartão para abrir <strong>Ver local</strong>: em cima tens <strong>Editar</strong>, <strong>Eliminar</strong> e <strong>✈️ Enviar</strong> (plano Premium); em baixo, as coordenadas e <strong>Abrir nos mapas</strong> para lá chegares. Não pode haver dois pesqueiros com o mesmo nome: se repetires um, a app pede-te para o mudar. Se apagares um pesqueiro com capturas, zeros ou grandes picadas, estes não são apagados: ficam sem pesqueiro, marcados como pendentes, e depois podes atribuir-lhes outro. Com a <strong>lupa</strong>, junto a «Todos os pesqueiros», procuras um pesqueiro pelo nome enquanto escreves.</p>
+<p><strong>Tipos próprios ★</strong> (a partir do plano Plus): se nenhum tipo do Capturia te servir, ao escolher o tipo toca em <strong>+ Novo</strong> e escreve o teu (por exemplo, «Esporão»). Aparece marcado com ★ junto aos habituais, fica guardado com os teus dados e na tua cópia na nuvem e conta nas estatísticas. Com <strong>Os meus tipos de local</strong>, no mesmo seletor, mudas-lhes o nome ou elimina-los; se eliminares um, os pesqueiros que o usavam passam a «Outro». Quando envias um pesqueiro a um companheiro, o tipo próprio chega-lhe pelo nome.</p>
+<p><strong>Importar do Google Maps</strong>: no Google Maps, mantém premido o ponto onde pescas (ou abre um lugar), toca em <strong>Partilhar</strong> e escolhe o Capturia. Abre-se <strong>Novo pesqueiro</strong> com o nome e a localização já preenchidos: escolhe o tipo e toca em Criar pesqueiro. No formulário do pesqueiro também podes escolher um dos teus locais guardados no Maps. Assim guardas pesqueiros que viste no mapa sem teres de lá ir.</p>
+</div>
+<div class="tarjeta">
+<h2 id="capturas">Capturas</h2>
+<p>Em Capturas, toca em <strong>+🎣</strong>, ao lado da pesquisa (ou com o botão do Capturia, no centro da barra inferior &gt; Nova captura), para registar um peixe. Podes adicionar:</p>
+<ul>
+<li><strong>Espécie</strong> e <strong>pesqueiro</strong> (obrigatórios), <strong>peso</strong> e <strong>medida</strong>.</li>
+<li><strong>Modalidade</strong>: cada captura nova começa com o teu perfil principal de O meu perfil; se lá marcaste outras formas de pescar, em cima podes mudá-la para essa captura. Consoante a modalidade, mudam as técnicas e os dados:
         <ul>
-          <li><strong>Costa</strong>: técnicas de costa (surfcasting, spinning, rockfishing…), profundidade e distância de lançamento.</li>
-          <li><strong>Rio</strong>: não há maré nem ondulação; em vez disso, o cartão <strong>Condições da água</strong> (tipo de troço, caudal e temperatura da água).</li>
-          <li><strong>Embarcação</strong>: técnicas a partir do barco (fundeado, à deriva, corrico, jigging…), profundidade, temperatura da água e o estado da tua documentação a bordo segundo Os meus documentos. Em Espanha há ainda o cartão <strong>Documentação e PescaREC</strong>: águas interiores ou exteriores, se foi numa reserva marinha e se já a declaraste no PescaREC.</li>
-          <li><strong>Caça submarina</strong>: sem isco, amostra nem caixa «Libertada»; registas a profundidade, a visibilidade, a temperatura da água, a corrente e se entraste a partir da costa ou do barco.</li>
-        </ul>
+<li><strong>Costa</strong>: técnicas de costa (surfcasting, spinning, rockfishing…), profundidade e distância de lançamento.</li>
+<li><strong>Rio</strong>: não há maré nem ondulação; em vez disso, o cartão <strong>Condições da água</strong> (tipo de troço, caudal e temperatura da água).</li>
+<li><strong>Embarcação</strong>: técnicas a partir do barco (fundeado, à deriva, corrico, jigging…), profundidade, temperatura da água e o estado da tua documentação a bordo segundo Os meus documentos. Em Espanha há ainda o cartão <strong>Documentação e PescaREC</strong>: águas interiores ou exteriores, se foi numa reserva marinha e se já a declaraste no PescaREC.</li>
+<li><strong>Caça submarina</strong>: sem isco, amostra nem caixa «Libertada»; registas a profundidade, a visibilidade, a temperatura da água, a corrente e se entraste a partir da costa ou do barco.</li>
+</ul>
         Em todas, exceto na caça submarina, podes marcar <strong>Libertada</strong> se devolveste o peixe à água. Ao mudar de modalidade, a técnica escolhida apaga-se.</li>
-      <li><strong>Tamanho mínimo</strong>: escolhidos a espécie e o pesqueiro, por baixo da medida vês o tamanho mínimo dessa zona, a vermelho se o teu peixe ficar abaixo (ver Espécies).</li>
-      <li><strong>Fotos ou vídeo</strong> da captura.</li>
-      <li><strong>Captura múltipla</strong>: se apanhaste vários peixes de uma vez, regista-os como uma única entrada; nesse caso, em vez da medida indicas a <strong>quantidade</strong>.</li>
-      <li><strong>Amostra e isco</strong> (por baixo da quantidade ou da medida): escolhe os que usaste da tua lista de Equipamento. São opcionais; se ainda não criaste nenhum, o campo indica-te que o faças em Equipamento.</li>
-      <li><strong>Condições do dia</strong>: com o botão do clima, a partir do pesqueiro ou da tua localização, preenchem-se sozinhos o tempo (vento, chuva, nebulosidade e fase da lua) e o mar (estado do mar, ondulação de fundo e a sua direção, período da ondulação, maré e tipo de maré). A transparência e a cor da água registas tu, e podes corrigir qualquer dado. Tudo é opcional, mas quanto mais preencheres, mais útil se torna o teu histórico com o tempo.</li>
-      <li><strong>Anotações</strong> (no fim, antes da visibilidade): o que quiseres lembrar dessa captura (como picou, a montagem, o que mudarias…). É <strong>sempre privado</strong>: só tu o vês, mesmo que a captura seja visível para os teus companheiros ou vá para o mapa, e não vai quando a envias ou partilhas. Também aparece em As minhas anotações.</li>
-      <li><strong>Visibilidade</strong>, com quatro níveis que podes mudar quando quiseres:
+<li><strong>Tamanho mínimo</strong>: escolhidos a espécie e o pesqueiro, por baixo da medida vês o tamanho mínimo dessa zona, a vermelho se o teu peixe ficar abaixo (ver Espécies).</li>
+<li><strong>Fotos ou vídeo</strong> da captura.</li>
+<li><strong>Captura múltipla</strong>: se apanhaste vários peixes de uma vez, regista-os como uma única entrada; nesse caso, em vez da medida indicas a <strong>quantidade</strong>.</li>
+<li><strong>Amostra e isco</strong> (por baixo da quantidade ou da medida): escolhe os que usaste da tua lista de Equipamento. São opcionais; se ainda não criaste nenhum, o campo indica-te que o faças em Equipamento.</li>
+<li><strong>Condições do dia</strong>: com o botão do clima, a partir do pesqueiro ou da tua localização, preenchem-se sozinhos o tempo (vento, chuva, nebulosidade e fase da lua) e o mar (estado do mar, ondulação de fundo e a sua direção, período da ondulação, maré e tipo de maré). A transparência e a cor da água registas tu, e podes corrigir qualquer dado. Tudo é opcional, mas quanto mais preencheres, mais útil se torna o teu histórico com o tempo.</li>
+<li><strong>Anotações</strong> (no fim, antes da visibilidade): o que quiseres lembrar dessa captura (como picou, a montagem, o que mudarias…). É <strong>sempre privado</strong>: só tu o vês, mesmo que a captura seja visível para os teus companheiros ou vá para o mapa, e não vai quando a envias ou partilhas. Também aparece em As minhas anotações.</li>
+<li><strong>Visibilidade</strong>, com quatro níveis que podes mudar quando quiseres:
         <ul>
-          <li><strong>Privada</strong>: só tu a vês. É assim que se cria qualquer captura nova.</li>
-          <li><strong>Companheiros</strong>: veem-na os companheiros de Os meus companheiros. Veem a foto, a espécie e o peso; ao escolhê-la, o Capturia pergunta-te o que mais queres mostrar (data e hora, pesqueiro, medida, clima e mar, isco e amostra, restantes fotos).</li>
-          <li><strong>Pública (mapa)</strong>: junta-se de forma anónima ao mapa de Capturas públicas; ninguém sabe que é tua e os teus companheiros não a veem. Só são enviados a espécie, o peso, o local, a data e a hora, sem fotos nem vídeo.</li>
-          <li><strong>Companheiros e pública</strong>: as duas coisas ao mesmo tempo.</li>
-        </ul>
+<li><strong>Privada</strong>: só tu a vês. É assim que se cria qualquer captura nova.</li>
+<li><strong>Companheiros</strong>: veem-na os companheiros de Os meus companheiros. Veem a foto, a espécie e o peso; ao escolhê-la, o Capturia pergunta-te o que mais queres mostrar (data e hora, pesqueiro, medida, clima e mar, isco e amostra, restantes fotos).</li>
+<li><strong>Pública (mapa)</strong>: junta-se de forma anónima ao mapa de Capturas públicas; ninguém sabe que é tua e os teus companheiros não a veem. Só são enviados a espécie, o peso, o local, a data e a hora, sem fotos nem vídeo.</li>
+<li><strong>Companheiros e pública</strong>: as duas coisas ao mesmo tempo.</li>
+</ul>
         Para ir para o mapa, a captura precisa de um pesqueiro com localização, data, hora e peso; se faltar algo, o Capturia diz-te o quê. As capturas para companheiros ou para o mapa são enviadas para a nuvem mesmo que não tenhas o envio automático.</li>
-    </ul>
-    <p>A barra no topo de Capturas tem duas linhas. Na primeira filtras por <strong>espécie</strong> ou <strong>pesqueiro</strong>, e com <strong>+ Filtros</strong> acedes a filtros avançados (datas, peso, tipo de captura, amostra, isco e condições concretas), disponíveis a partir do plano Premium. Na segunda tens a <strong>pesquisa</strong>, que filtra pelo nome da espécie enquanto escreves, o botão <strong>+🎣</strong> para registar uma captura e o botão <strong>👥🎣</strong> das capturas dos companheiros.</p>
-    <p>As capturas dos teus companheiros <strong>nunca se misturam com as tuas</strong>, por isso podes mostrar a tua lista a quem quiseres. Para as veres, toca em <strong>👥🎣</strong>: o rebordo fica vermelho e a lista mostra só capturas de companheiros. As que te enviaram e guardaste têm um <strong>rebordo vermelho à esquerda</strong>; as públicas dos teus companheiros (a partir do Premium), um <strong>rebordo azul-claro</strong> e o nome de quem a registou. Toca outra vez no botão para voltares a ver as tuas. As capturas dos companheiros podem ser vistas (e as recebidas eliminadas), mas não editadas nem reenviadas.</p>
-    <p>Nas tuas capturas, <strong>👥 Partilhada com companheiros</strong> indica que os teus companheiros a veem (visibilidade Companheiros ou Companheiros e pública) e <strong>✅ Publicada no mapa</strong>, que aparece no mapa de capturas públicas. Entre as dos companheiros, as públicas mostram <strong>Publicada por</strong> e o nome de quem a registou, e as recebidas, <strong>Enviada por</strong>. Se um companheiro te enviou uma captura que também publicou, aparece só uma vez, com «Enviada por … · também publicada». Em <strong>+ Filtros</strong>, o cartão <strong>👥 Companheiros</strong> deixa-te marcar de que companheiros queres ver capturas; sem marcar nenhum, vês as de todos. Quando envias uma captura, vai com a sua amostra (e o seu tipo, mesmo que seja próprio).</p>
-    <h3>Partilhar nas redes sociais</h3>
-    <p>Mostra as tuas capturas no WhatsApp, Instagram, Facebook ou onde quiseres com uma imagem preparada pelo Capturia. Na lista, mantém premido o cartão da captura (ou toca em ⋮) e escolhe <strong>Partilhar</strong>; dentro de uma captura, usa o botão de partilhar em cima, junto a Enviar. Escolhes como fica a imagem:</p>
-    <ul>
-      <li><strong>Só a foto</strong>: tal como está, com uma pequena marca do Capturia num canto. A partir da captura aberta, partilham-se todas as suas fotos.</li>
-      <li><strong>Foto com os meus dados</strong>: a foto de capa com uma faixa por baixo com a espécie, o peso, a medida e a data, o selo de foto verificada se o tiver e um código QR para descarregar o Capturia.</li>
-      <li><strong>História</strong>: o mesmo cartão na vertical, para histórias e estados. O texto de cima («Peixe na linha! 🎣») podes mudá-lo ou deixá-lo vazio.</li>
-    </ul>
-    <p>O pesqueiro só aparece se o marcares: o teu pesqueiro é teu. A marca «Criado com Capturia» e o QR vão sempre; com Premium podes retirá-los. As imagens saem sem a localização GPS da foto, e quem as vir pode ler o QR para chegar a capturia.es.</p>
-    <h3>Fotos verificadas ✅</h3>
-    <p>Ao adicionar uma foto a uma captura, o Capturia pergunta se queres <strong>tirar a foto</strong> agora ou <strong>escolhê-la da galeria</strong>. As fotos que tiras nesse momento com a câmara a partir do Capturia ficam <strong>verificadas</strong>: levam o selo ✅ na captura e o cartão mostra «Foto verificada». As fotos da galeria (e as de Importar da minha galeria) não levam o selo, porque podem vir de qualquer lado ou estar retocadas. Se queres que os teus companheiros saibam que o teu peixe é real, tira a foto a partir do Capturia.</p>
-    <h3>Ver, editar ou eliminar uma captura</h3>
-    <p>Toca num cartão para abrir <strong>Ver captura</strong>. Em cima tens <strong>Editar</strong>, <strong>Eliminar</strong> e o ícone de enviar. Ao tocar em Editar, «Editar» passa a <strong>Guardar</strong> (ativa-se assim que mudas algo, também as fotos, a capa ou o vídeo) e «Eliminar» passa a <strong>Cancelar</strong> (descarta as alterações). Espécies e Pesqueiros funcionam da mesma forma.</p>
-    <p>Ao eliminar, a caixa <strong>«Eliminar também na nuvem»</strong> (marcada por defeito) decide se a tua cópia na nuvem também é eliminada, não só a do telemóvel. Se nesse momento não tiveres ligação, a app avisa-te e fá-lo sozinha assim que a recuperares ou voltares a abrir a app. O mesmo vale para Pesqueiros, Espécies, Zeros e Grandes fisgadas.</p>
-    <p><strong>Eliminar vários de uma vez</strong>: mantém premido um cartão (ou toca em ⋮) e escolhe <strong>Eliminar vários</strong>, a última opção do menu. O ecrã passa ao modo de seleção com esse cartão já marcado: toca nos outros que quiseres, usa <strong>Todos</strong> para os marcar ou desmarcar todos e carrega no botão vermelho 🗑 com o número. Confirmas uma só vez, com a mesma caixa da nuvem, e são eliminados com as mesmas regras que um a um. <strong>Cancelar</strong> sai do modo de seleção. Está disponível em Capturas, Espécies (com a caixa «Eliminar também as suas capturas»: se não a marcares, as espécies com capturas não são eliminadas), Pesqueiros, Zeros, Iscos e amostras e no resto do Equipamento.</p>
-    <h3>Importar as minhas capturas</h3>
-    <p>Tens na galeria fotos de peixes de antes de usares o Capturia? Com o botão do Capturia (centro da barra inferior) &gt; <strong>🖼️ Importar foto</strong> (ou com <strong>Partilhar → Capturia</strong> a partir da galeria) escolhes as fotos e a app agrupa-as em capturas pela hora a que foram tiradas; antes de importar podes separá-las ou juntá-las. No Android também podes escolher uma pasta inteira. As capturas importadas entram sem pesqueiro e como <strong>pendentes</strong> (contorno amarelo na lista) até as completares. Não levam o selo ✅ e respeitam os limites do teu plano.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="zeros-e-grandes-fisgadas">Zeros e grandes fisgadas</h2>
-    <p>Nem tudo são capturas: em Zeros guardas também os dias em que nada picou. Um <strong>zero</strong> regista a data, o pesqueiro, as horas de pesca e as condições do dia, tal como uma captura mas sem peixe. Com o tempo, ajuda-te a saber que condições não funcionam em cada pesqueiro.</p>
-    <p>Uma <strong>grande fisgada</strong> é aquela que te escapou: sentiste o puxão ou a linha partiu, mas o peixe nunca chegou a sair. Podes anotar as espécies de que suspeitas e se a linha partiu. Ambos se registam no mesmo ecrã, com o interruptor de grande fisgada, e a lista filtra-se com <strong>Todos / Zeros / Fisgadas</strong>.</p>
-    <p>No zero podes indicar a <strong>espécie</strong> que procuravas; se não escolheres nenhuma, fica como <strong>Todas</strong>. No topo da lista, ao lado do filtro <strong>Pesqueiros</strong>, está o filtro <strong>Espécies</strong>: mostra os zeros dessa espécie (e os que estão em «Todas») e as grandes fisgadas em que a marcaste como suspeita. Para registar um novo, toca no botão <strong>+ 👎</strong>.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="calendario">Calendário</h2>
-    <p>O <strong>Calendário</strong> (barra inferior &gt; A minha pesca) abre uma vista mensal com um ponto de cor por cada dia em que registaste algo: capturas, zeros e grandes fisgadas. Toca num dia para ver o que anotaste e abrir esse registo só em leitura.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="especies">Espécies</h2>
-    <p>O ecrã Espécies mostra <strong>o teu catálogo</strong>: as espécies que tens no telemóvel (as cinco iniciais, as que adicionares da lista pública e as que criares tu). Cada cartão mostra a foto, o tipo, quantas capturas tens e o <strong>tamanho mínimo da tua zona</strong>. Sincroniza com a tua cópia na nuvem à mão ou automaticamente, conforme as Definições.</p>
-    <p>Usa a <strong>lupa</strong>, ao lado de «Todas as espécies», para procurar pelo nome comum ou científico. Toca num cartão para abrir <strong>Ver espécie</strong>: em cima tens <strong>Editar</strong>, <strong>Eliminar</strong> e o ícone para a enviar a um companheiro. Ao eliminar uma espécie aparece o mesmo aviso que em Pesqueiros e Capturas, com a opção de a apagar também da nuvem. Se tiver capturas, são apagadas com ela: a app diz-te quantas e pede-te que escrevas a palavra de confirmação.</p>
-    <h3>Lista pública de espécies (catálogo oficial)</h3>
-    <p>É o catálogo oficial do Capturia, revisto pela equipa e com uma foto de cada espécie. Está no Início, no atalho <strong>🐟 Catálogo oficial</strong>, a partir do plano Plus.</p>
-    <ul>
-      <li><strong>Zona</strong>: a lista filtra-se por zona (Atlântico europeu, Cantábrico, Mediterrâneo…). Ao abrir aparece a tua; podes escolher outra ou «Todas as zonas». Também podes procurar pelo nome e filtrar por tipo.</li>
-      <li><strong>Informação alargada</strong>: toca no nome de uma espécie (ou na seta ▾) para abrir o seu cartão, com a foto em grande, o nome, o nome científico, o tipo, onde vive e o tamanho mínimo. <strong>📖 Mais a fundo</strong> abre a ficha completa: dados rápidos, como a reconhecer, onde vive, o que come, como se reproduz, como a pescar e uma curiosidade. Se ainda não tiver ficha, o botão aparece esbatido.</li>
-      <li><strong>Adicionar ao teu catálogo</strong>: toca em ⊕. Ficas com uma cópia tua, que podes editar ou retirar quando quiseres. As que já tens não aparecem; ativa «Mostrar também as que já tenho» para as veres com ✓.</li>
-    </ul>
-    <p><strong>A do catálogo oficial ou uma tua?</strong> Se a espécie está na lista pública, adiciona-a a partir daí: chega com a foto, o nome no teu idioma, o nome científico e os tamanhos por zona, mantidos em dia pela equipa do Capturia. Cria uma à mão só se não estiver lá; se a marcares como pública, propões-na para o catálogo e a equipa revê-a. Quando escolhes numa captura uma espécie do catálogo oficial (também com Que peixe é?), passa sozinha para o teu catálogo, sem duplicar se já a tinhas. Se o catálogo mudar a foto de uma espécie que tens, ao editá-la oferece-te <strong>Usar a foto oficial</strong>: a tua foto nunca muda se não fores tu a escolher.</p>
-    <p>Se criares uma espécie à mão e o nome coincidir com uma do catálogo oficial, a app avisa-te: <strong>Usar a oficial</strong> adiciona-a às tuas espécies com a sua foto, medidas e ficha, e <strong>Criar a minha</strong> continua com a tua. Se propuseres como pública uma espécie que já estava no catálogo, a equipa vai avisar-te disso em vez de a verificar.</p>
-    <h3>Tamanho mínimo conforme a tua zona</h3>
-    <p>A mesma espécie pode ter tamanhos mínimos diferentes conforme o local de pesca (por exemplo, o besugo: 17 cm em geral e 25 cm no Cantábrico). Por isso as espécies oficiais têm um tamanho por zona, e a ficha <strong>Mais a fundo</strong> mostra-os todos, com o teu destacado.</p>
-    <ul>
-      <li><strong>A tua zona</strong> vem do país e da região que escolheste ao começar. Muda-a em Definições &gt; <strong>A minha zona de pesca</strong>.</li>
-      <li><strong>Numa captura</strong>, por baixo da medida vês o tamanho mínimo do pesqueiro escolhido (a zona calcula-se pela sua localização). Se a medida ou o peso ficarem abaixo, o aviso fica a vermelho.</li>
-      <li>A zona calcula-se no telemóvel e não é enviada para lado nenhum.</li>
-    </ul>
-    <p>Os tamanhos são indicativos: confirma sempre a regulamentação em vigor na tua zona. As espécies que crias têm um só tamanho, o que escreveres.</p>
-    <p>Quantas espécies podes ter no teu catálogo depende do teu plano (ver Planos). Os nomes do catálogo oficial aparecem no teu idioma quando há tradução; as espécies que crias aparecem tal como as escreveste.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="que-pez-es">Que peixe é? Identificação com IA</h2>
-    <p>Apanhaste um peixe e não sabes qual é? Tira-lhe uma foto e a IA diz-te de que espécie se trata. A ferramenta está no Início (botão <strong>Que peixe é?</strong>, que podes ocultar em Definições &gt; Botões superiores), no botão do Capturia (centro da barra inferior) e dentro de <strong>Nova captura</strong> e <strong>Nova espécie</strong>, junto ao campo da espécie.</p>
-    <p>Tira a foto com a câmara ou escolhe uma da galeria e toca em <strong>Identificar espécie</strong>. Em poucos segundos vês até 3 espécies possíveis, da mais à menos provável, com a % de certeza, a tua foto ao lado da do catálogo oficial, os traços em que se baseia e o tamanho mínimo orientativo da tua zona (confirma-o sempre com a legislação em vigor). Para acertar mais: o peixe inteiro e de lado, com boa luz e as barbatanas bem visíveis.</p>
-    <p>Numa captura, <strong>É este</strong> preenche a espécie e, se for do catálogo oficial, adiciona-a às tuas espécies. Ao criar uma espécie, <strong>Usar esta espécie</strong> preenche o nome, o nome científico e o tipo. Na ferramenta isolada podes <strong>partilhar</strong> o resultado com um amigo. Se não te convencer, <strong>Experimentar o Google Lens</strong> dá-te uma segunda opinião grátis.</p>
-    <p>Identificações por mês: Free 2, Plus 10 e Premium 50. O contador reinicia todos os meses e, se uma identificação falhar por um erro, não é descontada. A foto é enviada reduzida e sem dados ocultos (EXIF) só para ser analisada e não é guardada; para o tamanho mínimo usa-se a tua zona aproximada, nunca a tua localização exata. Precisa de ligação à internet.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="estadisticas">Estatísticas avançadas</h2>
-    <p>As estatísticas avançadas (exclusivas do <strong>Premium</strong>) analisam as tuas capturas para te dizer quando e com que condições pescas mais. Estão na barra inferior &gt; Planear &gt; <strong>📊 Estatísticas</strong> e no atalho do Início.</p>
-    <p>No topo escolhes a espécie (todas ou uma) e o período (último ano, últimos 3 anos ou tudo). O <strong>resumo</strong> mostra o número de capturas, os locais diferentes, o peso médio e o maior peso, e <strong>Quando pica mais</strong> diz-te o que mais se repete (hora, lua, maré, vento…) quando há pelo menos 3 capturas com esse dado.</p>
-    <p>Por baixo tens as capturas por mês (o melhor mês em destaque), por hora do dia (manhã 6–14 h, tarde 14–21 h, noite 21–6 h) e duas secções expansíveis de clima e mar: vento, chuva, nuvens, fase da lua, estado do mar, ondulação de fundo, período da onda, maré, transparência e cor da água. Quantos mais dados anotares nas capturas, mais certeiras serão. O modo <strong>Todos os utilizadores</strong> mostra as estatísticas das capturas públicas de todos à volta da tua localização, de um ponto do mapa ou de um dos teus pesqueiros (de 10 a 100 km e só espécies do catálogo oficial). São dados anónimos, sem nomes nem pontos exatos, e para os veres tens de contribuir com pelo menos 3 capturas públicas.</p>
-    <p><strong>Por tipo de local</strong> e <strong>Por tipo de amostra</strong> dizem-te quantas capturas tens e o seu peso médio em cada tipo (praia, pedra, porto…; vinil, jig, minnow…), incluindo os teus tipos próprios ★. No das amostras só contam as capturas que têm amostra.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="capturas-publicas">Capturas públicas</h2>
-    <p>Um mapa com as capturas públicas de todos os pescadores do Capturia, agrupadas por zonas: que espécies saem em cada zona, quantas e com que peso médio. Está no Início, no atalho <strong>🌍 Capturas públicas</strong>, e é do <strong>Premium</strong>.</p>
-    <ul>
-      <li><strong>Para o veres</strong> tens de ter contribuído com pelo menos 3 capturas públicas: põe a visibilidade de uma captura em <strong>Pública (mapa)</strong> ou <strong>Companheiros e pública</strong>. Precisa de um pesqueiro com localização, data, hora e peso. Qualquer plano pode contribuir.</li>
-      <li><strong>Período</strong>: mês, 3 meses, ano ou tudo. <strong>Tamanho da zona</strong>: 10, 25, 50 ou 100 km.</li>
-      <li>Toca numa zona para veres o total e, por espécie, o número de capturas e o peso médio.</li>
-    </ul>
-    <p>É sempre anónimo: só aparecem zonas com pelo menos 3 capturas de 2 pescadores diferentes e nunca se vê quem pescou nem o ponto exato. Ao contribuíres com uma captura, o Capturia guarda uma cópia anónima (espécie, peso, local, data e hora, sem fotos) mesmo que depois a apagues ou a tornes privada.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="planificando">Previsão, tempo e marés</h2>
-    <p>O separador <strong>Planear</strong> da barra inferior ajuda-te a decidir quando e onde sair. Precisas de pesqueiros com localização (GPS ou mapa).</p>
-    <h3>🔮 Previsão de pesca</h3>
-    <p>Dá uma nota de 0 a 100 a cada hora nos teus pesqueiros combinando os períodos solunares, o nascer e o pôr do sol e da lua, a fase da lua, a pressão, o vento e, no mar, as marés e a ondulação. Em cima escolhes o pesqueiro e o dia (cada dia com as suas estrelas, de 1 a 5); o gráfico tem uma barra por hora e, ao tocares nela, explica-te o que soma e o que tira. Por baixo aparecem até 3 faixas em destaque e, no mar, as preia-mares e baixa-mares. Com Premium, a previsão aprende também com o teu histórico de capturas nesse pesqueiro. O último pesqueiro que consultas passa a ser o teu pesqueiro principal: aparece no cartão do Início e é o do aviso da tua melhor hora (interruptor no fundo do ecrã).</p>
-    <h3>🌦️ Previsão do tempo</h3>
-    <p>Planeia a tua jornada: escolhe o pesqueiro, o dia, a hora de início e a duração, e verás um resumo (vento médio e rajadas, ondas, temperatura da água), avisos de perigo (trovoada, rajadas fortes, mar grosso, ondulação de fundo, nevoeiro), a chuva com a janela mais longa sem chuva, as marés dentro da tua jornada, o tempo hora a hora e a evolução da pressão. Para lá de 5 dias é só uma tendência. Os dados do tempo e do mar são do Stormglass.</p>
-    <h3>🌊 Tabelas de marés</h3>
-    <p>Para os teus pesqueiros de mar: cada preia-mar e baixa-mar com a hora aproximada ao minuto e a altura, a amplitude e a curva do dia. Se a pressão estiver baixa ou alta, a tabela indica-te quantos centímetros mais alto ou mais baixo estará o mar. São as marés da estação mais próxima (Stormglass) e, nas costas com maré, vês também o <strong>coeficiente</strong>, calculado com as marés de Brest, como nas tabelas oficiais. São orientativas: não substituem as tabelas oficiais do porto para navegar.</p>
-    <p>Dias de previsão: <strong>Plus 4</strong> e <strong>Premium 8</strong> (pesca, tempo e marés). Com Free vês o que oferece cada ecrã e o seu plano.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="alertas">Alertas de condições</h2>
-    <p>Diz ao Capturia que mar, que tempo e que maré procuras num dos teus pesqueiros e ele avisa-te com uma notificação, mesmo com a app fechada, quando a previsão o cumprir. Estão na barra inferior &gt; Planear &gt; <strong>🔔 Os meus alertas</strong> e na ficha de cada pesqueiro com localização (cartão <strong>Alertas de condições</strong>). São do <strong>Premium</strong>: até 3 ativos ao mesmo tempo.</p>
-    <ul>
-      <li><strong>Condições</strong> (escolhe só as que te importam): altura e período da onda, direção da ondulação de fundo, céu (limpo ou nublado), chuva (sem chuva, pouca ou muita), vento máximo e maré (a subir, a descer, preia-mar ou baixa-mar ±1 h). Em rios, albufeiras e lagos não há dados do mar.</li>
-      <li><strong>Antes e depois</strong>: antes de uma mudança brusca de pressão (3, 4 ou 6 hPa nas 6 horas seguintes), depois de um temporal (vários dias de onda grande que terminaram ontem ou anteontem) ou depois de vários dias de chuva.</li>
-      <li><strong>Faixa horária</strong> (opcional), <strong>duração mínima</strong> seguida e até quando olhar para a previsão: hoje, até amanhã ou os próximos 3 dias.</li>
-    </ul>
-    <p>Verificamos a previsão de 6 em 6 horas e avisamos-te uma só vez por alerta e por dia; ao tocares no aviso vês a faixa, porque se cumpre e os dados hora a hora. Cada alerta dura 1 mês: uns dias antes lembramos-te de o <strong>renovar</strong> com um toque. Podes pausá-lo quando quiseres; os pausados ou caducados não contam para o limite. Para o verificar guardamos no nosso servidor o nome e as coordenadas do pesqueiro, que se apagam quando eliminas o alerta.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="aprendiendo">Nós e guias de pesca</h2>
-    <p>No menu (☰) &gt; <strong>Aprender</strong>, para todos os planos e sem ligação:</p>
-    <ul>
-      <li><strong>🪢 Nós</strong>: os mais usados, agrupados por uso (atar o anzol, unir linhas, laçadas, e amostras e anzóis de pá), cada um desenhado passo a passo. O multifilamento vai a azul e a baixada a laranja.</li>
-      <li><strong>Guias de pesca</strong>: Equipamento (anzóis, canas, carretos e acessórios), Iscos e amostras (iscos naturais, amostras duras e moles) e Preparar a saída (como ler as previsões). Vão crescendo pouco a pouco.</li>
-    </ul>
-    <p>No Início, <strong>Aprende a utilizar o Capturia</strong> tem também guias visuais de cada parte da app.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="equipamento">Equipamento</h2>
-    <p>Na barra inferior &gt; A minha pesca, <strong>O meu equipamento</strong> reúne o que levas para pescar: iscos e amostras, canas, carretos e linhas, e Outros.</p>
-    <h3>Iscos e amostras</h3>
-    <p>Aqui guardas o teu próprio catálogo de iscos (minhoca, sardinha, lula…) e amostras (vinis, minnows, jigs…). O botão de cima alterna o filtro entre <strong>Todos</strong>, <strong>Amostras</strong> e <strong>Iscos</strong>, e ao lado <strong>+ Novo</strong> cria um:</p>
-    <ul>
-      <li>Escolhe se é uma <strong>amostra</strong> ou um <strong>isco</strong> (não se pode mudar depois).</li>
-      <li><strong>Nome</strong> e <strong>descrição</strong> (cor, tamanho, peso, como a usas…).</li>
-      <li>Se for uma amostra, o seu <strong>tipo</strong> (popper, vinil, colher, jig, minnow…), opcional.</li>
-      <li><strong>Foto</strong>, opcional.</li>
-    </ul>
-    <p>Cada cartão mostra a foto, o nome, a descrição e em <strong>quantas capturas</strong> o usaste. Ao registar uma captura, escolhe a amostra e/ou o isco com que a apanhaste (ambos opcionais) e, com o tempo, saberás qual funciona melhor. Se eliminares um que já usaste, as tuas capturas não são eliminadas: apenas deixam de o ter.</p>
-    <p>Limites: 5 entre iscos e amostras no Free, 100 no Plus e sem limite no Premium.</p>
-    <p><strong>Tipos de amostra próprios ★</strong> (a partir do plano Plus): se a tua amostra não encaixa em nenhum tipo, toca em <strong>+ Novo</strong> no seletor de tipo e cria o teu (por exemplo, «Toneira»). Com <strong>Os meus tipos de amostra</strong> mudas-lhes o nome ou elimina-los; se eliminares um, as amostras que o usavam passam a «Outro», que também está entre os tipos do Capturia.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="mis-documentos">Os meus documentos</h2>
-    <p>Guarda a tua licença de pesca, o seguro ou as autorizações para os teres sempre à mão, mesmo sem rede. Estão no menu do avatar (a tua foto, no canto superior direito) &gt; <strong>🪪 Os meus documentos</strong>.</p>
-    <ul>
-      <li><strong>Tipo</strong> (licença de pesca marítima, em águas interiores ou federativa, seguro, autorização de zona concessionada, documentos da embarcação, carta de navegador ou outro), nome, número, entidade emissora, âmbito, datas de emissão e validade, pesqueiro associado, notas e até 4 fotos.</li>
-      <li><strong>Validade</strong>: cada documento indica se está válido, se caduca em breve ou se já caducou. Avisamos-te 30 dias antes, 7 dias antes e no próprio dia, às 10:00. Se uma autorização associada a um pesqueiro tiver caducado, lembramos-te ao registares uma captura aí.</li>
-      <li><strong>Bloqueio</strong>: ativa «Pedir impressão digital ou PIN para abrir» e ao entrar será pedida a impressão digital, a cara ou o PIN do telemóvel.</li>
-    </ul>
-    <p>Os teus documentos e as suas fotos ficam guardados <strong>só neste telemóvel</strong>: não vão para a nuvem, não entram na cópia de segurança e não se podem partilhar. Se desinstalares a app ou mudares de telemóvel, perdem-se. Limite: Free 2, Plus 10 e Premium sem limite.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="as-minhas-anotacoes">As minhas anotações</h2>
-    <p>O teu caderno de pesca: aponta o que quiseres lembrar (montagens, ideias, o que outro pescador te contou, o que experimentar da próxima vez…). Está no menu do avatar (a tua foto, no canto superior direito) &gt; <strong>📝 As minhas anotações</strong>, em todos os planos.</p>
-    <ul>
-      <li><strong>+ Nova</strong> cria uma anotação com um título opcional e o texto. Toca numa para a veres: em cima tens Editar e Eliminar.</li>
-      <li>Aqui aparecem também as <strong>anotações das tuas capturas</strong> (o campo Anotações do formulário), com a espécie e a data; a partir da anotação podes abrir a captura. Se apagares a captura, a sua anotação é apagada com ela.</li>
-      <li>Em cima procuras qualquer palavra e filtras entre <strong>Todas</strong>, <strong>Soltas</strong> e <strong>Capturas</strong>.</li>
-    </ul>
-    <p>As anotações são <strong>sempre privadas</strong>: os teus companheiros não as veem, não são enviadas, não vão para o mapa de Capturas públicas e não aparecem quando partilhas. Ficam guardadas no telemóvel e, se tiveres a cópia de segurança (a partir do Plus), também na tua cópia na nuvem, por isso recuperas-las num telemóvel novo.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="companheiros">Companheiros</h2>
-    <p>A partir do plano Premium podes adicionar companheiros (barra inferior &gt; Comunidade &gt; Os meus companheiros, procurando pelo nome de utilizador) e enviar-lhes, com o botão <strong>Enviar</strong> de cada registo, capturas com toda a informação (incluindo a meteorológica e do mar), pesqueiros, espécies e grandes fisgadas. Podem recebê-los os utilizadores Plus ou superior.</p>
-    <ul>
-      <li><strong>Quando recebes algo</strong>, a app avisa-te ao abri-la (ou logo, se já estiver aberta). Podes guardá-lo ou descartá-lo. Se já tiveres essa espécie ou esse pesqueiro, é reutilizado o teu em vez de o duplicar.</li>
-      <li><strong>Quando alguém te adiciona como companheiro</strong>, recebes um aviso de imediato (mesmo com a app aberta), com a opção <strong>Adicionar também</strong> se o teu plano o permitir.</li>
-      <li><strong>Pedidos pendentes</strong>: no topo de Os meus companheiros tens sempre o cartão dos pedidos. Em <strong>Recebidos</strong>, quem te adicionou e ainda não respondeste: aceita (e, se o teu plano o permitir, adiciona-o também) ou recusa (sais da lista dele; não é um bloqueio). Em <strong>Enviados</strong>, quem adicionaste e ainda não te aceitou; até lá não recebe o que lhe envias e podes cancelar o pedido. Na tua lista, quem ainda não te aceitou tem a etiqueta ⏳ Pendente. Se não és Premium, os pedidos recebidos estão em Comunidade &gt; Pedidos de companheiro.</li>
-      <li><strong>Procurar por zona</strong>: por baixo da pesquisa, toca em <strong>Procurar por zona</strong>, escolhe o país e, se quiseres, escreve a cidade. Aparecem os pescadores dessa zona que preencheram A minha zona e têm ativado «Visível para outros utilizadores». Preenche a tua para que também te encontrem.</li>
-      <li><strong>Oculta-te</strong> da pesquisa pública desativando «Visível para outros usuários» em Meu perfil (no fundo do cartão A minha zona) se quiseres usar o Capturia apenas como diário de pesca: ninguém te poderá encontrar para te adicionar.</li>
-      <li><strong>Remover</strong> (X): deixa de ser teu companheiro.</li>
-      <li><strong>Bloquear</strong> (cadeado, por baixo do X): além de o remover, deixa de poder adicionar-te ou enviar-te o que quer que seja. Os envios que ainda não tinha aceitado são anulados, e as capturas e grandes fisgadas que já tinha aceitado são apagadas da sua nuvem e do seu telemóvel da próxima vez que abrir a app. Se alguém te enviar algo que não queres, também o podes bloquear e denunciar a partir do próprio aviso.</li>
-      <li><strong>Desbloquear</strong>: no cartão expansível «Utilizadores bloqueados». Não volta a ser teu companheiro automaticamente e o que foi apagado ao bloquear não se recupera.</li>
-    </ul>
-    <p><strong>O que partilham</strong>: em Os meus companheiros, cada linha tem um ícone de partilha. Ao tocar nele vês dois separadores: <strong>Tu partilhas</strong>, as tuas capturas com visibilidade Companheiros ou Companheiros e pública (todos os teus companheiros as veem), e <strong>Partilha contigo</strong>, as que esse companheiro deixa ver aos seus. O que enviaram diretamente um ao outro continua a aparecer ao tocar na linha.</p>
-    <h3>Mensagens</h3>
-    <p>Uma mensagem é um aviso solto, sem abrir um chat: o teu telefone (cartão de contacto), um texto curto ou um ponto de encontro no mapa. Estão na barra inferior &gt; Comunidade &gt; <strong>✉️ Mensagens</strong> e a partir do Plus podes enviá-las e recebê-las. A mesma mensagem pode ir para vários companheiros ao mesmo tempo (até 5 com Plus e até 50 com Premium) ou para um grupo inteiro a partir do seu chat. Ao receberes uma, podes responder, ligar, escrever por WhatsApp, abrir o ponto no mapa ou retirá-la. Em <strong>Mensagens enviadas</strong> vês quem a leu. Sem ligação, a mensagem fica pendente e é enviada sozinha quando a rede voltar. Não as confundas com <strong>As minhas anotações</strong>, notas pessoais que só tu vês.</p>
-    <h3>Grupos</h3>
-    <p>Os grupos são chats entre pescadores. A partir do plano Plus podes ver os teus grupos, <strong>procurar grupos</strong> públicos (filtrando por água: doce, salgada ou geral, e por zona) e juntar-te, até 2 públicos e 2 privados ao mesmo tempo. A partir do Premium podes <strong>criar grupos</strong> (até 3, com até 50 membros), públicos ou privados, e convidar primeiro os teus companheiros e depois quem procurares pelo nome de utilizador. Quem cria o grupo pode moderar o chat e apagar mensagens. As capturas, pesqueiros e espécies partilhados no chat só aparecem completos para os utilizadores Premium.</p>
-    <h3>Pescarias</h3>
-    <p>Uma pescaria é um plano de pesca com data, hora, local (ou a tua localização) e um comentário. A partir do Premium crias-a na barra inferior &gt; Comunidade &gt; <strong>📍 Pescarias</strong> e convidas os teus companheiros; a partir do Plus podes receber convites e responder <strong>Eu vou</strong> ou <strong>Não posso</strong>. Na lista vês quem vai (✓), quem não vai (✕) e quem ainda não respondeu (?). Podes mudar a tua resposta e o organizador pode cancelá-la. As pescarias apagam-se sozinhas 3 dias depois da sua data.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="planos">Planos</h2>
-    <p>O Capturia tem três planos. Estes são os seus limites principais:</p>
-    <div class="tabla-scroll"><table>
-      <tr><th>Plano</th><th>Pesqueiros e espécies</th><th>Capturas, zeros e grandes fisgadas</th><th>Fotos por captura</th><th>Nuvem</th></tr>
-      <tr><td>Free</td><td>5 de cada</td><td>10 de cada</td><td>1</td><td>Sem nuvem</td></tr>
-      <tr><td>Plus</td><td>250 pesqueiros / 200 espécies</td><td>500 de cada</td><td>3</td><td>500 MB</td></tr>
-      <tr><td>Premium</td><td>Sem limite</td><td>Sem limite</td><td>8 + vídeo</td><td>2 GB</td></tr>
-    </table></div>
-    <p>O <strong>Plus</strong> acrescenta a cópia de segurança, o catálogo oficial, grupos e mensagens, fundos da app e 4 dias de previsão de pesca, tempo e marés. O <strong>Premium</strong> acrescenta tudo sem limites, vídeo, filtros avançados, companheiros (enviar capturas, pesqueiros e espécies), criar grupos e pescarias, estatísticas avançadas, o mapa de capturas públicas, alertas de condições, 8 dias de previsão, organizar o teu Início e a tua própria foto de fundo.</p>
-    <p><strong>O Plus e o Premium são subscrições</strong>, mensais ou anuais (a anual fica mais barata). Se nunca tiveste nenhuma subscrição, o primeiro mês de um plano mensal é grátis (um só período experimental por pessoa). Pagas com a tua conta do Google Play ou da App Store; a subscrição renova-se sozinha a menos que a canceles pelo menos 24 horas antes do fim do período, e se cancelares manténs o teu plano até acabar o período pago. Podes passar diretamente do Free para o Premium. Está tudo no menu do avatar &gt; <strong>Subscrição e plano</strong>, onde também podes gerir ou cancelar a subscrição e <strong>restaurar compras</strong> num telemóvel novo.</p>
-    <p>Sem ligação, a app respeita o teu plano até à data em que termina o que pagaste ou te ofereceram (com um máximo de 30 dias sem te ligares); assim que houver rede, manda o que disser o servidor.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="definicoes">Definições</h2>
-    <p>No menu do teu avatar entras nas Definições, onde podes mudar:</p>
-    <ul>
-      <li><strong>Idioma</strong> e <strong>tema</strong> (claro ou escuro) da app.</li>
-      <li><strong>Personalização de cores</strong>: cor do cabeçalho e da barra inferior, ícones da barra a branco ou preto (todos os planos; no modo escuro ficam brancos sozinhos) e cor dos cartões (a partir do Plus). «Repor cores originais» volta às de sempre.</li>
-      <li><strong>Fundo da app</strong>: fundos predefinidos ou uma cor (a partir do Plus), ou a tua própria foto da câmara ou da galeria (a partir do Premium). Os fundos predefinidos vêm do Pixabay.</li>
-      <li><strong>Botões superiores</strong>: o que aparece em cima no Início (a previsão de hoje, Aprende a utilizar o Capturia e Que peixe é?).</li>
-      <li><strong>Organização do ecrã inicial</strong> (Premium): que atalhos aparecem no Início e por que ordem; <strong>Repor</strong> volta à grelha de sempre. Fica guardado neste telemóvel.</li>
-      <li><strong>Ordem do menu lateral</strong>: arrasta as secções do menu lateral para as pores pela ordem que quiseres.</li>
-      <li><strong>Ações nos cartões</strong>: se quiseres voltar a ver nas listas o lápis e o caixote do lixo, ou os ícones de enviar e partilhar.</li>
-      <li><strong>Envio automático</strong> para a nuvem (a partir do Plus). Se não o ativares, podes guardar e recuperar a tua cópia à mão no menu lateral &gt; Cópia de segurança ou no Início.</li>
-      <li><strong>A minha zona de pesca</strong>: a zona com que se mostram os tamanhos mínimos. Por omissão é «Automática», segundo o país e a região que escolheste ao começar. Só fica guardada neste telemóvel.</li>
-    </ul>
-    <p><strong>Notificações</strong>: têm o seu próprio cartão nas Definições (toca nele para o expandir), com um <strong>interruptor geral</strong> e, por baixo, um para cada tipo de aviso. Vem tudo ativado. O telemóvel avisa-te mesmo com o Capturia fechado quando <strong>começa a tua melhor hora de pesca</strong> (dias com 3★ ou mais no teu pesqueiro principal da Previsão) e, a partir do Plus, quando um companheiro te envia algo (captura, pesqueiro, espécie ou grande fisgada), recebes uma mensagem privada ou uma pescaria, alguém te adiciona como companheiro ou te convida para um grupo, é revista uma espécie tua ou, com Premium, um dos teus alertas se cumpre ou vai caducar. A partir do Plus escolhes quais destes avisos queres receber; essa escolha fica guardada na tua conta e vale para todos os teus telemóveis. <strong>Se desligares o interruptor geral, não recebes nenhum aviso</strong>, nem o da melhor hora. Ao terminares sessão, esse telemóvel deixa de os receber. Os avisos de validade de Os meus documentos vêm do próprio telemóvel.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="sobre-o-capturia">Sobre o Capturia</h2>
-    <p>No menu do avatar (a tua foto, em cima à direita) &gt; 🧭 Sobre o Capturia (ou no botão Sobre do Início) encontras a versão instalada, as novidades, a política de privacidade, os créditos e licenças, e como nos escrever, avaliar a app ou partilhá-la com os teus amigos.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="perguntas-frequentes">Perguntas frequentes</h2>
-    <p><strong>Perco os meus dados se apagar a app ou mudar de telemóvel?</strong> Não, desde que tenhas a tua cópia na nuvem: os teus dados guardam-se primeiro no telemóvel e, com a cópia de segurança, também na nuvem. Num telemóvel novo, inicia sessão e usa Recuperar dados de pesca (menu lateral &gt; Cópia de segurança, ou o botão do Início).</p>
-    <p><strong>Se apagar uma captura que já está na nuvem, também é apagada lá?</strong> Sim, se deixares marcada a caixa «Apagar também na nuvem» ao confirmar.</p>
-    <p><strong>Posso usar o Capturia sem ligação?</strong> Sim, para registar e consultar os teus dados. A sincronização com a nuvem (envios, cópias e apagamentos pendentes) faz-se sozinha assim que recuperas a ligação.</p>
-    <p><strong>O que significa o ✅ numa foto?</strong> Que a foto foi tirada com a câmara a partir do Capturia no momento de registar a captura, e não carregada da galeria. Não é uma prova absoluta, mas é um bom sinal de que a foto é autêntica.</p>
-  </div>
+</ul>
+<p>A barra no topo de Capturas tem duas linhas. Na primeira filtras por <strong>espécie</strong> ou <strong>pesqueiro</strong>, e com <strong>+ Filtros</strong> acedes a filtros avançados (datas, peso, tipo de captura, amostra, isco e condições concretas), disponíveis a partir do plano Premium. Na segunda tens a <strong>pesquisa</strong>, que filtra pelo nome da espécie enquanto escreves, o botão <strong>+🎣</strong> para registar uma captura e o botão <strong>👥🎣</strong> das capturas dos companheiros.</p>
+<p>As capturas dos teus companheiros <strong>nunca se misturam com as tuas</strong>, por isso podes mostrar a tua lista a quem quiseres. Para as veres, toca em <strong>👥🎣</strong>: o rebordo fica vermelho e a lista mostra só capturas de companheiros. As que te enviaram e guardaste têm um <strong>rebordo vermelho à esquerda</strong>; as públicas dos teus companheiros (a partir do Premium), um <strong>rebordo azul-claro</strong> e o nome de quem a registou. Toca outra vez no botão para voltares a ver as tuas. As capturas dos companheiros podem ser vistas (e as recebidas eliminadas), mas não editadas nem reenviadas.</p>
+<p>Nas tuas capturas, <strong>👥 Partilhada com companheiros</strong> indica que os teus companheiros a veem (visibilidade Companheiros ou Companheiros e pública) e <strong>✅ Publicada no mapa</strong>, que aparece no mapa de capturas públicas. Entre as dos companheiros, as públicas mostram <strong>Publicada por</strong> e o nome de quem a registou, e as recebidas, <strong>Enviada por</strong>. Se um companheiro te enviou uma captura que também publicou, aparece só uma vez, com «Enviada por … · também publicada». Em <strong>+ Filtros</strong>, o cartão <strong>👥 Companheiros</strong> deixa-te marcar de que companheiros queres ver capturas; sem marcar nenhum, vês as de todos. Quando envias uma captura, vai com a sua amostra (e o seu tipo, mesmo que seja próprio).</p>
+<h3>Partilhar nas redes sociais</h3>
+<p>Mostra as tuas capturas no WhatsApp, Instagram, Facebook ou onde quiseres com uma imagem preparada pelo Capturia. Na lista, mantém premido o cartão da captura (ou toca em ⋮) e escolhe <strong>Partilhar</strong>; dentro de uma captura, usa o botão de partilhar em cima, junto a Enviar. Escolhes como fica a imagem:</p>
+<ul>
+<li><strong>Só a foto</strong>: tal como está, com uma pequena marca do Capturia num canto. A partir da captura aberta, partilham-se todas as suas fotos.</li>
+<li><strong>Foto com os meus dados</strong>: a foto de capa com uma faixa por baixo com a espécie, o peso, a medida e a data, o selo de foto verificada se o tiver e um código QR para descarregar o Capturia.</li>
+<li><strong>História</strong>: o mesmo cartão na vertical, para histórias e estados. O texto de cima («Peixe na linha! 🎣») podes mudá-lo ou deixá-lo vazio.</li>
+</ul>
+<p>O pesqueiro só aparece se o marcares: o teu pesqueiro é teu. A marca «Criado com Capturia» e o QR vão sempre; com Premium podes retirá-los. As imagens saem sem a localização GPS da foto, e quem as vir pode ler o QR para chegar a capturia.es.</p>
+<h3>Fotos verificadas ✅</h3>
+<p>Ao adicionar uma foto a uma captura, o Capturia pergunta se queres <strong>tirar a foto</strong> agora ou <strong>escolhê-la da galeria</strong>. As fotos que tiras nesse momento com a câmara a partir do Capturia ficam <strong>verificadas</strong>: levam o selo ✅ na captura e o cartão mostra «Foto verificada». As fotos da galeria (e as de Importar da minha galeria) não levam o selo, porque podem vir de qualquer lado ou estar retocadas. Se queres que os teus companheiros saibam que o teu peixe é real, tira a foto a partir do Capturia.</p>
+<h3>Ver, editar ou eliminar uma captura</h3>
+<p>Toca num cartão para abrir <strong>Ver captura</strong>. Em cima tens <strong>Editar</strong>, <strong>Eliminar</strong> e o ícone de enviar. Ao tocar em Editar, «Editar» passa a <strong>Guardar</strong> (ativa-se assim que mudas algo, também as fotos, a capa ou o vídeo) e «Eliminar» passa a <strong>Cancelar</strong> (descarta as alterações). Espécies e Pesqueiros funcionam da mesma forma.</p>
+<p>Ao eliminar, a caixa <strong>«Eliminar também na nuvem»</strong> (marcada por defeito) decide se a tua cópia na nuvem também é eliminada, não só a do telemóvel. Se nesse momento não tiveres ligação, a app avisa-te e fá-lo sozinha assim que a recuperares ou voltares a abrir a app. O mesmo vale para Pesqueiros, Espécies, Zeros e Grandes fisgadas.</p>
+<p><strong>Eliminar vários de uma vez</strong>: mantém premido um cartão (ou toca em ⋮) e escolhe <strong>Eliminar vários</strong>, a última opção do menu. O ecrã passa ao modo de seleção com esse cartão já marcado: toca nos outros que quiseres, usa <strong>Todos</strong> para os marcar ou desmarcar todos e carrega no botão vermelho 🗑 com o número. Confirmas uma só vez, com a mesma caixa da nuvem, e são eliminados com as mesmas regras que um a um. <strong>Cancelar</strong> sai do modo de seleção. Está disponível em Capturas, Espécies (com a caixa «Eliminar também as suas capturas»: se não a marcares, as espécies com capturas não são eliminadas), Pesqueiros, Zeros, Iscos e amostras e no resto do Equipamento.</p>
+<h3>Importar as minhas capturas</h3>
+<p>Tens na galeria fotos de peixes de antes de usares o Capturia? Com o botão do Capturia (centro da barra inferior) &gt; <strong>🖼️ Importar foto</strong> (ou com <strong>Partilhar → Capturia</strong> a partir da galeria) escolhes as fotos e a app agrupa-as em capturas pela hora a que foram tiradas; antes de importar podes separá-las ou juntá-las. No Android também podes escolher uma pasta inteira. As capturas importadas entram sem pesqueiro e como <strong>pendentes</strong> (contorno amarelo na lista) até as completares. Não levam o selo ✅ e respeitam os limites do teu plano.</p>
+</div>
+<div class="tarjeta">
+<h2 id="zeros-e-grandes-fisgadas">Zeros e grandes fisgadas</h2>
+<p>Nem tudo são capturas: em Zeros guardas também os dias em que nada picou. Um <strong>zero</strong> regista a data, o pesqueiro, as horas de pesca e as condições do dia, tal como uma captura mas sem peixe. Com o tempo, ajuda-te a saber que condições não funcionam em cada pesqueiro.</p>
+<p>Uma <strong>grande fisgada</strong> é aquela que te escapou: sentiste o puxão ou a linha partiu, mas o peixe nunca chegou a sair. Podes anotar as espécies de que suspeitas e se a linha partiu. Ambos se registam no mesmo ecrã, com o interruptor de grande fisgada, e a lista filtra-se com <strong>Todos / Zeros / Fisgadas</strong>.</p>
+<p>No zero podes indicar a <strong>espécie</strong> que procuravas; se não escolheres nenhuma, fica como <strong>Todas</strong>. No topo da lista, ao lado do filtro <strong>Pesqueiros</strong>, está o filtro <strong>Espécies</strong>: mostra os zeros dessa espécie (e os que estão em «Todas») e as grandes fisgadas em que a marcaste como suspeita. Para registar um novo, toca no botão <strong>+ 👎</strong>.</p>
+</div>
+<div class="tarjeta">
+<h2 id="calendario">Calendário</h2>
+<p>O <strong>Calendário</strong> (barra inferior &gt; A minha pesca) abre uma vista mensal com um ponto de cor por cada dia em que registaste algo: capturas, zeros e grandes fisgadas. Toca num dia para ver o que anotaste e abrir esse registo só em leitura.</p>
+</div>
+<div class="tarjeta">
+<h2 id="especies">Espécies</h2>
+<p>O ecrã Espécies mostra <strong>o teu catálogo</strong>: as espécies que tens no telemóvel (as cinco iniciais, as que adicionares da lista pública e as que criares tu). Cada cartão mostra a foto, o tipo, quantas capturas tens e o <strong>tamanho mínimo da tua zona</strong>. Sincroniza com a tua cópia na nuvem à mão ou automaticamente, conforme as Definições.</p>
+<p>Usa a <strong>lupa</strong>, ao lado de «Todas as espécies», para procurar pelo nome comum ou científico. Toca num cartão para abrir <strong>Ver espécie</strong>: em cima tens <strong>Editar</strong>, <strong>Eliminar</strong> e o ícone para a enviar a um companheiro. Ao eliminar uma espécie aparece o mesmo aviso que em Pesqueiros e Capturas, com a opção de a apagar também da nuvem. Se tiver capturas, são apagadas com ela: a app diz-te quantas e pede-te que escrevas a palavra de confirmação.</p>
+<h3>Lista pública de espécies (catálogo oficial)</h3>
+<p>É o catálogo oficial do Capturia, revisto pela equipa e com uma foto de cada espécie. Está no Início, no atalho <strong>🐟 Catálogo oficial</strong>, a partir do plano Plus.</p>
+<ul>
+<li><strong>Zona</strong>: a lista filtra-se por zona (Atlântico europeu, Cantábrico, Mediterrâneo…). Ao abrir aparece a tua; podes escolher outra ou «Todas as zonas». Também podes procurar pelo nome e filtrar por tipo.</li>
+<li><strong>Informação alargada</strong>: toca no nome de uma espécie (ou na seta ▾) para abrir o seu cartão, com a foto em grande, o nome, o nome científico, o tipo, onde vive e o tamanho mínimo. <strong>📖 Mais a fundo</strong> abre a ficha completa: dados rápidos, como a reconhecer, onde vive, o que come, como se reproduz, como a pescar e uma curiosidade. Se ainda não tiver ficha, o botão aparece esbatido.</li>
+<li><strong>Adicionar ao teu catálogo</strong>: toca em ⊕. Ficas com uma cópia tua, que podes editar ou retirar quando quiseres. As que já tens não aparecem; ativa «Mostrar também as que já tenho» para as veres com ✓.</li>
+</ul>
+<p><strong>A do catálogo oficial ou uma tua?</strong> Se a espécie está na lista pública, adiciona-a a partir daí: chega com a foto, o nome no teu idioma, o nome científico e os tamanhos por zona, mantidos em dia pela equipa do Capturia. Cria uma à mão só se não estiver lá; se a marcares como pública, propões-na para o catálogo e a equipa revê-a. Quando escolhes numa captura uma espécie do catálogo oficial (também com Que peixe é?), passa sozinha para o teu catálogo, sem duplicar se já a tinhas. Se o catálogo mudar a foto de uma espécie que tens, ao editá-la oferece-te <strong>Usar a foto oficial</strong>: a tua foto nunca muda se não fores tu a escolher.</p>
+<p>Se criares uma espécie à mão e o nome coincidir com uma do catálogo oficial, a app avisa-te: <strong>Usar a oficial</strong> adiciona-a às tuas espécies com a sua foto, medidas e ficha, e <strong>Criar a minha</strong> continua com a tua. Se propuseres como pública uma espécie que já estava no catálogo, a equipa vai avisar-te disso em vez de a verificar.</p>
+<h3>Tamanho mínimo conforme a tua zona</h3>
+<p>A mesma espécie pode ter tamanhos mínimos diferentes conforme o local de pesca (por exemplo, o besugo: 17 cm em geral e 25 cm no Cantábrico). Por isso as espécies oficiais têm um tamanho por zona, e a ficha <strong>Mais a fundo</strong> mostra-os todos, com o teu destacado.</p>
+<ul>
+<li><strong>A tua zona</strong> vem do país e da região que escolheste ao começar. Muda-a em Definições &gt; <strong>A minha zona de pesca</strong>.</li>
+<li><strong>Numa captura</strong>, por baixo da medida vês o tamanho mínimo do pesqueiro escolhido (a zona calcula-se pela sua localização). Se a medida ou o peso ficarem abaixo, o aviso fica a vermelho.</li>
+<li>A zona calcula-se no telemóvel e não é enviada para lado nenhum.</li>
+</ul>
+<p>Os tamanhos são indicativos: confirma sempre a regulamentação em vigor na tua zona. As espécies que crias têm um só tamanho, o que escreveres.</p>
+<p>Quantas espécies podes ter no teu catálogo depende do teu plano (ver Planos). Os nomes do catálogo oficial aparecem no teu idioma quando há tradução; as espécies que crias aparecem tal como as escreveste.</p>
+</div>
+<div class="tarjeta">
+<h2 id="que-pez-es">Que peixe é? Identificação com IA</h2>
+<p>Apanhaste um peixe e não sabes qual é? Tira-lhe uma foto e a IA diz-te de que espécie se trata. A ferramenta está no Início (botão <strong>Que peixe é?</strong>, que podes ocultar em Definições &gt; Botões superiores), no botão do Capturia (centro da barra inferior) e dentro de <strong>Nova captura</strong> e <strong>Nova espécie</strong>, junto ao campo da espécie.</p>
+<p>Tira a foto com a câmara ou escolhe uma da galeria e toca em <strong>Identificar espécie</strong>. Em poucos segundos vês até 3 espécies possíveis, da mais à menos provável, com a % de certeza, a tua foto ao lado da do catálogo oficial, os traços em que se baseia e o tamanho mínimo orientativo da tua zona (confirma-o sempre com a legislação em vigor). Para acertar mais: o peixe inteiro e de lado, com boa luz e as barbatanas bem visíveis.</p>
+<p>Numa captura, <strong>É este</strong> preenche a espécie e, se for do catálogo oficial, adiciona-a às tuas espécies. Ao criar uma espécie, <strong>Usar esta espécie</strong> preenche o nome, o nome científico e o tipo. Na ferramenta isolada podes <strong>partilhar</strong> o resultado com um amigo. Se não te convencer, <strong>Experimentar o Google Lens</strong> dá-te uma segunda opinião grátis.</p>
+<p>Identificações por mês: Free 2, Plus 10 e Premium 50. O contador reinicia todos os meses e, se uma identificação falhar por um erro, não é descontada. A foto é enviada reduzida e sem dados ocultos (EXIF) só para ser analisada e não é guardada; para o tamanho mínimo usa-se a tua zona aproximada, nunca a tua localização exata. Precisa de ligação à internet.</p>
+</div>
+<div class="tarjeta">
+<h2 id="estadisticas">Estatísticas avançadas</h2>
+<p>As estatísticas avançadas (exclusivas do <strong>Premium</strong>) analisam as tuas capturas para te dizer quando e com que condições pescas mais. Estão na barra inferior &gt; Planear &gt; <strong>📊 Estatísticas</strong> e no atalho do Início.</p>
+<p>No topo escolhes a espécie (todas ou uma) e o período (último ano, últimos 3 anos ou tudo). O <strong>resumo</strong> mostra o número de capturas, os locais diferentes, o peso médio e o maior peso, e <strong>Quando pica mais</strong> diz-te o que mais se repete (hora, lua, maré, vento…) quando há pelo menos 3 capturas com esse dado.</p>
+<p>Por baixo tens as capturas por mês (o melhor mês em destaque), por hora do dia (manhã 6–14 h, tarde 14–21 h, noite 21–6 h) e duas secções expansíveis de clima e mar: vento, chuva, nuvens, fase da lua, estado do mar, ondulação de fundo, período da onda, maré, transparência e cor da água. Quantos mais dados anotares nas capturas, mais certeiras serão. O modo <strong>Todos os utilizadores</strong> mostra as estatísticas das capturas públicas de todos à volta da tua localização, de um ponto do mapa ou de um dos teus pesqueiros (de 10 a 100 km e só espécies do catálogo oficial). São dados anónimos, sem nomes nem pontos exatos, e para os veres tens de contribuir com pelo menos 3 capturas públicas.</p>
+<p><strong>Por tipo de local</strong> e <strong>Por tipo de amostra</strong> dizem-te quantas capturas tens e o seu peso médio em cada tipo (praia, pedra, porto…; vinil, jig, minnow…), incluindo os teus tipos próprios ★. No das amostras só contam as capturas que têm amostra.</p>
+</div>
+<div class="tarjeta">
+<h2 id="capturas-publicas">Capturas públicas</h2>
+<p>Um mapa com as capturas públicas de todos os pescadores do Capturia, agrupadas por zonas: que espécies saem em cada zona, quantas e com que peso médio. Está no Início, no atalho <strong>🌍 Capturas públicas</strong>, e é do <strong>Premium</strong>.</p>
+<ul>
+<li><strong>Para o veres</strong> tens de ter contribuído com pelo menos 3 capturas públicas: põe a visibilidade de uma captura em <strong>Pública (mapa)</strong> ou <strong>Companheiros e pública</strong>. Precisa de um pesqueiro com localização, data, hora e peso. Qualquer plano pode contribuir.</li>
+<li><strong>Período</strong>: mês, 3 meses, ano ou tudo. <strong>Tamanho da zona</strong>: 10, 25, 50 ou 100 km.</li>
+<li>Toca numa zona para veres o total e, por espécie, o número de capturas e o peso médio.</li>
+</ul>
+<p>É sempre anónimo: só aparecem zonas com pelo menos 3 capturas de 2 pescadores diferentes e nunca se vê quem pescou nem o ponto exato. Ao contribuíres com uma captura, o Capturia guarda uma cópia anónima (espécie, peso, local, data e hora, sem fotos) mesmo que depois a apagues ou a tornes privada.</p>
+</div>
+<div class="tarjeta">
+<h2 id="planificando">Previsão, tempo e marés</h2>
+<p>O separador <strong>Planear</strong> da barra inferior ajuda-te a decidir quando e onde sair. Precisas de pesqueiros com localização (GPS ou mapa).</p>
+<h3>🔮 Atividade de pesca</h3>
+<p>Dá uma nota de 0 a 100 a cada hora nos teus pesqueiros combinando os períodos solunares, o nascer e o pôr do sol e da lua, a fase da lua, a pressão, o vento e, no mar, as marés e a ondulação. Em cima escolhes o pesqueiro e o dia (cada dia com as suas estrelas, de 1 a 5); o gráfico tem uma barra por hora e, ao tocares nela, explica-te o que soma e o que tira. Por baixo aparecem até 3 faixas em destaque e, no mar, as preia-mares e baixa-mares. Com Premium, a previsão aprende também com o teu histórico de capturas nesse pesqueiro. O último pesqueiro que consultas passa a ser o teu pesqueiro principal: aparece no cartão do Início e é o do aviso da tua melhor hora (interruptor no fundo do ecrã).</p>
+<h3>🌦️ Tempo e mar</h3>
+<p>Planeia a tua jornada: escolhe o pesqueiro, o dia, a hora de início e a duração, e verás um resumo (vento médio e rajadas, ondas, temperatura da água), avisos de perigo (trovoada, rajadas fortes, mar grosso, ondulação de fundo, nevoeiro), a chuva com a janela mais longa sem chuva, as marés dentro da tua jornada, o tempo hora a hora e a evolução da pressão. Para lá de 5 dias é só uma tendência. Os dados do tempo e do mar são do Stormglass.</p>
+<h3>🌊 Tabelas de marés</h3>
+<p>Para os teus pesqueiros de mar: cada preia-mar e baixa-mar com a hora aproximada ao minuto e a altura, a amplitude e a curva do dia. Se a pressão estiver baixa ou alta, a tabela indica-te quantos centímetros mais alto ou mais baixo estará o mar. São as marés da estação mais próxima (Stormglass) e, nas costas com maré, vês também o <strong>coeficiente</strong>, calculado com as marés de Brest, como nas tabelas oficiais. São orientativas: não substituem as tabelas oficiais do porto para navegar.</p>
+<p>Dias de previsão: <strong>Plus 4</strong> e <strong>Premium 8</strong> (pesca, tempo e marés). Com Free vês o que oferece cada ecrã e o seu plano.</p>
+</div>
+<div class="tarjeta">
+<h2 id="alertas">Alertas de condições</h2>
+<p>Diz ao Capturia que mar, que tempo e que maré procuras num dos teus pesqueiros e ele avisa-te com uma notificação, mesmo com a app fechada, quando a previsão o cumprir. Estão na barra inferior &gt; Planear &gt; <strong>🔔 Os meus alertas</strong> e na ficha de cada pesqueiro com localização (cartão <strong>Alertas de condições</strong>). São do <strong>Premium</strong>: até 3 ativos ao mesmo tempo.</p>
+<ul>
+<li><strong>Condições</strong> (escolhe só as que te importam): altura e período da onda, direção da ondulação de fundo, céu (limpo ou nublado), chuva (sem chuva, pouca ou muita), vento máximo e maré (a subir, a descer, preia-mar ou baixa-mar ±1 h). Em rios, albufeiras e lagos não há dados do mar.</li>
+<li><strong>Antes e depois</strong>: antes de uma mudança brusca de pressão (3, 4 ou 6 hPa nas 6 horas seguintes), depois de um temporal (vários dias de onda grande que terminaram ontem ou anteontem) ou depois de vários dias de chuva.</li>
+<li><strong>Faixa horária</strong> (opcional), <strong>duração mínima</strong> seguida e até quando olhar para a previsão: hoje, até amanhã ou os próximos 3 dias.</li>
+</ul>
+<p>Verificamos a previsão de 6 em 6 horas e avisamos-te uma só vez por alerta e por dia; ao tocares no aviso vês a faixa, porque se cumpre e os dados hora a hora. Cada alerta dura 1 mês: uns dias antes lembramos-te de o <strong>renovar</strong> com um toque. Podes pausá-lo quando quiseres; os pausados ou caducados não contam para o limite. Para o verificar guardamos no nosso servidor o nome e as coordenadas do pesqueiro, que se apagam quando eliminas o alerta.</p>
+</div>
+<div class="tarjeta">
+<h2 id="jornada">Jornada de pesca</h2>
+<p>Para quando estás a pescar: barra inferior &gt; Planear &gt; <strong>🏁 Jornada de pesca</strong>. Escolhe o pesqueiro (se estiveres a menos de 300 m de um, já aparece escolhido) e, se fores com um guia do Capturia, o guia. Depois toca em <strong>Começar jornada</strong>.</p>
+<ul>
+<li>Em cima vês o pesqueiro (toca-lhe para o mudar se te deslocares) e há quanto tempo estás a pescar. Enquanto durar, o Início mostra o aviso «Jornada de pesca em curso».</li>
+<li><strong>Condições agora</strong> (a partir do Plus): temperatura do ar, vento, ondas e a próxima preia-mar ou baixa-mar. Em rios e albufeiras, só ar e vento.</li>
+<li><strong>Registar captura</strong> abre Nova captura com o pesqueiro preenchido e volta à jornada ao guardar. As capturas de hoje que registares noutra parte da app enquanto houver uma jornada em curso também ficam nela.</li>
+<li><strong>Zero</strong> abre o formulário com o pesqueiro, a hora de início e as horas que levas; <strong>Que peixe é?</strong> identifica uma espécie a partir de uma foto e <strong>Foto rápida</strong> tira a foto e guarda-a logo como captura pendente, para a completares depois com calma em Capturas.</li>
+<li><strong>Terminar jornada</strong>: podes acrescentar uma nota. Se não registaste nada, propõe-te apontá-la como zero.</li>
+</ul>
+<p>Por baixo de «Começar jornada» tens as tuas <strong>jornadas anteriores</strong> (data, pesqueiro, duração e peixes); ao tocar numa podes apagá-la, e as suas capturas e zeros não são apagados. As jornadas ficam guardadas no telemóvel e sobem com a tua cópia de segurança. Se foste com um guia, a jornada conta, de forma anónima, nas estatísticas da ficha dele.</p>
+</div>
+<div class="tarjeta">
+<h2 id="aprendiendo">Nós e guias de pesca</h2>
+<p>No menu (☰) &gt; <strong>Aprender</strong>, para todos os planos e sem ligação:</p>
+<ul>
+<li><strong>🪢 Nós</strong>: os mais usados, agrupados por uso (atar o anzol, unir linhas, laçadas, e amostras e anzóis de pá), cada um desenhado passo a passo. O multifilamento vai a azul e a baixada a laranja.</li>
+<li><strong>Guias de pesca</strong>: Equipamento (anzóis, canas, carretos e acessórios), Iscos e amostras (iscos naturais, amostras duras e moles) e Preparar a saída (como ler as previsões). Vão crescendo pouco a pouco.</li>
+</ul>
+<p>No Início, <strong>Aprende a utilizar o Capturia</strong> tem também guias visuais de cada parte da app.</p>
+</div>
+<div class="tarjeta">
+<h2 id="equipamento">Equipamento</h2>
+<p>Na barra inferior &gt; A minha pesca, <strong>O meu equipamento</strong> reúne o que levas para pescar: iscos e amostras, canas, carretos e linhas, e Outros.</p>
+<h3>Iscos e amostras</h3>
+<p>Aqui guardas o teu próprio catálogo de iscos (minhoca, sardinha, lula…) e amostras (vinis, minnows, jigs…). O botão de cima alterna o filtro entre <strong>Todos</strong>, <strong>Amostras</strong> e <strong>Iscos</strong>, e ao lado <strong>+ Novo</strong> cria um:</p>
+<ul>
+<li>Escolhe se é uma <strong>amostra</strong> ou um <strong>isco</strong> (não se pode mudar depois).</li>
+<li><strong>Nome</strong> e <strong>descrição</strong> (cor, tamanho, peso, como a usas…).</li>
+<li>Se for uma amostra, o seu <strong>tipo</strong> (popper, vinil, colher, jig, minnow…), opcional.</li>
+<li><strong>Foto</strong>, opcional.</li>
+</ul>
+<p>Cada cartão mostra a foto, o nome, a descrição e em <strong>quantas capturas</strong> o usaste. Ao registar uma captura, escolhe a amostra e/ou o isco com que a apanhaste (ambos opcionais) e, com o tempo, saberás qual funciona melhor. Se eliminares um que já usaste, as tuas capturas não são eliminadas: apenas deixam de o ter.</p>
+<p>Limites: 5 entre iscos e amostras no Free, 100 no Plus e sem limite no Premium.</p>
+<p><strong>Tipos de amostra próprios ★</strong> (a partir do plano Plus): se a tua amostra não encaixa em nenhum tipo, toca em <strong>+ Novo</strong> no seletor de tipo e cria o teu (por exemplo, «Toneira»). Com <strong>Os meus tipos de amostra</strong> mudas-lhes o nome ou elimina-los; se eliminares um, as amostras que o usavam passam a «Outro», que também está entre os tipos do Capturia.</p>
+<p><strong>Amostras de artesão</strong>: se a tua amostra é uma peça do catálogo de um artesão do Capturia, escolhe-a no formulário da amostra e fica ligada a ela. O artesão só vê estatísticas anónimas das capturas feitas com as suas peças.</p>
+<h3>🔧 Manutenção de canas e carretos</h3>
+<p>Na ficha de cada cana ou carreto, o cartão <strong>Manutenção</strong> guarda o histórico: data, oficina (uma das oficinas do Capturia ou o nome que escreveres), o que se fez, preço, dias na oficina e até quando dura a garantia. Com <strong>Lembra-me da manutenção</strong> (a cada 3, 6, 12 ou 24 meses) o telemóvel avisa-te quando for altura. Fica guardado no telemóvel e sobe com a tua cópia de segurança. Se escolheres uma oficina do Capturia, a tua reparação conta para as suas estatísticas anónimas, nunca quem és. Se apagares a cana ou o carreto, o histórico também é apagado.</p>
+</div>
+<div class="tarjeta">
+<h2 id="mis-documentos">Os meus documentos</h2>
+<p>Guarda a tua licença de pesca, o seguro ou as autorizações para os teres sempre à mão, mesmo sem rede. Estão no menu do avatar (a tua foto, no canto superior direito) &gt; <strong>🪪 Os meus documentos</strong>.</p>
+<ul>
+<li><strong>Tipo</strong> (licença de pesca marítima, em águas interiores ou federativa, seguro, autorização de zona concessionada, documentos da embarcação, carta de navegador ou outro), nome, número, entidade emissora, âmbito, datas de emissão e validade, pesqueiro associado, notas e até 4 fotos.</li>
+<li><strong>Validade</strong>: cada documento indica se está válido, se caduca em breve ou se já caducou. Avisamos-te 30 dias antes, 7 dias antes e no próprio dia, às 10:00. Se uma autorização associada a um pesqueiro tiver caducado, lembramos-te ao registares uma captura aí.</li>
+<li><strong>Bloqueio</strong>: ativa «Pedir impressão digital ou PIN para abrir» e ao entrar será pedida a impressão digital, a cara ou o PIN do telemóvel.</li>
+</ul>
+<p>Os teus documentos e as suas fotos ficam guardados <strong>só neste telemóvel</strong>: não vão para a nuvem, não entram na cópia de segurança e não se podem partilhar. Se desinstalares a app ou mudares de telemóvel, perdem-se. Limite: Free 2, Plus 10 e Premium sem limite.</p>
+</div>
+<div class="tarjeta">
+<h2 id="as-minhas-anotacoes">As minhas anotações</h2>
+<p>O teu caderno de pesca: aponta o que quiseres lembrar (montagens, ideias, o que outro pescador te contou, o que experimentar da próxima vez…). Está no menu do avatar (a tua foto, no canto superior direito) &gt; <strong>📝 As minhas anotações</strong>, em todos os planos.</p>
+<ul>
+<li><strong>+ Nova</strong> cria uma anotação com um título opcional e o texto. Toca numa para a veres: em cima tens Editar e Eliminar.</li>
+<li>Aqui aparecem também as <strong>anotações das tuas capturas</strong> (o campo Anotações do formulário), com a espécie e a data; a partir da anotação podes abrir a captura. Se apagares a captura, a sua anotação é apagada com ela.</li>
+<li>Em cima procuras qualquer palavra e filtras entre <strong>Todas</strong>, <strong>Soltas</strong> e <strong>Capturas</strong>.</li>
+</ul>
+<p>As anotações são <strong>sempre privadas</strong>: os teus companheiros não as veem, não são enviadas, não vão para o mapa de Capturas públicas e não aparecem quando partilhas. Ficam guardadas no telemóvel e, se tiveres a cópia de segurança (a partir do Plus), também na tua cópia na nuvem, por isso recuperas-las num telemóvel novo.</p>
+</div>
+<div class="tarjeta">
+<h2 id="companheiros">Companheiros</h2>
+<p>A partir do plano Premium podes adicionar companheiros (barra inferior &gt; Comunidade &gt; Os meus companheiros, procurando pelo nome de utilizador) e enviar-lhes, com o botão <strong>Enviar</strong> de cada registo, capturas com toda a informação (incluindo a meteorológica e do mar), pesqueiros, espécies e grandes fisgadas. Podem recebê-los os utilizadores Plus ou superior.</p>
+<ul>
+<li><strong>Quando recebes algo</strong>, a app avisa-te ao abri-la (ou logo, se já estiver aberta). Podes guardá-lo ou descartá-lo. Se já tiveres essa espécie ou esse pesqueiro, é reutilizado o teu em vez de o duplicar.</li>
+<li><strong>Quando alguém te adiciona como companheiro</strong>, recebes um aviso de imediato (mesmo com a app aberta), com a opção <strong>Adicionar também</strong> se o teu plano o permitir.</li>
+<li><strong>Pedidos pendentes</strong>: no topo de Os meus companheiros tens sempre o cartão dos pedidos. Em <strong>Recebidos</strong>, quem te adicionou e ainda não respondeste: aceita (e, se o teu plano o permitir, adiciona-o também) ou recusa (sais da lista dele; não é um bloqueio). Em <strong>Enviados</strong>, quem adicionaste e ainda não te aceitou; até lá não recebe o que lhe envias e podes cancelar o pedido. Na tua lista, quem ainda não te aceitou tem a etiqueta ⏳ Pendente. Se não és Premium, os pedidos recebidos estão em Comunidade &gt; Pedidos de companheiro.</li>
+<li><strong>Procurar por zona</strong>: por baixo da pesquisa, toca em <strong>Procurar por zona</strong>, escolhe o país e, se quiseres, escreve a cidade. Aparecem os pescadores dessa zona que preencheram A minha zona e têm ativado «Visível para outros utilizadores». Preenche a tua para que também te encontrem.</li>
+<li><strong>Oculta-te</strong> da pesquisa pública desativando «Visível para outros usuários» em Meu perfil (no fundo do cartão A minha zona) se quiseres usar o Capturia apenas como diário de pesca: ninguém te poderá encontrar para te adicionar.</li>
+<li><strong>Remover</strong> (X): deixa de ser teu companheiro.</li>
+<li><strong>Bloquear</strong> (cadeado, por baixo do X): além de o remover, deixa de poder adicionar-te ou enviar-te o que quer que seja. Os envios que ainda não tinha aceitado são anulados, e as capturas e grandes fisgadas que já tinha aceitado são apagadas da sua nuvem e do seu telemóvel da próxima vez que abrir a app. Se alguém te enviar algo que não queres, também o podes bloquear e denunciar a partir do próprio aviso.</li>
+<li><strong>Desbloquear</strong>: no cartão expansível «Utilizadores bloqueados». Não volta a ser teu companheiro automaticamente e o que foi apagado ao bloquear não se recupera.</li>
+</ul>
+<p><strong>O que partilham</strong>: em Os meus companheiros, cada linha tem um ícone de partilha. Ao tocar nele vês dois separadores: <strong>Tu partilhas</strong>, as tuas capturas com visibilidade Companheiros ou Companheiros e pública (todos os teus companheiros as veem), e <strong>Partilha contigo</strong>, as que esse companheiro deixa ver aos seus. O que enviaram diretamente um ao outro continua a aparecer ao tocar na linha.</p>
+<h3>🌍 Perfil público</h3><p>A partir do Plus podes criar o teu <strong>perfil público</strong>, uma ficha para que outros pescadores te conheçam, em Comunidade &gt; <strong>O meu perfil público</strong> (ou no 🌍 do botão central). Tem uma imagem de fundo, o teu avatar, a tua zona e desde quando pescas, as tuas modalidades, uma descrição curta, até 3 capturas em destaque (só se publica uma cópia da foto, da espécie e do peso; nunca o local nem a data), a tua espécie e o teu equipamento favoritos e as tuas redes. Se quiseres, também os teus números (capturas, espécies, jornadas e melhor peça) e os profissionais que segues, e ganhas <strong>insígnias</strong> pelas tuas capturas. Escolhes se o veem <strong>só os teus companheiros</strong> ou <strong>todos</strong> os utilizadores Plus ou superior, e podes desativá-lo quando quiseres. <strong>Partilhar o meu perfil</strong> cria um cartão para publicar nas redes.</p><p>Se alguém tiver um perfil público que possas ver, aparece um 🌍 junto ao nome em Os meus companheiros e nos resultados da pesquisa. A partir do perfil podes adicioná-lo como companheiro, enviar-lhe uma mensagem se já o forem, denunciá-lo ou bloqueá-lo. Os números e as insígnias vêm das capturas guardadas na nuvem.</p><h3>Mensagens</h3>
+<p>Uma mensagem é um aviso solto, sem abrir um chat: o teu telefone (cartão de contacto), um texto curto ou um ponto de encontro no mapa. Estão na barra inferior &gt; Comunidade &gt; <strong>✉️ Mensagens</strong> e a partir do Plus podes enviá-las e recebê-las. A mesma mensagem pode ir para vários companheiros ao mesmo tempo (até 5 com Plus e até 50 com Premium) ou para um grupo inteiro a partir do seu chat. Ao receberes uma, podes responder, ligar, escrever por WhatsApp, abrir o ponto no mapa ou retirá-la. Em <strong>Mensagens enviadas</strong> vês quem a leu. Sem ligação, a mensagem fica pendente e é enviada sozinha quando a rede voltar. Não as confundas com <strong>As minhas anotações</strong>, notas pessoais que só tu vês.</p>
+<h3>Grupos</h3>
+<p>Os grupos são chats entre pescadores. A partir do plano Plus podes ver os teus grupos, <strong>procurar grupos</strong> públicos (filtrando por água: doce, salgada ou geral, e por zona) e juntar-te, até 2 públicos e 2 privados ao mesmo tempo. A partir do Premium podes <strong>criar grupos</strong> (até 3, com até 50 membros), públicos ou privados, e convidar primeiro os teus companheiros e depois quem procurares pelo nome de utilizador. Quem cria o grupo pode moderar o chat e apagar mensagens. As capturas, pesqueiros e espécies partilhados no chat só aparecem completos para os utilizadores Premium.</p>
+<h3>Pescarias</h3>
+<p>Uma pescaria é um plano de pesca com data, hora, local (ou a tua localização) e um comentário. A partir do Premium crias-a na barra inferior &gt; Comunidade &gt; <strong>📍 Pescarias</strong> e convidas os teus companheiros; a partir do Plus podes receber convites e responder <strong>Eu vou</strong> ou <strong>Não posso</strong>. Na lista vês quem vai (✓), quem não vai (✕) e quem ainda não respondeu (?). Podes mudar a tua resposta e o organizador pode cancelá-la. As pescarias apagam-se sozinhas 3 dias depois da sua data.</p>
+</div>
+<div class="tarjeta">
+<h2 id="profesionales">Profissionais</h2>
+<p>Na barra de baixo &gt; <strong>Profissionais</strong> tens o diretório de guias, lojas de caça submarina, influencers, oficinas de reparação, artesãos e lojas de pesca verificados pelo Capturia. Cada ficha mostra o que o profissional quis publicar: contacto, horário e se está aberto agora, o que oferece, idiomas e redes. <strong>Como chegar</strong> abre a ficha dele no Google Maps ou, se não a tiver, procura pelo nome e morada.</p>
+<ul>
+<li><strong>🚤 Guias</strong>: saídas com duração e preço, o que incluem, técnicas e espécies, época, nível, se é adequado para crianças, ponto de encontro, barco e como reservar. O distintivo <strong>🛡️ Documentação verificada pela Capturia</strong> indica que verificámos a habilitação e o seguro, e só aparece enquanto o seguro estiver em vigor. Ao começar uma jornada podes indicar com que guia vais.</li><li><strong>🤿 Caça submarina</strong>: lojas especializadas em caça submarina, com a mesma ficha de uma loja (horário, serviços, marcas…).</li>
+<li><strong>🔧 Reparações</strong>: o que reparam, de que marcas são serviço oficial, orçamento, prazo, garantia, envios, preços indicativos, galeria e as lojas onde podes deixar e recolher o teu material.</li>
+<li><strong>🪝 Artesãos</strong>: especialidades, como vendem (por encomenda, em stock, personalizado, envios) e o catálogo de peças, que podes ligar às tuas amostras.</li>
+<li><strong>📱 Influencers</strong>: as redes com seguidores, o conteúdo que fazem, vídeos em destaque, códigos de desconto (toca para copiar) e se colaboram com marcas. O distintivo <strong>✔️ Seguidores verificados pela Capturia</strong> indica que verificámos os números.</li>
+<li><strong>🏪 Lojas</strong>: horário, encerramentos para férias, serviços (isco vivo, licenças, montagem de bobinas…) e as oficinas que as usam como ponto de recolha.</li>
+</ul><p><strong>Filtros</strong>: em Lojas e Caça submarina podes filtrar por abertas agora, loja online, serviço, modalidade e província; em Guias, por modalidade e província.</p>
+<p><strong>Estatísticas anónimas</strong>: na ficha de um guia aparecem dados das jornadas feitas com ele; na de uma oficina, das manutenções registadas com ela; e na de um artesão, das capturas feitas com as suas peças. Só aparecem com dados de várias pessoas diferentes e nunca dizem quem é ninguém.</p>
+<p><strong>Seguir</strong>: com o botão <strong>Seguir</strong> de uma ficha recebes os avisos desse profissional (no máximo 2 por semana): um vídeo novo, um passatempo, uma saída… Ele só sabe quantas pessoas o seguem, nunca quem. Vês quem segues, e deixas de seguir, em Definições &gt; Profissionais que segues.</p>
+<p><strong>Ocultar</strong>: se não queres ver um profissional, abre a ficha dele e toca em <strong>Não mostrar este profissional</strong>; também podes ocultar um tipo inteiro. Desfazes isso em Definições &gt; Profissionais ocultos.</p>
+<p><strong>És profissional?</strong> Com o Premium podes criar a tua ficha, de qualquer tipo, no menu do avatar &gt; <strong>🔧 A minha ficha profissional</strong>. Fica pendente até a verificarmos: escreve-nos por WhatsApp ou email com os botões do próprio ecrã. Quando estiver verificada, aparece neste manual uma secção com tudo o que podes fazer como profissional.</p>
+</div><div class="tarjeta solo-pro" hidden=""><h2 id="mi-ficha-profesional">🔧 A tua ficha profissional</h2><p>Só vês esta secção na app porque a tua ficha profissional está verificada.</p><ul><li><strong>Alterações</strong>: o que mudares em A minha ficha profissional é publicado logo e revemo-lo depois. Guias, oficinas, artesãos e influencers têm também uma parte com os seus próprios dados; os dados internos (faturação, documentos, tarifas para marcas…) só os vês tu e a equipa do Capturia.</li><li><strong>Como chegar</strong>: cola o <strong>link do Google Maps</strong> do teu negócio (no Google Maps procura o teu negócio e toca em Partilhar &gt; Copiar link). O botão «Procurar o meu negócio no Google Maps» abre-o já pesquisado. Sem link, procura-se pelo nome e morada.</li><li><strong>📱 O teu QR para ligar clientes</strong>: em A minha ficha profissional, por baixo do estado da ficha, tens o teu QR e o teu código. Quem o lê chega a capturia.es com o teu código e, se se registar com ele, fica ligado a ti; se já usa o Capturia, pode ligar-se em O meu perfil &gt; Profissional que te recomendou o Capturia. Toca nele para o ver em ecrã inteiro ou partilha-o para o imprimir. No cartão da ficha vês quantos utilizadores chegaram através de ti.</li><li><strong>O meu QR à mão</strong>: junta o atalho <strong>📱 O meu QR</strong> ao teu Início (Definições &gt; Organização do ecrã inicial) ou ao botão central (Definições &gt; Botão central da barra) para o abrir em grande com dois toques.</li><li><strong>Avisos aos teus seguidores</strong>: em A minha ficha profissional podes enviar avisos a quem te segue (no máximo 2 por semana).</li><li><strong>Guias</strong>: avisamos-te 30 e 7 dias antes de o teu seguro caducar, e no próprio dia.</li></ul></div>
+<div class="tarjeta">
+<h2 id="planos">Planos</h2>
+<p>O Capturia tem três planos. Estes são os seus limites principais:</p>
+<div class="tabla-scroll"><table>
+<tr><th>Plano</th><th>Pesqueiros e espécies</th><th>Capturas, zeros e grandes fisgadas</th><th>Fotos por captura</th><th>Nuvem</th></tr>
+<tr><td>Free</td><td>5 de cada</td><td>10 de cada</td><td>1</td><td>Sem nuvem</td></tr>
+<tr><td>Plus</td><td>250 pesqueiros / 200 espécies</td><td>500 de cada</td><td>3</td><td>500 MB</td></tr>
+<tr><td>Premium</td><td>Sem limite</td><td>Sem limite</td><td>8 + vídeo</td><td>2 GB</td></tr>
+</table></div>
+<p>O <strong>Plus</strong> acrescenta a cópia de segurança, o catálogo oficial, grupos e mensagens, fundos da app e 4 dias de previsão de pesca, tempo e marés. O <strong>Premium</strong> acrescenta tudo sem limites, vídeo, filtros avançados, companheiros (enviar capturas, pesqueiros e espécies), criar grupos e pescarias, estatísticas avançadas, o mapa de capturas públicas, alertas de condições, 8 dias de previsão, organizar o teu Início e a tua própria foto de fundo.</p><p>A partir do <strong>Plus</strong> tens também o teu <strong>perfil público</strong>, e com o <strong>Premium</strong> escolhes os atalhos do <strong>botão central</strong> da barra.</p>
+<p><strong>O Plus e o Premium são subscrições</strong>, mensais ou anuais (a anual fica mais barata). Se nunca tiveste nenhuma subscrição, o primeiro mês de um plano mensal é grátis (um só período experimental por pessoa). Pagas com a tua conta do Google Play ou da App Store; a subscrição renova-se sozinha a menos que a canceles pelo menos 24 horas antes do fim do período, e se cancelares manténs o teu plano até acabar o período pago. Podes passar diretamente do Free para o Premium. Está tudo no menu do avatar &gt; <strong>Subscrição e plano</strong>, onde também podes gerir ou cancelar a subscrição e <strong>restaurar compras</strong> num telemóvel novo.</p>
+<p>Sem ligação, a app respeita o teu plano até à data em que termina o que pagaste ou te ofereceram (com um máximo de 30 dias sem te ligares); assim que houver rede, manda o que disser o servidor.</p>
+</div>
+<div class="tarjeta">
+<h2 id="definicoes">Definições</h2>
+<p>No menu do teu avatar entras nas Definições, onde podes mudar:</p>
+<ul>
+<li><strong>Idioma</strong> e <strong>tema</strong> (claro ou escuro) da app.</li>
+<li><strong>Personalização de cores</strong>: cor do cabeçalho e da barra inferior, ícones da barra a branco ou preto (todos os planos; no modo escuro ficam brancos sozinhos) e cor dos cartões (a partir do Plus). «Repor cores originais» volta às de sempre.</li>
+<li><strong>Fundo da app</strong>: fundos predefinidos ou uma cor (a partir do Plus), ou a tua própria foto da câmara ou da galeria (a partir do Premium). Os fundos predefinidos vêm do Pixabay.</li>
+<li><strong>Botões superiores</strong>: o que aparece em cima no Início (a previsão de hoje, Aprende a utilizar o Capturia e Que peixe é?).</li>
+<li><strong>Organização do ecrã inicial</strong> (Premium): que atalhos aparecem no Início e por que ordem; <strong>Repor</strong> volta à grelha de sempre. Fica guardado neste telemóvel.</li><li><strong>Botão central da barra</strong> (Premium): que 5 atalhos aparecem ao tocar no botão central; a posição 3 é a grande. «Repor» volta aos de sempre. Fica guardado neste telemóvel.</li>
+<li><strong>Ordem do menu lateral</strong>: arrasta as secções do menu lateral para as pores pela ordem que quiseres.</li>
+<li><strong>Ações nos cartões</strong>: se quiseres voltar a ver nas listas o lápis e o caixote do lixo, ou os ícones de enviar e partilhar.</li>
+<li><strong>Envio automático</strong> para a nuvem (a partir do Plus). Se não o ativares, podes guardar e recuperar a tua cópia à mão no menu lateral &gt; Cópia de segurança ou no Início.</li>
+<li><strong>A minha zona de pesca</strong>: a zona com que se mostram os tamanhos mínimos. Por omissão é «Automática», segundo o país e a região que escolheste ao começar. Só fica guardada neste telemóvel.</li>
+<li><strong>Profissionais ocultos</strong>: que tipos de profissional vês e os profissionais que ocultaste, com «Mostrar de novo».</li>
+<li><strong>Profissionais que segues</strong>: quem segues, com «Deixar de seguir».</li>
+</ul>
+<p><strong>Notificações</strong>: têm o seu próprio cartão nas Definições (toca nele para o expandir), com um <strong>interruptor geral</strong> e, por baixo, um para cada tipo de aviso. Vem tudo ativado. O telemóvel avisa-te mesmo com o Capturia fechado quando <strong>começa a tua melhor hora de pesca</strong> (dias com 3★ ou mais no teu pesqueiro principal da Previsão) e, a partir do Plus, quando um companheiro te envia algo (captura, pesqueiro, espécie ou grande fisgada), recebes uma mensagem privada ou uma pescaria, alguém te adiciona como companheiro ou te convida para um grupo, é revista uma espécie tua ou, com Premium, um dos teus alertas se cumpre ou vai caducar. A partir do Plus escolhes quais destes avisos queres receber; essa escolha fica guardada na tua conta e vale para todos os teus telemóveis. <strong>Se desligares o interruptor geral, não recebes nenhum aviso</strong>, nem o da melhor hora. Ao terminares sessão, esse telemóvel deixa de os receber. Os avisos de validade de Os meus documentos vêm do próprio telemóvel.</p>
+</div>
+<div class="tarjeta">
+<h2 id="sobre-o-capturia">Sobre o Capturia</h2>
+<p>No menu do avatar (a tua foto, em cima à direita) &gt; 🧭 Sobre o Capturia (ou no botão Sobre do Início) encontras a versão instalada, as novidades, a política de privacidade, os créditos e licenças, e como nos escrever, avaliar a app ou partilhá-la com os teus amigos.</p>
+</div>
+<div class="tarjeta">
+<h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+<p><strong>Perco os meus dados se apagar a app ou mudar de telemóvel?</strong> Não, desde que tenhas a tua cópia na nuvem: os teus dados guardam-se primeiro no telemóvel e, com a cópia de segurança, também na nuvem. Num telemóvel novo, inicia sessão e usa Recuperar dados de pesca (menu lateral &gt; Cópia de segurança, ou o botão do Início).</p>
+<p><strong>Se apagar uma captura que já está na nuvem, também é apagada lá?</strong> Sim, se deixares marcada a caixa «Apagar também na nuvem» ao confirmar.</p>
+<p><strong>Posso usar o Capturia sem ligação?</strong> Sim, para registar e consultar os teus dados. A sincronização com a nuvem (envios, cópias e apagamentos pendentes) faz-se sozinha assim que recuperas a ligação.</p>
+<p><strong>O que significa o ✅ numa foto?</strong> Que a foto foi tirada com a câmara a partir do Capturia no momento de registar a captura, e não carregada da galeria. Não é uma prova absoluta, mas é um bom sinal de que a foto é autêntica.</p>
+</div>
 </main>
 
 <footer>

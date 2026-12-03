@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="capturia-manual-version" content="2026-12-01">
+<meta name="capturia-manual-version" content="2026-12-03">
 <title>Guide d&#x27;utilisation de Capturia</title>
 <link rel="icon" href="/assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -133,6 +133,7 @@
   ol { margin: 6px 0; padding-inline-start: 22px; }
   .tabla-scroll { overflow-x:auto; }
   [dir="rtl"] th, [dir="rtl"] td { text-align: right; }
+  .solo-pro[hidden] { display: none !important; }
 </style>
 <style>/* barra-capturia */
 .cw-barra{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:12px;padding:8px 16px;background:#0b2f40;color:#f7f1e1;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
@@ -149,7 +150,7 @@
 
 <header>
   <h1>🎣 Guide d'utilisation de Capturia</h1>
-  <p>Mis à jour le 22 novembre 2026</p>
+  <p>Mis à jour le 3 décembre 2026</p>
   <nav class="idiomas"><a href="es.html" hreflang="es">Español</a> <a href="en.html" hreflang="en">English</a> <a href="fr.html" hreflang="fr" class="activo">Français</a> <a href="it.html" hreflang="it">Italiano</a> <a href="pt.html" hreflang="pt">Português</a> <a href="de.html" hreflang="de">Deutsch</a> <a href="ar.html" hreflang="ar">العربية</a></nav>
 </header>
 
@@ -157,329 +158,363 @@
      (con copia guardada para leerlo sin conexión). Generado a partir del manual en Claude Docs. -->
 <main id="contenido-manual">
 <div class="tarjeta">
-    <h2 id="indice">Sommaire</h2>
-    <ul class="indice">
-      <li><a href="#bienvenue">Bienvenue</a></li>
-      <li><a href="#premiers-pas">Premiers pas</a></li>
-      <li><a href="#se-deplacer-dans-l-app">Se déplacer dans l'app</a></li>
-      <li><a href="#spots">Spots</a></li>
-      <li><a href="#mon-profil">Mon profil</a></li>
-      <li><a href="#captures">Captures</a></li>
-      <li><a href="#bredouilles-et-grosses-touches">Bredouilles et grosses touches</a></li>
-      <li><a href="#calendrier">Calendrier</a></li>
-      <li><a href="#especes">Espèces</a></li>
-      <li><a href="#que-pez-es">Quel poisson est-ce ?</a></li>
-      <li><a href="#estadisticas">Statistiques avancées</a></li>
-      <li><a href="#capturas-publicas">Prises publiques</a></li>
-      <li><a href="#planificando">Prévisions, météo et marées</a></li>
-      <li><a href="#alertas">Alertes</a></li>
-      <li><a href="#aprendiendo">Nœuds et guides</a></li>
-      <li><a href="#equipement">Équipement</a></li>
-      <li><a href="#mis-documentos">Mes documents</a></li>
-      <li><a href="#mes-annotations">Mes annotations</a></li>
-      <li><a href="#compagnons">Compagnons</a></li>
-      <li><a href="#offres">Formules</a></li>
-      <li><a href="#reglages">Réglages</a></li>
-      <li><a href="#a-propos-de-capturia">À propos de Capturia</a></li>
-      <li><a href="#questions-frequentes">Questions fréquentes</a></li>
-    </ul>
-  </div>
-
-  <div class="tarjeta">
-    <h2 id="bienvenue">Bienvenue</h2>
-    <p>Capturia est votre carnet de pêche numérique : enregistrez vos spots, vos prises (avec photos, poids et conditions du jour) et aussi les jours où rien n'a mordu. Tout est enregistré sur votre téléphone et, si vous le souhaitez, sauvegardé dans le cloud. Avec le temps, il devient votre propre historique de pêche : quelle espèce mord le mieux à quel spot, avec quelle marée, avec quel vent.</p>
-    <p>Ce guide s'enrichit petit à petit, au fil de l'évolution de l'app.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="premiers-pas">Premiers pas</h2>
-    <ol>
-      <li>À l'ouverture de l'app, vous choisissez la langue (celle de votre téléphone est proposée ; vous pourrez la changer ensuite dans les Réglages) et si vous <strong>avez déjà un compte</strong> ou <strong>êtes nouveau</strong>. Si vous avez déjà un compte, vous vous connectez avec <strong>Continuer avec Google</strong> ou avec votre e-mail et vous arrivez directement à l'Accueil.</li>
-      <li>Si vous êtes nouveau, choisissez à la main votre <strong>zone de pêche</strong> (continent, pays et, en Espagne, communauté autonome), où vous pêchez habituellement et l'apparence de l'app (claire ou sombre, modifiable à tout moment dans les Réglages).</li>
-      <li>Choisissez votre <strong>type de pêcheur</strong> : bord de mer, rivière, bateau ou chasse sous-marine. Le formulaire des prises s'adapte à votre façon de pêcher (voir Mon profil).</li>
-      <li>Choisissez votre <strong>nom d'utilisateur</strong> : l'app vérifie tout de suite s'il est libre. Une fois fixé, il ne peut plus être changé. Sur le même écran, vous indiquez votre pays et votre ville et si vous voulez que d'autres pêcheurs vous trouvent. Ensuite, vous créez votre compte avec Google ou avec votre e-mail.</li>
-      <li>Votre catalogue commence avec cinq espèces déjà chargées : Dorade royale, Bar, Calmar, Poulpe et Saumon.</li>
-      <li>Vous commencez avec la formule Free. Votre formule se trouve dans le menu de l'avatar &gt; Abonnement et forfait.</li>
-    </ol>
-  </div>
-  <div class="tarjeta">
-    <h2 id="se-deplacer-dans-l-app">Se déplacer dans l'app</h2>
-    <ul>
-      <li><strong>Accueil</strong> : en haut, la prévision du jour de votre spot principal et les boutons <strong>Apprenez à utiliser Capturia</strong> et <strong>Quel poisson est-ce ?</strong> (vous les masquez dans Réglages &gt; Boutons du haut). En dessous, une grille de raccourcis vers ce que vous utilisez le plus ; ceux que votre formule n'inclut pas ont un cadenas. Avec Premium, vous choisissez quels raccourcis vous voyez et dans quel ordre : appuyez longuement sur l'un d'eux ou allez dans Réglages &gt; Organisation de l'écran d'accueil.</li>
-      <li><strong>Barre inférieure</strong>, avec cinq boutons. Quatre ouvrent un menu déroulant avec leurs options (touchez-en une pour y aller ; celles qui ont ⌄ se déplient) et celui du centre, avec le logo de Capturia, ouvre un éventail d'actions rapides. Pour fermer, touchez en dehors ou le même bouton. L'onglet de l'écran où vous vous trouvez reste en surbrillance.
+<h2 id="indice">Sommaire</h2>
+<ul class="indice">
+<li><a href="#bienvenue">Bienvenue</a></li>
+<li><a href="#premiers-pas">Premiers pas</a></li>
+<li><a href="#se-deplacer-dans-l-app">Se déplacer dans l'app</a></li>
+<li><a href="#spots">Spots</a></li>
+<li><a href="#mon-profil">Mon profil</a></li>
+<li><a href="#captures">Captures</a></li>
+<li><a href="#bredouilles-et-grosses-touches">Bredouilles et grosses touches</a></li>
+<li><a href="#calendrier">Calendrier</a></li>
+<li><a href="#especes">Espèces</a></li>
+<li><a href="#que-pez-es">Quel poisson est-ce ?</a></li>
+<li><a href="#estadisticas">Statistiques avancées</a></li>
+<li><a href="#capturas-publicas">Prises publiques</a></li>
+<li><a href="#planificando">Prévisions, météo et marées</a></li>
+<li><a href="#alertas">Alertes</a></li>
+<li><a href="#jornada">Journée de pêche</a></li>
+<li><a href="#aprendiendo">Nœuds et guides</a></li>
+<li><a href="#equipement">Équipement</a></li>
+<li><a href="#mis-documentos">Mes documents</a></li>
+<li><a href="#mes-annotations">Mes annotations</a></li>
+<li><a href="#compagnons">Compagnons</a></li>
+<li><a href="#profesionales">Professionnels</a></li><li class="solo-pro" hidden=""><a href="#mi-ficha-profesional">🔧 Votre fiche professionnelle</a></li>
+<li><a href="#offres">Formules</a></li>
+<li><a href="#reglages">Réglages</a></li>
+<li><a href="#a-propos-de-capturia">À propos de Capturia</a></li>
+<li><a href="#questions-frequentes">Questions fréquentes</a></li>
+</ul>
+</div>
+<div class="tarjeta">
+<h2 id="bienvenue">Bienvenue</h2>
+<p>Capturia est votre carnet de pêche numérique : enregistrez vos spots, vos prises (avec photos, poids et conditions du jour) et aussi les jours où rien n'a mordu. Tout est enregistré sur votre téléphone et, si vous le souhaitez, sauvegardé dans le cloud. Avec le temps, il devient votre propre historique de pêche : quelle espèce mord le mieux à quel spot, avec quelle marée, avec quel vent.</p>
+<p>Ce guide s'enrichit petit à petit, au fil de l'évolution de l'app.</p>
+</div>
+<div class="tarjeta">
+<h2 id="premiers-pas">Premiers pas</h2>
+<ol>
+<li>À l'ouverture de l'app, vous choisissez la langue (celle de votre téléphone est proposée ; vous pourrez la changer ensuite dans les Réglages) et si vous <strong>avez déjà un compte</strong> ou <strong>êtes nouveau</strong>. Si vous avez déjà un compte, vous vous connectez avec <strong>Continuer avec Google</strong> ou avec votre e-mail et vous arrivez directement à l'Accueil.</li>
+<li>Si vous êtes nouveau, choisissez à la main votre <strong>zone de pêche</strong> (continent, pays et, en Espagne, communauté autonome), où vous pêchez habituellement et l'apparence de l'app (claire ou sombre, modifiable à tout moment dans les Réglages).</li>
+<li>Choisissez votre <strong>type de pêcheur</strong> : bord de mer, rivière, bateau ou chasse sous-marine. Le formulaire des prises s'adapte à votre façon de pêcher (voir Mon profil).</li>
+<li>Choisissez votre <strong>nom d'utilisateur</strong> : l'app vérifie tout de suite s'il est libre. Une fois fixé, il ne peut plus être changé. Sur le même écran, vous indiquez votre pays et votre ville et si vous voulez que d'autres pêcheurs vous trouvent. Ensuite, vous créez votre compte avec Google ou avec votre e-mail.</li>
+<li>Votre catalogue commence avec cinq espèces déjà chargées : Dorade royale, Bar, Calmar, Poulpe et Saumon.</li>
+<li>Vous commencez avec la formule Free. Votre formule se trouve dans le menu de l'avatar &gt; Abonnement et forfait.</li>
+</ol>
+</div>
+<div class="tarjeta">
+<h2 id="se-deplacer-dans-l-app">Se déplacer dans l'app</h2>
+<ul>
+<li><strong>Accueil</strong> : en haut, la prévision du jour de votre spot principal et les boutons <strong>Apprenez à utiliser Capturia</strong> et <strong>Quel poisson est-ce ?</strong> (vous les masquez dans Réglages &gt; Boutons du haut). En dessous, une grille de raccourcis vers ce que vous utilisez le plus ; ceux que votre formule n'inclut pas ont un cadenas. Avec Premium, vous choisissez quels raccourcis vous voyez et dans quel ordre : appuyez longuement sur l'un d'eux ou allez dans Réglages &gt; Organisation de l'écran d'accueil.</li>
+<li><strong>Barre inférieure</strong>, avec cinq boutons. Quatre ouvrent un menu déroulant avec leurs options (touchez-en une pour y aller ; celles qui ont ⌄ se déplient) et celui du centre, avec le logo de Capturia, ouvre un éventail d'actions rapides. Pour fermer, touchez en dehors ou le même bouton. L'onglet de l'écran où vous vous trouvez reste en surbrillance.
         <ul>
-          <li><strong>Ma pêche</strong> : Mon équipement (cannes, moulinets et fils, appâts et leurres, et autres), Calendrier, Bredouilles et grosses touches, Espèces, Spots et Captures.</li>
-          <li><strong>Planifier</strong> : Mes alertes, Statistiques, Tables des marées, Prévisions de pêche, Prévisions météo et Journée de pêche (bientôt disponible).</li>
-          <li><strong>Bouton Capturia</strong> (centre) : Accueil, Importer une photo, Nouvelle capture (le grand bouton), Quel poisson ? et Compte public (bientôt disponible).</li>
-          <li><strong>Communauté</strong> : Mes compagnons, Messages, Voir les groupes, Chercher des groupes, Créer des groupes et Sorties.</li>
-          <li><strong>Professionnels</strong> : Guide, Influenceur, Réparations, Artisan et Magasin (en préparation).</li>
-        </ul>
+<li><strong>Ma pêche</strong> : Mon équipement (cannes, moulinets et fils, appâts et leurres, et autres), Calendrier, Bredouilles et grosses touches, Espèces, Spots et Captures.</li>
+<li><strong>Planifier</strong> : Mes alertes, Statistiques, Tables des marées, Activité de pêche, Météo et mer et Journée de pêche.</li>
+<li><strong>Bouton Capturia</strong> (centre) : un éventail de 5 raccourcis. Par défaut : Accueil, Importer une photo, Nouvelle capture (le grand bouton), Quel poisson ? et Profil public. Avec Premium, vous choisissez lesquels apparaissent dans Réglages &gt; Bouton central de la barre.</li>
+<li><strong>Communauté</strong> : Mes compagnons, Mon profil public, Messages, Voir les groupes, Chercher des groupes, Créer des groupes et Sorties.</li>
+<li><strong>Professionnels</strong> : Guide, Chasse sous-marine (boutiques de chasse sous-marine), Influenceur, Réparations, Artisan, Magasin et Mes favoris.</li>
+</ul>
         Les options d'une autre formule affichent leur étiquette (Plus ou Premium) et, quand vous les touchez, vous indiquent quelle formule les inclut. Les Prises publiques et la Liste publique des espèces se trouvent dans les raccourcis de l'Accueil.</li>
-      <li><strong>Menu latéral</strong> (☰), en sections dépliables (une seule ouverte à la fois) :
+<li><strong>Menu latéral</strong> (☰), en sections dépliables (une seule ouverte à la fois) :
         <ul>
-          <li><strong>Vos liens</strong> : vos sites préférés, à portée de doigt (Free 3, Plus 5 et Premium 8).</li>
-          <li><strong>Sauvegarde</strong> : enregistrer et récupérer vos données de pêche dans le cloud (dès Plus).</li>
-          <li><strong>Apprendre</strong> : nœuds étape par étape et guides de pêche.</li>
-          <li><strong>Aide</strong> : questions fréquentes et ce manuel.</li>
-        </ul>
+<li><strong>Vos liens</strong> : vos sites préférés, à portée de doigt (Free 3, Plus 5 et Premium 8).</li>
+<li><strong>Sauvegarde</strong> : enregistrer et récupérer vos données de pêche dans le cloud (dès Plus).</li>
+<li><strong>Apprendre</strong> : nœuds étape par étape et guides de pêche.</li>
+<li><strong>Aide</strong> : questions fréquentes et ce manuel.</li>
+</ul>
         Vous pouvez changer l'ordre des sections dans Réglages &gt; Ordre du menu latéral. En haut, vous avez un raccourci vers 🏠 Accueil.</li>
-      <li><strong>Menu de l'avatar</strong> (votre photo, en haut à droite) : 🏠 Accueil, Mon profil, Réglages, Abonnement et forfait, Mes documents, Mes annotations, À propos de Capturia et Se déconnecter.</li>
-    </ul>
-  </div>
-  <div class="tarjeta">
-    <h2 id="mon-profil">Mon profil</h2>
-    <p>Votre profil est votre carte dans Capturia. Il se trouve dans le menu de l'avatar (votre photo, en haut à droite) &gt; <strong>Mon profil</strong>.</p>
-    <ul>
-      <li><strong>Photo</strong> : touchez-la pour en prendre une avec l'appareil photo, en choisir une dans la galerie ou la supprimer. En dessous, vous voyez votre formule actuelle.</li>
-      <li><strong>E-mail et nom d'utilisateur</strong> : votre e-mail est masqué ; touchez-le et confirmez avec votre empreinte, Face ID ou le verrouillage du téléphone pour le voir. Le nom d'utilisateur est unique, c'est avec lui que les autres vous trouvent et il ne peut pas être changé.</li>
-      <li><strong>Type de pêcheur</strong> : touchez votre <strong>profil principal</strong> (bord de mer, rivière, bateau ou chasse sous-marine), avec lequel démarrent vos nouvelles prises, et cochez en dessous les <strong>autres façons</strong> dont vous pêchez pour pouvoir les choisir dans chaque prise. C'est enregistré aussitôt. Si vous changez le profil principal, l'ancien passe dans « autres façons ».</li>
-      <li><strong>Ma zone</strong> : votre pays et votre ville ou village. En bas de la carte, l'interrupteur <strong>Visible pour les autres utilisateurs</strong> décide si les autres peuvent vous trouver depuis Compagnons &gt; Rechercher par zone.</li>
-      <li><strong>Supprimer mon compte</strong> : en bas du profil. Pour confirmer, vous tapez SUPPRIMER. Votre compte et tout ce que vous avez dans le cloud sont supprimés définitivement.</li>
-    </ul>
-  </div>
-  <div class="tarjeta">
-    <h2 id="spots">Spots</h2>
-    <p>Un spot est un endroit où vous pêchez : un lac de barrage, un tronçon de rivière, une plage. Depuis Spots, touchez <strong>+ Nouveau</strong> et remplissez :</p>
-    <ul>
-      <li><strong>Nom</strong> et <strong>type de spot</strong> (lac de barrage, rivière, mer, etc.).</li>
-      <li><strong>Photo</strong>, facultative.</li>
-      <li><strong>Position</strong> : votre position GPS actuelle ou un point que vous marquez sur la carte.</li>
-      <li><strong>Visibilité</strong> : public ou privé. Un spot public peut être vu par toute personne qui reçoit une de vos prises faite à cet endroit ; un spot privé, non.</li>
-    </ul>
-    <p>Chaque spot indique combien de prises et de bredouilles vous y avez enregistrées. Touchez la carte pour ouvrir <strong>Voir le spot</strong> : en haut se trouvent <strong>Modifier</strong>, <strong>Supprimer</strong> et <strong>✈️ Envoyer</strong> (formule Premium) ; en bas, les coordonnées et <strong>Ouvrir dans les cartes</strong> pour vous y rendre. Il ne peut pas y avoir deux spots du même nom : si vous en répétez un, l'app vous demande de le changer. Si vous supprimez un spot qui a des prises, des bredouilles ou des grosses touches, elles ne sont pas supprimées : elles restent sans spot, marquées comme en attente, et vous pourrez leur en attribuer un autre plus tard. Avec la <strong>loupe</strong>, à côté de « Tous les spots », vous cherchez un spot par son nom pendant que vous tapez.</p>
-    <p><strong>Types personnels ★</strong> (à partir de la formule Plus) : si aucun type de Capturia ne vous convient, en choisissant le type touchez <strong>+ Nouveau</strong> et écrivez le vôtre (par exemple « Épi »). Il apparaît marqué d’une ★ à côté des types habituels, est enregistré avec vos données et dans votre copie cloud, et compte dans les statistiques. Avec <strong>Mes types de spot</strong>, dans le même sélecteur, vous les renommez ou les supprimez ; si vous en supprimez un, les spots qui l’utilisaient passent à « Autre ». Quand vous envoyez un spot à un compagnon, son type personnel lui arrive par son nom.</p>
-  <p><strong>Importer depuis Google Maps</strong> : dans Google Maps, appuyez longuement sur le point où vous pêchez (ou ouvrez un lieu), touchez <strong>Partager</strong> et choisissez Capturia. <strong>Nouveau spot</strong> s'ouvre avec le nom et la position déjà remplis : choisissez le type et touchez Créer le spot. Depuis le formulaire du spot, vous pouvez aussi choisir l'un de vos lieux enregistrés dans Maps. Vous enregistrez ainsi des spots vus sur la carte sans avoir à vous y rendre.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="captures">Captures</h2>
-    <p>Depuis Captures, touchez <strong>+🎣</strong>, à côté de la recherche (ou avec le bouton Capturia, au centre de la barre inférieure &gt; Nouvelle capture), pour enregistrer un poisson. Vous pouvez ajouter :</p>
-    <ul>
-      <li><strong>Espèce</strong> et <strong>spot</strong> (obligatoires), <strong>poids</strong> et <strong>taille</strong>.</li>
-      <li><strong>Mode</strong> : chaque nouvelle prise démarre avec votre profil principal de Mon profil ; si vous y avez coché d'autres façons de pêcher, vous pouvez le changer en haut pour cette prise. Les techniques et les données changent selon le mode :
+<li><strong>Menu de l’avatar</strong> (votre photo, en haut à droite) : 🏠 Accueil, Mon profil, 🔧 Ma fiche professionnelle, Réglages de l’app, Abonnement et forfait, Mes documents, Mes annotations, À propos de Capturia et Se déconnecter.</li>
+</ul>
+</div>
+<div class="tarjeta">
+<h2 id="mon-profil">Mon profil</h2>
+<p>Votre profil est votre carte dans Capturia. Il se trouve dans le menu de l'avatar (votre photo, en haut à droite) &gt; <strong>Mon profil</strong>.</p>
+<ul>
+<li><strong>Photo</strong> : touchez-la pour en prendre une avec l'appareil photo, en choisir une dans la galerie ou la supprimer. En dessous, vous voyez votre formule actuelle.</li>
+<li><strong>E-mail et nom d'utilisateur</strong> : votre e-mail est masqué ; touchez-le et confirmez avec votre empreinte, Face ID ou le verrouillage du téléphone pour le voir. Le nom d'utilisateur est unique, c'est avec lui que les autres vous trouvent et il ne peut pas être changé.</li>
+<li><strong>Type de pêcheur</strong> : touchez votre <strong>profil principal</strong> (bord de mer, rivière, bateau ou chasse sous-marine), avec lequel démarrent vos nouvelles prises, et cochez en dessous les <strong>autres façons</strong> dont vous pêchez pour pouvoir les choisir dans chaque prise. C'est enregistré aussitôt. Si vous changez le profil principal, l'ancien passe dans « autres façons ».</li>
+<li><strong>Ma zone</strong> : votre pays et votre ville ou village. En bas de la carte, l'interrupteur <strong>Visible pour les autres utilisateurs</strong> décide si les autres peuvent vous trouver depuis Compagnons &gt; Rechercher par zone.</li>
+<li><strong>Professionnel qui vous a recommandé Capturia</strong> : si un magasin, un guide ou un autre professionnel vous a parlé de Capturia, choisissez son type dans la liste et cherchez-le parmi ceux de ce type. On ne peut être associé qu'une seule fois à un professionnel.</li>
+<li><strong>Supprimer mon compte</strong> : en bas du profil. Pour confirmer, vous tapez SUPPRIMER. Votre compte et tout ce que vous avez dans le cloud sont supprimés définitivement.</li>
+</ul>
+</div>
+<div class="tarjeta">
+<h2 id="spots">Spots</h2>
+<p>Un spot est un endroit où vous pêchez : un lac de barrage, un tronçon de rivière, une plage. Depuis Spots, touchez <strong>+ Nouveau</strong> et remplissez :</p>
+<ul>
+<li><strong>Nom</strong> et <strong>type de spot</strong> (lac de barrage, rivière, mer, etc.).</li>
+<li><strong>Photo</strong>, facultative.</li>
+<li><strong>Position</strong> : votre position GPS actuelle ou un point que vous marquez sur la carte.</li>
+<li><strong>Visibilité</strong> : public ou privé. Un spot public peut être vu par toute personne qui reçoit une de vos prises faite à cet endroit ; un spot privé, non.</li>
+</ul>
+<p>Chaque spot indique combien de prises et de bredouilles vous y avez enregistrées. Touchez la carte pour ouvrir <strong>Voir le spot</strong> : en haut se trouvent <strong>Modifier</strong>, <strong>Supprimer</strong> et <strong>✈️ Envoyer</strong> (formule Premium) ; en bas, les coordonnées et <strong>Ouvrir dans les cartes</strong> pour vous y rendre. Il ne peut pas y avoir deux spots du même nom : si vous en répétez un, l'app vous demande de le changer. Si vous supprimez un spot qui a des prises, des bredouilles ou des grosses touches, elles ne sont pas supprimées : elles restent sans spot, marquées comme en attente, et vous pourrez leur en attribuer un autre plus tard. Avec la <strong>loupe</strong>, à côté de « Tous les spots », vous cherchez un spot par son nom pendant que vous tapez.</p>
+<p><strong>Types personnels ★</strong> (à partir de la formule Plus) : si aucun type de Capturia ne vous convient, en choisissant le type touchez <strong>+ Nouveau</strong> et écrivez le vôtre (par exemple « Épi »). Il apparaît marqué d’une ★ à côté des types habituels, est enregistré avec vos données et dans votre copie cloud, et compte dans les statistiques. Avec <strong>Mes types de spot</strong>, dans le même sélecteur, vous les renommez ou les supprimez ; si vous en supprimez un, les spots qui l’utilisaient passent à « Autre ». Quand vous envoyez un spot à un compagnon, son type personnel lui arrive par son nom.</p>
+<p><strong>Importer depuis Google Maps</strong> : dans Google Maps, appuyez longuement sur le point où vous pêchez (ou ouvrez un lieu), touchez <strong>Partager</strong> et choisissez Capturia. <strong>Nouveau spot</strong> s'ouvre avec le nom et la position déjà remplis : choisissez le type et touchez Créer le spot. Depuis le formulaire du spot, vous pouvez aussi choisir l'un de vos lieux enregistrés dans Maps. Vous enregistrez ainsi des spots vus sur la carte sans avoir à vous y rendre.</p>
+</div>
+<div class="tarjeta">
+<h2 id="captures">Captures</h2>
+<p>Depuis Captures, touchez <strong>+🎣</strong>, à côté de la recherche (ou avec le bouton Capturia, au centre de la barre inférieure &gt; Nouvelle capture), pour enregistrer un poisson. Vous pouvez ajouter :</p>
+<ul>
+<li><strong>Espèce</strong> et <strong>spot</strong> (obligatoires), <strong>poids</strong> et <strong>taille</strong>.</li>
+<li><strong>Mode</strong> : chaque nouvelle prise démarre avec votre profil principal de Mon profil ; si vous y avez coché d'autres façons de pêcher, vous pouvez le changer en haut pour cette prise. Les techniques et les données changent selon le mode :
         <ul>
-          <li><strong>Bord de mer</strong> : techniques du bord (surfcasting, spinning, rockfishing…), profondeur et distance de lancer.</li>
-          <li><strong>Rivière</strong> : pas de marée ni de houle ; à la place, la carte <strong>État de l'eau</strong> (type de tronçon, débit et température de l'eau).</li>
-          <li><strong>Bateau</strong> : techniques depuis le bateau (au mouillage, à la dérive, traîne, jigging…), profondeur, température de l'eau et état de vos documents de bord selon Mes documents. En Espagne, s'y ajoute la carte <strong>Documents et PescaREC</strong> : eaux intérieures ou extérieures, s'il s'agissait d'une réserve marine et si vous l'avez déjà déclarée dans PescaREC.</li>
-          <li><strong>Chasse sous-marine</strong> : sans appât, leurre ni case « Relâchée » ; vous notez la profondeur, la visibilité, la température de l'eau, le courant et si vous êtes entré depuis le bord ou depuis un bateau.</li>
-        </ul>
+<li><strong>Bord de mer</strong> : techniques du bord (surfcasting, spinning, rockfishing…), profondeur et distance de lancer.</li>
+<li><strong>Rivière</strong> : pas de marée ni de houle ; à la place, la carte <strong>État de l'eau</strong> (type de tronçon, débit et température de l'eau).</li>
+<li><strong>Bateau</strong> : techniques depuis le bateau (au mouillage, à la dérive, traîne, jigging…), profondeur, température de l'eau et état de vos documents de bord selon Mes documents. En Espagne, s'y ajoute la carte <strong>Documents et PescaREC</strong> : eaux intérieures ou extérieures, s'il s'agissait d'une réserve marine et si vous l'avez déjà déclarée dans PescaREC.</li>
+<li><strong>Chasse sous-marine</strong> : sans appât, leurre ni case « Relâchée » ; vous notez la profondeur, la visibilité, la température de l'eau, le courant et si vous êtes entré depuis le bord ou depuis un bateau.</li>
+</ul>
         Dans tous les modes sauf la chasse sous-marine, vous pouvez cocher <strong>Relâchée</strong> si vous avez remis le poisson à l'eau. Changer de mode efface la technique choisie.</li>
-      <li><strong>Taille minimale</strong> : une fois l’espèce et le spot choisis, sous la mesure vous voyez la taille minimale de cette zone, en rouge si votre prise est en dessous (voir Espèces).</li>
-      <li><strong>Photos ou vidéo</strong> de la prise.</li>
-      <li><strong>Prise multiple</strong> : si vous avez pris plusieurs poissons d'un coup, enregistrez-les comme une seule entrée ; dans ce cas, vous indiquez la <strong>quantité</strong> au lieu de la taille.</li>
-      <li><strong>Leurre et appât</strong> (sous la quantité ou la taille) : choisissez ceux que vous avez utilisés dans votre liste Équipement. Ils sont facultatifs ; si vous n'en avez encore créé aucun, le champ vous invite à le faire dans Équipement.</li>
-      <li><strong>Conditions du jour</strong> : avec le bouton météo, à partir du spot ou de votre position, la météo (vent, pluie, nébulosité et phase lunaire) et la mer (état de la mer, houle et sa direction, période de la houle, marée et type de marée) se remplissent automatiquement. Vous notez vous-même la clarté et la couleur de l'eau, et vous pouvez corriger n'importe quelle donnée. Tout est facultatif, mais plus vous remplissez, plus votre historique vous sera utile avec le temps.</li>
-      <li><strong>Annotations</strong> (à la fin, avant la visibilité) : ce que vous voulez retenir de cette prise (comment ça a mordu, le montage, ce que vous changeriez…). C'est <strong>toujours privé</strong> : vous seul le voyez, même si la prise est visible pour vos compagnons ou va sur la carte, et cela ne part pas quand vous l'envoyez ou la partagez. Cela apparaît aussi dans Mes annotations.</li>
-      <li><strong>Visibilité</strong>, avec quatre niveaux modifiables à tout moment :
+<li><strong>Taille minimale</strong> : une fois l’espèce et le spot choisis, sous la mesure vous voyez la taille minimale de cette zone, en rouge si votre prise est en dessous (voir Espèces).</li>
+<li><strong>Photos ou vidéo</strong> de la prise.</li>
+<li><strong>Prise multiple</strong> : si vous avez pris plusieurs poissons d'un coup, enregistrez-les comme une seule entrée ; dans ce cas, vous indiquez la <strong>quantité</strong> au lieu de la taille.</li>
+<li><strong>Leurre et appât</strong> (sous la quantité ou la taille) : choisissez ceux que vous avez utilisés dans votre liste Équipement. Ils sont facultatifs ; si vous n'en avez encore créé aucun, le champ vous invite à le faire dans Équipement.</li>
+<li><strong>Conditions du jour</strong> : avec le bouton météo, à partir du spot ou de votre position, la météo (vent, pluie, nébulosité et phase lunaire) et la mer (état de la mer, houle et sa direction, période de la houle, marée et type de marée) se remplissent automatiquement. Vous notez vous-même la clarté et la couleur de l'eau, et vous pouvez corriger n'importe quelle donnée. Tout est facultatif, mais plus vous remplissez, plus votre historique vous sera utile avec le temps.</li>
+<li><strong>Annotations</strong> (à la fin, avant la visibilité) : ce que vous voulez retenir de cette prise (comment ça a mordu, le montage, ce que vous changeriez…). C'est <strong>toujours privé</strong> : vous seul le voyez, même si la prise est visible pour vos compagnons ou va sur la carte, et cela ne part pas quand vous l'envoyez ou la partagez. Cela apparaît aussi dans Mes annotations.</li>
+<li><strong>Visibilité</strong>, avec quatre niveaux modifiables à tout moment :
         <ul>
-          <li><strong>Privée</strong> : vous seul la voyez. Toute nouvelle prise est créée ainsi.</li>
-          <li><strong>Compagnons</strong> : les compagnons de Mes compagnons la voient. Ils voient la photo, l'espèce et le poids ; quand vous la choisissez, Capturia vous demande ce que vous voulez montrer en plus (date et heure, spot, taille, météo et mer, appât et leurre, autres photos).</li>
-          <li><strong>Publique (carte)</strong> : elle s'ajoute anonymement à la carte des Prises publiques ; personne ne sait qu'elle est à vous et vos compagnons ne la voient pas. Seuls l'espèce, le poids, le lieu, la date et l'heure sont envoyés, sans photos ni vidéo.</li>
-          <li><strong>Compagnons et publique</strong> : les deux à la fois.</li>
-        </ul>
+<li><strong>Privée</strong> : vous seul la voyez. Toute nouvelle prise est créée ainsi.</li>
+<li><strong>Compagnons</strong> : les compagnons de Mes compagnons la voient. Ils voient la photo, l'espèce et le poids ; quand vous la choisissez, Capturia vous demande ce que vous voulez montrer en plus (date et heure, spot, taille, météo et mer, appât et leurre, autres photos).</li>
+<li><strong>Publique (carte)</strong> : elle s'ajoute anonymement à la carte des Prises publiques ; personne ne sait qu'elle est à vous et vos compagnons ne la voient pas. Seuls l'espèce, le poids, le lieu, la date et l'heure sont envoyés, sans photos ni vidéo.</li>
+<li><strong>Compagnons et publique</strong> : les deux à la fois.</li>
+</ul>
         Pour aller sur la carte, la prise doit avoir un spot avec une position, la date, l'heure et le poids ; s'il manque quelque chose, Capturia vous dit quoi. Les prises pour les compagnons ou pour la carte sont envoyées dans le cloud même sans l'envoi automatique.</li>
-    </ul>
-    <p>La barre en haut de Captures a deux lignes. Dans la première, vous filtrez par <strong>espèce</strong> ou par <strong>spot</strong>, et avec <strong>+ Filtres</strong> vous accédez aux filtres avancés (dates, poids, type de prise, leurre, appât et conditions précises), disponibles à partir de la formule Premium. Dans la seconde, vous avez la <strong>recherche</strong>, qui filtre par nom d'espèce pendant que vous écrivez, le bouton <strong>+🎣</strong> pour enregistrer une prise et le bouton <strong>👥🎣</strong> des prises de vos compagnons.</p>
-    <p>Les prises de vos compagnons <strong>ne se mélangent jamais avec les vôtres</strong> : vous pouvez montrer votre liste à qui vous voulez. Pour les voir, touchez <strong>👥🎣</strong> : sa bordure devient rouge et la liste n'affiche que les prises de vos compagnons. Celles qu'on vous a envoyées et que vous avez enregistrées ont une <strong>bordure rouge à gauche</strong> ; les prises publiques de vos compagnons (à partir de Premium), une <strong>bordure bleu clair</strong> et le nom de celui qui l'a enregistrée. Touchez à nouveau le bouton pour revoir les vôtres. Les prises des compagnons peuvent être consultées (et celles reçues, supprimées), mais pas modifiées ni renvoyées.</p>
-    <p>Sur vos prises, <strong>👥 Partagée avec les compagnons</strong> indique que vos compagnons la voient (visibilité Compagnons ou Compagnons et publique) et <strong>✅ Publiée sur la carte</strong>, qu’elle apparaît sur la carte des prises publiques. Parmi celles des compagnons, les publiques portent <strong>Publiée par</strong> et le nom de qui l’a enregistrée, et les reçues, <strong>Envoyée par</strong>. Si un compagnon vous a envoyé une prise qu’il a aussi publiée, elle n’apparaît qu’une fois, avec « Envoyée par … · également publiée ». Dans <strong>+ Filtres</strong>, la carte <strong>👥 Compagnons</strong> vous permet de cocher les compagnons dont vous voulez voir les prises ; sans en cocher aucun, vous voyez celles de tous. Quand vous envoyez une prise, elle part avec son leurre (et son type, même personnel).</p>
-    <h3>Partager sur les réseaux sociaux</h3>
-    <p>Montrez vos prises sur WhatsApp, Instagram, Facebook ou ailleurs avec une image préparée par Capturia. Dans la liste, appuyez longuement sur la carte de la prise (ou touchez ⋮) et choisissez <strong>Partager</strong> ; dans une prise, utilisez le bouton de partage en haut, à côté d'Envoyer. Vous choisissez l'aspect de l'image :</p>
-    <ul>
-      <li><strong>Photo seule</strong> : telle quelle, avec une petite marque Capturia dans un coin. Depuis la prise, toutes ses photos sont partagées.</li>
-      <li><strong>Photo avec mes données</strong> : la photo de couverture avec un bandeau en dessous indiquant l'espèce, le poids, la taille et la date, le badge de photo vérifiée si elle l'a et un code QR pour télécharger Capturia.</li>
-      <li><strong>Story</strong> : la même carte à la verticale, pour les stories et statuts. Le texte du haut (« Ça mord ! 🎣 ») peut être modifié ou laissé vide.</li>
-    </ul>
-    <p>Le spot n'apparaît que si vous le cochez : votre spot vous appartient. La marque « Créé avec Capturia » et le QR sont toujours présents ; avec Premium, vous pouvez les retirer. Les images partent sans la position GPS de la photo, et ceux qui les voient peuvent scanner le QR pour arriver sur capturia.es.</p>
-    <h3>Photos vérifiées ✅</h3>
-    <p>Lorsque vous ajoutez une photo à une prise, Capturia vous demande si vous voulez <strong>prendre la photo</strong> maintenant ou <strong>la choisir dans la galerie</strong>. Les photos prises à ce moment-là avec l'appareil photo depuis Capturia sont <strong>vérifiées</strong> : elles portent le badge ✅ dans la prise et la carte affiche « Photo vérifiée ». Les photos de la galerie (et celles d'Importer depuis ma galerie) n'ont pas le badge, car elles peuvent venir de n'importe où ou être retouchées. Si vous voulez que vos compagnons sachent que votre poisson est réel, prenez la photo depuis Capturia.</p>
-    <h3>Voir, modifier ou supprimer une prise</h3>
-    <p>Touchez une carte pour ouvrir <strong>Voir la prise</strong>. En haut se trouvent <strong>Modifier</strong>, <strong>Supprimer</strong> et l'icône d'envoi. Quand vous touchez Modifier, « Modifier » devient <strong>Enregistrer</strong> (activé dès que vous changez quelque chose, y compris les photos, la couverture ou la vidéo) et « Supprimer » devient <strong>Annuler</strong> (annule les modifications). Espèces et Spots fonctionnent de la même façon.</p>
-    <p>Lors de la suppression, la case <strong>« Supprimer aussi dans le cloud »</strong> (cochée par défaut) décide si votre copie dans le cloud est aussi supprimée, pas seulement celle de votre téléphone. Si vous n'avez pas de connexion à ce moment-là, l'app vous prévient et le fait toute seule dès que vous la retrouvez ou que vous rouvrez l'app. C'est pareil pour Spots, Espèces, Bredouilles et Grosses touches.</p>
-    <p><strong>Supprimer plusieurs à la fois</strong> : maintenez appuyée une carte (ou touchez ⋮) et choisissez <strong>Supprimer plusieurs</strong>, la dernière option du menu. L’écran passe en mode sélection avec cette carte déjà cochée : touchez les autres que vous voulez, utilisez <strong>Tous</strong> pour toutes les cocher ou décocher et appuyez sur le bouton rouge 🗑 avec le nombre. Vous confirmez une seule fois, avec la même case du cloud, et elles sont supprimées avec les mêmes règles qu’une par une. <strong>Annuler</strong> quitte le mode sélection. C’est disponible dans Captures, Espèces (avec la case « Supprimer aussi leurs prises » : si vous ne la cochez pas, les espèces avec des prises ne sont pas supprimées), Spots, Bredouilles, Appâts et leurres et le reste de l’Équipement.</p>
-    <h3>Importer mes prises</h3>
-    <p>Vous avez dans votre galerie des photos de poissons d'avant Capturia ? Avec le bouton Capturia (centre de la barre inférieure) &gt; <strong>🖼️ Importer une photo</strong> (ou avec <strong>Partager → Capturia</strong> depuis la galerie), vous choisissez les photos et l'appli les regroupe en prises selon l'heure à laquelle elles ont été prises ; avant d'importer, vous pouvez les séparer ou les regrouper. Sur Android, vous pouvez aussi choisir un dossier entier. Les prises importées arrivent sans spot et marquées <strong>en attente</strong> (bordure jaune dans la liste) jusqu'à ce que vous les complétiez. Elles n'ont pas le badge ✅ et respectent les limites de votre formule.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="bredouilles-et-grosses-touches">Bredouilles et grosses touches</h2>
-    <p>Tout n'est pas prise : dans Bredouilles, vous gardez aussi les jours où rien n'a mordu. Une <strong>bredouille</strong> enregistre la date, le spot, les heures de pêche et les conditions du jour, comme une prise mais sans poisson. Avec le temps, elle vous aide à savoir quelles conditions ne marchent pas à chaque spot.</p>
-    <p>Une <strong>grosse touche</strong>, c'est celle qui vous a échappé : vous avez senti la traction ou la ligne a cassé, mais le poisson n'est jamais sorti. Vous pouvez noter les espèces que vous soupçonnez et s'il y a eu casse. Les deux s'enregistrent depuis le même écran, avec l'interrupteur grosse touche, et la liste se filtre avec <strong>Toutes / Bredouilles / Touches</strong>.</p>
-    <p>Dans une bredouille, vous pouvez indiquer l'<strong>espèce</strong> que vous cherchiez ; si vous n'en choisissez aucune, elle reste sur <strong>Toutes</strong>. En haut de la liste, à côté du filtre <strong>Spots</strong>, se trouve le filtre <strong>Espèces</strong> : il affiche les bredouilles de cette espèce (et celles sur « Toutes ») et les grosses touches où vous l'avez notée comme suspecte. Pour en enregistrer une nouvelle, appuyez sur le bouton <strong>+ 👎</strong>.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="calendrier">Calendrier</h2>
-    <p><strong>Calendrier</strong> (barre inférieure &gt; Ma pêche) ouvre une vue mensuelle avec un point de couleur pour chaque jour où vous avez enregistré quelque chose : prises, bredouilles et grosses touches. Touchez un jour pour voir ce que vous avez noté et ouvrir cette fiche en lecture seule.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="especes">Espèces</h2>
-    <p>L’écran Espèces affiche <strong>votre catalogue</strong> : les espèces présentes sur votre téléphone (les cinq de départ, celles que vous ajoutez depuis la liste publique et celles que vous créez vous-même). Chaque carte montre la photo, le type, votre nombre de prises et la <strong>taille minimale de votre zone</strong>. Il se synchronise avec votre copie dans le cloud manuellement ou automatiquement, selon les Réglages.</p>
-    <p>Utilisez la <strong>loupe</strong>, à côté de « Toutes les espèces », pour chercher par nom commun ou scientifique. Touchez une carte pour ouvrir <strong>Voir l’espèce</strong> : en haut, vous avez <strong>Modifier</strong>, <strong>Supprimer</strong> et l’icône pour l’envoyer à un compagnon. En supprimant une espèce, le même avertissement que pour les Spots et les Prises s’affiche, avec l’option de la supprimer aussi du cloud. Si elle a des prises, elles sont supprimées avec elle : l’app vous indique combien et vous demande de taper le mot de confirmation.</p>
-    <h3>Liste publique des espèces (catalogue officiel)</h3>
-    <p>C’est le catalogue officiel de Capturia, vérifié par l’équipe, avec une photo de chaque espèce. Il se trouve sur l'Accueil, dans le raccourci <strong>🐟 Catalogue</strong>, à partir de la formule Plus.</p>
-    <ul>
-      <li><strong>Zone</strong> : la liste se filtre par zone (Atlantique européen, mer Cantabrique, Méditerranée…). La vôtre est choisie à l’ouverture ; vous pouvez en prendre une autre ou « Toutes les zones ». Vous pouvez aussi chercher par nom et filtrer par type.</li>
-      <li><strong>Informations détaillées</strong> : touche le nom d’une espèce (ou la flèche ▾) pour déplier sa carte, avec la photo en grand, le nom, le nom scientifique, le type, son habitat et la taille minimale. <strong>📖 En détail</strong> ouvre sa fiche complète : chiffres clés, comment la reconnaître, où elle vit, ce qu’elle mange, sa reproduction, comment la pêcher et une anecdote. Si elle n’a pas encore de fiche, le bouton apparaît grisé.</li>
-      <li><strong>Ajouter à votre catalogue</strong> : touchez ⊕. Vous obtenez votre propre copie, que vous pouvez modifier ou retirer quand vous voulez. Celles que vous avez déjà n’apparaissent pas ; activez « Afficher aussi celles que j’ai déjà » pour les voir avec un ✓.</li>
-    </ul>
-    <p><strong>L’espèce officielle ou la vôtre ?</strong> Si l’espèce est dans la liste publique, ajoutez-la depuis là : elle arrive avec sa photo, son nom dans votre langue, son nom scientifique et ses tailles par zone, tenues à jour par l’équipe Capturia. Ne créez une espèce vous-même que si elle n’y est pas ; si vous la rendez publique, vous la proposez pour le catalogue et l’équipe la vérifie. Quand vous choisissez une espèce officielle dans une prise (aussi avec Quel poisson est-ce ?), elle passe automatiquement dans votre catalogue, sans doublon si vous l’aviez déjà. Si le catalogue change la photo d’une espèce que vous avez, en la modifiant vous verrez <strong>Utiliser la photo officielle</strong> : votre photo ne change jamais si vous ne le choisissez pas.</p>
-    <p>Si vous créez une espèce à la main et que son nom correspond à une espèce du catalogue officiel, l’app vous prévient : <strong>Utiliser l’officielle</strong> l’ajoute à vos espèces avec sa photo, ses tailles et sa fiche, et <strong>Créer la mienne</strong> continue avec la vôtre. Si vous proposez comme publique une espèce qui était déjà dans le catalogue, l’équipe vous le signalera au lieu de la vérifier.</p>
-    <h3>Taille minimale selon votre zone</h3>
-    <p>Une même espèce peut avoir des tailles minimales différentes selon l’endroit de pêche (par exemple, le pageot acarné : 17 cm en général et 25 cm en mer Cantabrique). C’est pourquoi les espèces officielles ont une taille par zone, et la fiche <strong>En détail</strong> les affiche toutes, avec la vôtre mise en avant.</p>
-    <ul>
-      <li><strong>Votre zone</strong> vient du pays et de la région choisis au départ. Vous la changez dans Réglages &gt; <strong>Ma zone de pêche</strong>.</li>
-      <li><strong>Dans une prise</strong>, sous la mesure, vous voyez la taille minimale du spot choisi (sa zone est calculée à partir de sa position). Si la mesure ou le poids sont inférieurs, l’avertissement passe en rouge.</li>
-      <li>La zone est calculée sur votre téléphone et n’est envoyée nulle part.</li>
-    </ul>
-    <p>Les tailles sont indicatives : vérifiez toujours la réglementation en vigueur dans votre zone. Les espèces que vous créez n’ont qu’une seule taille, celle que vous saisissez.</p>
-    <p>Le nombre d'espèces que vous pouvez avoir dans votre catalogue dépend de votre formule (voir Formules). Les noms du catalogue officiel s'affichent dans votre langue quand une traduction existe ; les espèces que vous créez s'affichent telles que vous les avez écrites.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="que-pez-es">Quel poisson est-ce ? Identification par IA</h2>
-    <p>Vous avez sorti un poisson et vous ne savez pas ce que c'est ? Prenez-le en photo et l'IA vous dit de quelle espèce il s'agit. L'outil se trouve sur l'Accueil (bouton <strong>Quel poisson est-ce ?</strong>, que vous pouvez masquer dans Réglages &gt; Boutons du haut), dans le bouton Capturia (centre de la barre inférieure) et dans <strong>Nouvelle prise</strong> et <strong>Nouvelle espèce</strong>, à côté du champ de l'espèce.</p>
-    <p>Prenez une photo avec l'appareil ou choisissez-en une dans votre galerie et touchez <strong>Identifier l’espèce</strong>. En quelques secondes vous voyez jusqu'à 3 espèces possibles, de la plus à la moins probable, avec le % de certitude, votre photo à côté de celle du catalogue officiel, les caractères observés et la taille minimale indicative de votre zone (vérifiez-la toujours avec la réglementation en vigueur). Pour un meilleur résultat : le poisson entier et de profil, avec une bonne lumière et les nageoires bien visibles.</p>
-    <p>Depuis une prise, <strong>C’est celui-ci</strong> remplit l'espèce et, si elle vient du catalogue officiel, l'ajoute à vos espèces. En créant une espèce, <strong>Utiliser cette espèce</strong> remplit le nom, le nom scientifique et le type. Depuis l'outil seul, vous pouvez <strong>partager</strong> le résultat avec un ami. Si vous n'êtes pas convaincu, <strong>Essayer Google Lens</strong> vous donne un deuxième avis gratuit.</p>
-    <p>Identifications par mois : Free 2, Plus 10 et Premium 50. Le compteur repart à zéro chaque mois et, si une identification échoue à cause d'une erreur, elle n'est pas décomptée. La photo est envoyée réduite et sans données cachées (EXIF) uniquement pour l'analyser, et elle n'est pas conservée ; pour la taille minimale, on utilise votre zone approximative, jamais votre position exacte. Une connexion internet est nécessaire.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="estadisticas">Statistiques avancées</h2>
-    <p>Les statistiques avancées (réservées à <strong>Premium</strong>) analysent vos prises pour vous dire quand et dans quelles conditions vous pêchez le plus. Elles sont dans la barre inférieure &gt; Planifier &gt; <strong>📊 Statistiques</strong> et dans le raccourci de l'Accueil.</p>
-    <p>En haut, vous choisissez l'espèce (toutes ou une seule) et la période (dernière année, 3 dernières années ou tout). Le <strong>résumé</strong> affiche le nombre de prises, les spots différents, le poids moyen et le plus gros poids, et <strong>Quand ça mord le plus</strong> vous indique ce qui se répète le plus (heure, lune, marée, vent…) dès qu'au moins 3 prises ont cette donnée.</p>
-    <p>En dessous, vous avez les prises par mois (le meilleur mois mis en avant), par moment de la journée (matin 6–14 h, après-midi 14–21 h, nuit 21–6 h) et deux sections dépliables sur la météo et la mer : vent, pluie, nuages, phase lunaire, état de la mer, houle, période de la houle, marée, clarté et couleur de l'eau. Plus vous notez de données dans vos prises, plus elles sont justes. Le mode <strong>Tous les utilisateurs</strong> affiche les statistiques des prises publiques de tous autour de votre position, d’un point de la carte ou de l’un de vos spots (de 10 à 100 km, espèces du catalogue officiel uniquement). Les données sont anonymes, sans noms ni points exacts, et il faut avoir apporté au moins 3 prises publiques pour les voir.</p>
-    <p><strong>Par type de spot</strong> et <strong>Par type de leurre</strong> vous indiquent combien de prises vous avez et leur poids moyen pour chaque type (plage, rochers, port… ; leurre souple, jig, minnow…), y compris vos types personnels ★. Pour les leurres, seules les prises avec un leurre comptent.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="capturas-publicas">Prises publiques</h2>
-    <p>Une carte avec les prises publiques de tous les pêcheurs de Capturia, regroupées par zones : quelles espèces sortent dans chaque zone, combien et avec quel poids moyen. Elle se trouve sur l'Accueil, dans le raccourci <strong>🌍 Prises publiques</strong>, et fait partie de <strong>Premium</strong>.</p>
-    <ul>
-      <li><strong>Pour la voir</strong>, vous devez avoir apporté au moins 3 prises publiques : réglez la visibilité d'une prise sur <strong>Publique (carte)</strong> ou <strong>Compagnons et publique</strong>. Il faut un spot avec une position, la date, l'heure et le poids. Toutes les formules peuvent contribuer.</li>
-      <li><strong>Période</strong> : mois, 3 mois, année ou tout. <strong>Taille de zone</strong> : 10, 25, 50 ou 100 km.</li>
-      <li>Touche une zone pour voir le total et, par espèce, le nombre de prises et le poids moyen.</li>
-    </ul>
-    <p>C'est toujours anonyme : seules les zones avec au moins 3 prises de 2 pêcheurs différents s'affichent, et on ne voit jamais qui a pêché ni le point exact. Quand vous apportez une prise, Capturia garde une copie anonyme (espèce, poids, lieu, date et heure, sans photos) même si vous la supprimez ensuite ou la rendez privée.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="planificando">Prévisions, météo et marées</h2>
-    <p>L'onglet <strong>Planifier</strong> de la barre inférieure vous aide à décider quand et où sortir. Il vous faut des spots avec une position (GPS ou carte).</p>
-    <h3>🔮 Prévisions de pêche</h3>
-    <p>Elles notent chaque heure de 0 à 100 sur vos spots en combinant les périodes solunaires, le lever et le coucher du soleil et de la lune, la phase lunaire, la pression, le vent et, en mer, les marées et la houle. En haut, vous choisissez le spot et le jour (chaque jour avec ses étoiles, de 1 à 5) ; le graphique a une barre par heure et, quand vous la touchez, il vous explique ce qui ajoute et ce qui retire. En dessous apparaissent jusqu'à 3 créneaux mis en avant et, en mer, les pleines et basses mers. Avec Premium, la prévision apprend aussi de votre historique de prises sur ce spot. Le dernier spot consulté devient votre spot principal : il s'affiche sur la carte de l'Accueil et sert pour l'alerte de votre meilleure heure (interrupteur en bas de l'écran).</p>
-    <h3>🌦️ Prévisions météo</h3>
-    <p>Préparez votre sortie : choisissez le spot, le jour, l'heure de début et la durée, et vous verrez un résumé (vent moyen et rafales, vagues, température de l'eau), des alertes de danger (orage, fortes rafales, mer forte, houle, brouillard), la pluie avec la plus longue fenêtre sans pluie, les marées pendant votre sortie, le temps heure par heure et l'évolution de la pression. Au-delà de 5 jours, ce n'est qu'une tendance. Les données de météo et de mer proviennent de Stormglass.</p>
-    <h3>🌊 Tables des marées</h3>
-    <p>Pour vos spots en mer : chaque pleine mer et basse mer avec son heure approximative à la minute près et sa hauteur, le marnage et la courbe du jour. Si la pression est basse ou haute, la table indique de combien de centimètres la mer sera plus haute ou plus basse. Ce sont les marées de la station la plus proche (Stormglass) et, sur les côtes à marée, vous voyez aussi le <strong>coefficient</strong>, calculé à partir des marées de Brest, comme dans les annuaires officiels. Elles sont indicatives : elles ne remplacent pas les tables officielles du port pour naviguer.</p>
-    <p>Jours de prévision : <strong>Plus 4</strong> et <strong>Premium 8</strong> (pêche, météo et marées). Avec Free, vous voyez ce que propose chaque écran et sa formule.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="alertas">Alertes de conditions</h2>
-    <p>Dites à Capturia quelle mer, quel temps et quelle marée vous cherchez sur un de vos spots et il vous enverra une notification, même avec l'appli fermée, quand la prévision correspond. Elles se trouvent dans la barre inférieure &gt; Planifier &gt; <strong>🔔 Mes alertes</strong> et sur la fiche de chaque spot avec une position (carte <strong>Alertes de conditions</strong>). Elles font partie de <strong>Premium</strong> : jusqu'à 3 actives à la fois.</p>
-    <ul>
-      <li><strong>Conditions</strong> (choisis seulement celles qui comptent) : hauteur et période de la vague, direction de la houle, ciel (dégagé ou nuageux), pluie (sans, faible ou forte), vent maximal et marée (montante, descendante, pleine mer ou basse mer ±1 h). En rivière, en lac ou en retenue, il n'y a pas de données de mer.</li>
-      <li><strong>Avant et après</strong> : avant un changement brusque de pression (3, 4 ou 6 hPa dans les 6 heures suivantes), après une tempête (plusieurs jours de grosses vagues terminés hier ou avant-hier) ou après plusieurs jours de pluie.</li>
-      <li><strong>Plage horaire</strong> (facultative), <strong>durée minimale</strong> d'affilée et jusqu'où regarder la prévision : aujourd'hui, jusqu'à demain ou les 3 prochains jours.</li>
-    </ul>
-    <p>Nous vérifions la prévision toutes les 6 heures et vous n'êtes prévenu qu'une fois par alerte et par jour ; en touchant la notification, vous voyez le créneau, pourquoi elle se réalise et les données heure par heure. Chaque alerte dure 1 mois : quelques jours avant la fin, on vous rappelle de la <strong>renouveler</strong> d'un toucher. Vous pouvez la mettre en pause quand vous voulez ; celles en pause ou expirées ne comptent pas dans la limite. Pour la vérifier, nous gardons sur notre serveur le nom et les coordonnées du spot, supprimés quand vous supprimez l'alerte.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="aprendiendo">Nœuds et guides de pêche</h2>
-    <p>Dans le menu (☰) &gt; <strong>Apprendre</strong>, pour toutes les formules et hors connexion :</p>
-    <ul>
-      <li><strong>🪢 Nœuds</strong> : les plus utilisés, regroupés par usage (attacher l'hameçon, relier des lignes, boucles, et leurres et hameçons à palette), chacun dessiné étape par étape. La tresse est en bleu et le bas de ligne en orange.</li>
-      <li><strong>Guides de pêche</strong> : Équipement (hameçons, cannes, moulinets et accessoires), Appâts et leurres (appâts naturels, leurres durs et souples) et Préparer sa sortie (lire les prévisions). Ils s'enrichissent peu à peu.</li>
-    </ul>
-    <p>Sur l'Accueil, <strong>Apprenez à utiliser Capturia</strong> propose aussi des guides visuels pour chaque partie de l'appli.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="equipement">Équipement</h2>
-    <p>Dans la barre inférieure &gt; Ma pêche, <strong>Mon équipement</strong> rassemble ce que vous emportez pour pêcher : appâts et leurres, cannes, moulinets et fils, et Autres.</p>
-    <h3>Appâts et leurres</h3>
-    <p>Vous y gardez votre propre catalogue d'appâts (vers, sardine, calmar…) et de leurres (leurres souples, minnows, jigs…). Le bouton du haut fait passer le filtre entre <strong>Tous</strong>, <strong>Leurres</strong> et <strong>Appâts</strong>, et à côté <strong>+ Nouveau</strong> en crée un :</p>
-    <ul>
-      <li>Choisis s'il s'agit d'un <strong>leurre</strong> ou d'un <strong>appât</strong> (impossible à changer ensuite).</li>
-      <li><strong>Nom</strong> et <strong>description</strong> (couleur, taille, poids, utilisation…).</li>
-      <li>Pour un leurre, son <strong>type</strong> (popper, leurre souple, cuiller, jig, minnow…), facultatif.</li>
-      <li><strong>Photo</strong>, facultative.</li>
-    </ul>
-    <p>Chaque carte affiche la photo, le nom, la description et dans <strong>combien de prises</strong> vous l'avez utilisé. Quand vous enregistrez une prise, choisissez le leurre et/ou l'appât avec lequel vous l'avez faite (tous deux facultatifs) : avec le temps, vous saurez lequel marche le mieux. Si vous supprimez un élément déjà utilisé, vos prises ne sont pas supprimées : elles ne l'ont simplement plus.</p>
-    <p>Limites : 5 appâts et leurres au total en Free, 100 en Plus et illimité en Premium.</p>
-    <p><strong>Types de leurre personnels ★</strong> (à partir de la formule Plus) : si votre leurre n’entre dans aucun type, touchez <strong>+ Nouveau</strong> dans le sélecteur de type et créez le vôtre (par exemple « Turlutte »). Avec <strong>Mes types de leurre</strong>, vous les renommez ou les supprimez ; si vous en supprimez un, les leurres qui l’utilisaient passent à « Autre », qui fait aussi partie des types de Capturia.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="mis-documentos">Mes documents</h2>
-    <p>Enregistrez votre permis de pêche, votre assurance ou vos autorisations pour les avoir toujours sous la main, même sans réseau. Ils se trouvent dans le menu de l'avatar (votre photo, en haut à droite) &gt; <strong>🪪 Mes documents</strong>.</p>
-    <ul>
-      <li><strong>Type</strong> (permis de pêche en mer, en eau douce ou fédéral, assurance, autorisation de lot, papiers du bateau, permis bateau ou autre), nom, numéro, organisme, zone, dates de délivrance et d'expiration, spot associé, notes et jusqu'à 4 photos.</li>
-      <li><strong>Expiration</strong> : chaque document indique s'il est valide, s'il expire bientôt ou s'il a déjà expiré. On vous prévient 30 jours avant, 7 jours avant et le jour même, à 10 h. Si une autorisation associée à un spot a expiré, on vous le rappelle quand vous enregistrez une prise à cet endroit.</li>
-      <li><strong>Verrou</strong> : activez « Demander l'empreinte ou le code pour ouvrir » et l'empreinte, le visage ou le code de votre téléphone sera demandé à l'ouverture.</li>
-    </ul>
-    <p>Vos documents et leurs photos sont enregistrés <strong>uniquement sur ce téléphone</strong> : ils ne vont pas dans le cloud, ne font pas partie de la sauvegarde et ne peuvent pas être partagés. Si vous désinstallez l'appli ou changez de téléphone, ils sont perdus. Limite : Free 2, Plus 10 et Premium illimité.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="mes-annotations">Mes annotations</h2>
-    <p>Votre carnet de pêche : notez ce que vous voulez retenir (montages, idées, ce qu'un autre pêcheur vous a raconté, ce qu'il faut essayer la prochaine fois…). Il se trouve dans le menu de l'avatar (votre photo, en haut à droite) &gt; <strong>📝 Mes annotations</strong>, pour toutes les formules.</p>
-    <ul>
-      <li><strong>+ Nouvelle</strong> crée une annotation avec un titre facultatif et le texte. Touchez-en une pour la voir : en haut, vous avez Modifier et Supprimer.</li>
-      <li>Les <strong>annotations de vos prises</strong> (le champ Annotations du formulaire) apparaissent aussi ici, avec l'espèce et la date ; depuis l'annotation, vous pouvez ouvrir la prise. Si vous supprimez la prise, son annotation est supprimée avec elle.</li>
-      <li>En haut, vous cherchez n'importe quel mot et filtrez entre <strong>Toutes</strong>, <strong>Libres</strong> et <strong>Prises</strong>.</li>
-    </ul>
-    <p>Les annotations sont <strong>toujours privées</strong> : vos compagnons ne les voient pas, elles ne sont pas envoyées, ne vont pas sur la carte des Prises publiques et n'apparaissent pas quand vous partagez. Elles sont enregistrées sur votre téléphone et, si vous avez la sauvegarde (dès Plus), aussi dans votre copie cloud : vous les retrouvez sur un nouveau téléphone.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="compagnons">Compagnons</h2>
-    <p>À partir de la formule Premium, vous pouvez ajouter des compagnons (barre inférieure &gt; Communauté &gt; Mes compagnons, en cherchant par nom d'utilisateur) et leur envoyer, avec le bouton <strong>Envoyer</strong> de chaque fiche, des prises avec toutes leurs informations (y compris météo et mer), des spots, des espèces et des grosses touches. Les utilisateurs Plus ou supérieur peuvent les recevoir.</p>
-    <ul>
-      <li><strong>Quand vous recevez quelque chose</strong>, l'app vous prévient à l'ouverture (ou tout de suite si elle est déjà ouverte). Vous pouvez l'enregistrer ou le refuser. Si vous avez déjà cette espèce ou ce spot, le vôtre est réutilisé au lieu de créer un doublon.</li>
-      <li><strong>Quand quelqu'un vous ajoute comme compagnon</strong>, vous recevez un avis tout de suite (même avec l'app ouverte), avec l'option <strong>Ajouter aussi</strong> si votre formule le permet.</li>
-      <li><strong>Demandes en attente</strong> : tout en haut de Mes compagnons, vous avez toujours la carte des demandes. Dans <strong>Reçues</strong>, les personnes qui vous ont ajouté et à qui vous n'avez pas encore répondu : acceptez (et, si votre formule le permet, ajoutez-les aussi) ou refusez (vous quittez leur liste ; ce n'est pas un blocage). Dans <strong>Envoyées</strong>, les personnes que vous avez ajoutées et qui ne vous ont pas encore accepté ; d'ici là, elles ne reçoivent pas ce que vous envoyez et vous pouvez annuler la demande. Dans votre liste, celles qui ne vous ont pas encore accepté portent l'étiquette ⏳ En attente. Si vous n'êtes pas Premium, les demandes reçues se trouvent dans Communauté &gt; Demandes de compagnon.</li>
-      <li><strong>Rechercher par zone</strong> : sous la barre de recherche, touchez <strong>Rechercher par zone</strong>, choisissez le pays et, si vous voulez, tapez la ville. Vous voyez les pêcheurs de cette zone qui ont rempli Ma zone et activé « Visible pour les autres utilisateurs ». Remplissez la vôtre pour qu'on vous trouve aussi.</li>
-      <li><strong>Masquez-vous</strong> de la recherche publique en désactivant « Visible pour les autres utilisateurs » dans Mon profil (en bas de la carte Ma zone) si vous voulez utiliser Capturia seulement comme carnet de pêche : personne ne pourra vous trouver pour vous ajouter.</li>
-      <li><strong>Retirer</strong> (X) : il n'est plus votre compagnon.</li>
-      <li><strong>Bloquer</strong> (cadenas, sous le X) : en plus de le retirer, il ne pourra plus vous ajouter ni vous envoyer quoi que ce soit. Les envois qu'il n'avait pas encore acceptés sont annulés, et les prises et grosses touches qu'il avait déjà acceptées sont supprimées de son cloud et de son téléphone la prochaine fois qu'il ouvre l'app. Si quelqu'un vous envoie quelque chose que vous ne voulez pas, vous pouvez aussi le bloquer et le signaler depuis l'avis lui-même.</li>
-      <li><strong>Débloquer</strong> : dans la carte dépliable « Utilisateurs bloqués ». Il ne redevient pas votre compagnon automatiquement et ce qui a été supprimé lors du blocage n'est pas récupéré.</li>
-    </ul>
-    <p><strong>Ce que vous partagez</strong> : dans Mes compagnons, chaque ligne a une icône de partage. En la touchant, vous voyez deux onglets : <strong>Vous partagez</strong>, vos prises avec la visibilité Compagnons ou Compagnons et publique (tous vos compagnons les voient), et <strong>Partage avec vous</strong>, celles que ce compagnon laisse voir aux siens. Ce que vous vous êtes envoyé directement apparaît toujours en touchant la ligne.</p>
-    <h3>Messages</h3>
-    <p>Un message est un avis ponctuel, sans ouvrir de discussion : votre numéro (carte de contact), un court texte ou un point de rendez-vous sur la carte. Ils se trouvent dans la barre inférieure &gt; Communauté &gt; <strong>✉️ Messages</strong> et, dès Plus, vous pouvez en envoyer et en recevoir. Le même message peut aller à plusieurs compagnons à la fois (jusqu'à 5 avec Plus et jusqu'à 50 avec Premium) ou à tout un groupe depuis sa discussion. Quand vous en recevez un, vous pouvez répondre, appeler, écrire sur WhatsApp, ouvrir le point sur la carte ou le retirer. Dans <strong>Messages envoyés</strong>, vous voyez qui l'a lu. Sans connexion, le message reste en attente et part tout seul au retour du réseau. Ne les confondez pas avec <strong>Mes annotations</strong>, des notes personnelles que vous seul voyez.</p>
-    <h3>Groupes</h3>
-    <p>Les groupes sont des discussions entre pêcheurs. Dès la formule Plus, vous pouvez voir vos groupes, <strong>chercher des groupes</strong> publics (en filtrant par eau : douce, salée ou générale, et par zone) et les rejoindre, jusqu'à 2 publics et 2 privés à la fois. Dès Premium, vous pouvez <strong>créer des groupes</strong> (jusqu'à 3, de 50 membres maximum), publics ou privés, et inviter d'abord vos compagnons puis toute personne trouvée par son nom d'utilisateur. Le créateur du groupe peut modérer la discussion et supprimer des messages. Les prises, spots et espèces partagés dans la discussion ne s'affichent en entier que pour les utilisateurs Premium.</p>
-    <h3>Sorties</h3>
-    <p>Une sortie est un projet de pêche avec une date, une heure, un lieu (ou votre position) et un commentaire. Dès Premium, vous la créez dans la barre inférieure &gt; Communauté &gt; <strong>📍 Sorties</strong> et vous invitez vos compagnons ; dès Plus, vous pouvez recevoir des invitations et répondre <strong>J'en suis</strong> ou <strong>Je ne peux pas</strong>. Dans la liste, vous voyez qui vient (✓), qui ne vient pas (✕) et qui n'a pas répondu (?). Vous pouvez changer votre réponse et l'organisateur peut l'annuler. Les sorties sont supprimées automatiquement 3 jours après leur date.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="offres">Formules</h2>
-    <p>Capturia propose trois formules. Voici leurs principales limites :</p>
-    <div class="tabla-scroll"><table>
-      <tr><th>Formule</th><th>Spots et espèces</th><th>Captures, bredouilles et grosses touches</th><th>Photos par prise</th><th>Cloud</th></tr>
-      <tr><td>Free</td><td>5 de chaque</td><td>10 de chaque</td><td>1</td><td>Sans cloud</td></tr>
-      <tr><td>Plus</td><td>250 spots / 200 espèces</td><td>500 de chaque</td><td>3</td><td>500 Mo</td></tr>
-      <tr><td>Premium</td><td>Illimité</td><td>Illimité</td><td>8 + vidéo</td><td>2 Go</td></tr>
-    </table></div>
-    <p><strong>Plus</strong> ajoute la sauvegarde, le catalogue officiel, les groupes et les messages, les fonds de l'appli et 4 jours de prévisions de pêche, de météo et de marées. <strong>Premium</strong> ajoute tout sans limites, la vidéo, les filtres avancés, les compagnons (envoyer prises, spots et espèces), la création de groupes et de sorties, les statistiques avancées, la carte des prises publiques, les alertes de conditions, 8 jours de prévisions, l'organisation de votre Accueil et votre propre photo de fond.</p>
-    <p><strong>Plus et Premium sont des abonnements</strong>, mensuels ou annuels (l'annuel revient moins cher). Si vous n'avez jamais eu d'abonnement, le premier mois d'une formule mensuelle est gratuit (un seul essai par personne). Vous payez avec votre compte Google Play ou App Store ; l'abonnement se renouvelle automatiquement sauf si vous l'annulez au moins 24 heures avant la fin de la période, et si vous annulez, vous gardez votre formule jusqu'à la fin de la période payée. Vous pouvez passer directement de Free à Premium. Tout se trouve dans le menu de l'avatar &gt; <strong>Abonnement et forfait</strong>, où vous pouvez aussi gérer ou annuler votre abonnement et <strong>restaurer vos achats</strong> sur un nouveau téléphone.</p>
-    <p>Hors connexion, l'appli respecte votre formule jusqu'à la date où se termine ce que vous avez payé ou reçu en cadeau (30 jours maximum sans vous connecter) ; dès qu'il y a du réseau, c'est le serveur qui décide.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="reglages">Réglages</h2>
-    <p>Depuis le menu de votre avatar, vous ouvrez les Réglages, où vous pouvez changer :</p>
-    <ul>
-      <li>La <strong>langue</strong> et le <strong>thème</strong> (clair ou sombre) de l'appli.</li>
-      <li><strong>Personnalisation des couleurs</strong> : couleur de l'en-tête et de la barre inférieure, icônes de la barre en blanc ou en noir (toutes les formules ; en mode sombre, elles passent en blanc toutes seules) et couleur des cartes (dès Plus). « Rétablir les couleurs d'origine » revient aux couleurs par défaut.</li>
-      <li><strong>Fond de l'appli</strong> : fonds prédéfinis ou une couleur (dès Plus), ou votre propre photo de l'appareil photo ou de la galerie (dès Premium). Les fonds prédéfinis viennent de Pixabay.</li>
-      <li><strong>Boutons du haut</strong> : ce qui s'affiche en haut de l'Accueil (la prévision du jour, Apprenez à utiliser Capturia et Quel poisson est-ce ?).</li>
-      <li><strong>Organisation de l'écran d'accueil</strong> (Premium) : quels raccourcis s'affichent sur l'Accueil et dans quel ordre ; <strong>Rétablir</strong> revient à la grille habituelle. C'est enregistré sur ce téléphone.</li>
-      <li><strong>Ordre du menu latéral</strong> : faites glisser les sections du menu latéral dans l'ordre que vous voulez.</li>
-      <li><strong>Actions sur les cartes</strong> : pour revoir dans les listes le crayon et la corbeille, ou les icônes d'envoi et de partage.</li>
-      <li><strong>Envoi automatique</strong> vers le cloud (dès Plus). Si vous ne l'activez pas, vous pouvez enregistrer et récupérer votre copie à la main depuis le menu latéral &gt; Sauvegarde ou depuis l'Accueil.</li>
-      <li><strong>Ma zone de pêche</strong> : la zone utilisée pour afficher les tailles minimales. Par défaut, elle est « Automatique », selon le pays et la région choisis au départ. Elle n'est enregistrée que sur ce téléphone.</li>
-    </ul>
-    <p><strong>Notifications</strong> : elles ont leur propre carte dans les Réglages (touchez-la pour la déplier), avec un <strong>interrupteur général</strong> et, en dessous, un interrupteur par type d'alerte. Tout est activé par défaut. Le téléphone vous prévient même quand Capturia est fermée quand <strong>commence votre meilleure heure de pêche</strong> (jours à 3★ ou plus sur votre spot principal des Prévisions) et, dès Plus, quand un compagnon vous envoie quelque chose (prise, spot, espèce ou grosse touche), que vous recevez un message privé ou une sortie, que quelqu'un vous ajoute comme compagnon ou vous invite dans un groupe, qu'une de vos espèces est vérifiée ou, avec Premium, qu'une de vos alertes se réalise ou va expirer. Dès Plus, vous choisissez lesquelles de ces alertes vous voulez recevoir ; ce choix est enregistré dans votre compte et vaut pour tous vos téléphones. <strong>Si vous coupez l'interrupteur général, vous ne recevez plus aucune alerte</strong>, pas même celle de la meilleure heure. Quand vous vous déconnectez, ce téléphone cesse de les recevoir. Les rappels d'expiration de Mes documents viennent du téléphone lui-même.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="a-propos-de-capturia">À propos de Capturia</h2>
-    <p>Dans le menu de l'avatar (votre photo, en haut à droite) &gt; 🧭 À propos de Capturia (ou le bouton À propos de l'Accueil), vous trouvez la version installée, les nouveautés, la politique de confidentialité, les crédits et licences, et comment nous écrire, noter l'app ou la partager avec vos amis.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="questions-frequentes">Questions fréquentes</h2>
-    <p><strong>Est-ce que je perds mes données si je supprime l'app ou si je change de téléphone ?</strong> Non, tant que vous avez votre copie dans le cloud : vos données sont d'abord enregistrées sur votre téléphone et, avec la sauvegarde, aussi dans le cloud. Sur un nouveau téléphone, connectez-vous et utilisez Récupérer les données de pêche (menu latéral &gt; Sauvegarde, ou le bouton de l'Accueil).</p>
-    <p><strong>Si je supprime une prise déjà dans le cloud, est-elle supprimée là aussi ?</strong> Oui, si vous laissez cochée la case « Supprimer aussi dans le cloud » en confirmant la suppression.</p>
-    <p><strong>Puis-je utiliser Capturia hors connexion ?</strong> Oui, pour enregistrer et consulter vos données. La synchronisation avec le cloud (envois, sauvegardes et suppressions en attente) se fait toute seule dès que la connexion revient.</p>
-    <p><strong>Que signifie le ✅ sur une photo ?</strong> Que la photo a été prise avec l'appareil photo depuis Capturia au moment d'enregistrer la prise, et non importée de la galerie. Ce n'est pas une preuve absolue, mais c'est un bon signe que la photo est authentique.</p>
-  </div>
+</ul>
+<p>La barre en haut de Captures a deux lignes. Dans la première, vous filtrez par <strong>espèce</strong> ou par <strong>spot</strong>, et avec <strong>+ Filtres</strong> vous accédez aux filtres avancés (dates, poids, type de prise, leurre, appât et conditions précises), disponibles à partir de la formule Premium. Dans la seconde, vous avez la <strong>recherche</strong>, qui filtre par nom d'espèce pendant que vous écrivez, le bouton <strong>+🎣</strong> pour enregistrer une prise et le bouton <strong>👥🎣</strong> des prises de vos compagnons.</p>
+<p>Les prises de vos compagnons <strong>ne se mélangent jamais avec les vôtres</strong> : vous pouvez montrer votre liste à qui vous voulez. Pour les voir, touchez <strong>👥🎣</strong> : sa bordure devient rouge et la liste n'affiche que les prises de vos compagnons. Celles qu'on vous a envoyées et que vous avez enregistrées ont une <strong>bordure rouge à gauche</strong> ; les prises publiques de vos compagnons (à partir de Premium), une <strong>bordure bleu clair</strong> et le nom de celui qui l'a enregistrée. Touchez à nouveau le bouton pour revoir les vôtres. Les prises des compagnons peuvent être consultées (et celles reçues, supprimées), mais pas modifiées ni renvoyées.</p>
+<p>Sur vos prises, <strong>👥 Partagée avec les compagnons</strong> indique que vos compagnons la voient (visibilité Compagnons ou Compagnons et publique) et <strong>✅ Publiée sur la carte</strong>, qu’elle apparaît sur la carte des prises publiques. Parmi celles des compagnons, les publiques portent <strong>Publiée par</strong> et le nom de qui l’a enregistrée, et les reçues, <strong>Envoyée par</strong>. Si un compagnon vous a envoyé une prise qu’il a aussi publiée, elle n’apparaît qu’une fois, avec « Envoyée par … · également publiée ». Dans <strong>+ Filtres</strong>, la carte <strong>👥 Compagnons</strong> vous permet de cocher les compagnons dont vous voulez voir les prises ; sans en cocher aucun, vous voyez celles de tous. Quand vous envoyez une prise, elle part avec son leurre (et son type, même personnel).</p>
+<h3>Partager sur les réseaux sociaux</h3>
+<p>Montrez vos prises sur WhatsApp, Instagram, Facebook ou ailleurs avec une image préparée par Capturia. Dans la liste, appuyez longuement sur la carte de la prise (ou touchez ⋮) et choisissez <strong>Partager</strong> ; dans une prise, utilisez le bouton de partage en haut, à côté d'Envoyer. Vous choisissez l'aspect de l'image :</p>
+<ul>
+<li><strong>Photo seule</strong> : telle quelle, avec une petite marque Capturia dans un coin. Depuis la prise, toutes ses photos sont partagées.</li>
+<li><strong>Photo avec mes données</strong> : la photo de couverture avec un bandeau en dessous indiquant l'espèce, le poids, la taille et la date, le badge de photo vérifiée si elle l'a et un code QR pour télécharger Capturia.</li>
+<li><strong>Story</strong> : la même carte à la verticale, pour les stories et statuts. Le texte du haut (« Ça mord ! 🎣 ») peut être modifié ou laissé vide.</li>
+</ul>
+<p>Le spot n'apparaît que si vous le cochez : votre spot vous appartient. La marque « Créé avec Capturia » et le QR sont toujours présents ; avec Premium, vous pouvez les retirer. Les images partent sans la position GPS de la photo, et ceux qui les voient peuvent scanner le QR pour arriver sur capturia.es.</p>
+<h3>Photos vérifiées ✅</h3>
+<p>Lorsque vous ajoutez une photo à une prise, Capturia vous demande si vous voulez <strong>prendre la photo</strong> maintenant ou <strong>la choisir dans la galerie</strong>. Les photos prises à ce moment-là avec l'appareil photo depuis Capturia sont <strong>vérifiées</strong> : elles portent le badge ✅ dans la prise et la carte affiche « Photo vérifiée ». Les photos de la galerie (et celles d'Importer depuis ma galerie) n'ont pas le badge, car elles peuvent venir de n'importe où ou être retouchées. Si vous voulez que vos compagnons sachent que votre poisson est réel, prenez la photo depuis Capturia.</p>
+<h3>Voir, modifier ou supprimer une prise</h3>
+<p>Touchez une carte pour ouvrir <strong>Voir la prise</strong>. En haut se trouvent <strong>Modifier</strong>, <strong>Supprimer</strong> et l'icône d'envoi. Quand vous touchez Modifier, « Modifier » devient <strong>Enregistrer</strong> (activé dès que vous changez quelque chose, y compris les photos, la couverture ou la vidéo) et « Supprimer » devient <strong>Annuler</strong> (annule les modifications). Espèces et Spots fonctionnent de la même façon.</p>
+<p>Lors de la suppression, la case <strong>« Supprimer aussi dans le cloud »</strong> (cochée par défaut) décide si votre copie dans le cloud est aussi supprimée, pas seulement celle de votre téléphone. Si vous n'avez pas de connexion à ce moment-là, l'app vous prévient et le fait toute seule dès que vous la retrouvez ou que vous rouvrez l'app. C'est pareil pour Spots, Espèces, Bredouilles et Grosses touches.</p>
+<p><strong>Supprimer plusieurs à la fois</strong> : maintenez appuyée une carte (ou touchez ⋮) et choisissez <strong>Supprimer plusieurs</strong>, la dernière option du menu. L’écran passe en mode sélection avec cette carte déjà cochée : touchez les autres que vous voulez, utilisez <strong>Tous</strong> pour toutes les cocher ou décocher et appuyez sur le bouton rouge 🗑 avec le nombre. Vous confirmez une seule fois, avec la même case du cloud, et elles sont supprimées avec les mêmes règles qu’une par une. <strong>Annuler</strong> quitte le mode sélection. C’est disponible dans Captures, Espèces (avec la case « Supprimer aussi leurs prises » : si vous ne la cochez pas, les espèces avec des prises ne sont pas supprimées), Spots, Bredouilles, Appâts et leurres et le reste de l’Équipement.</p>
+<h3>Importer mes prises</h3>
+<p>Vous avez dans votre galerie des photos de poissons d'avant Capturia ? Avec le bouton Capturia (centre de la barre inférieure) &gt; <strong>🖼️ Importer une photo</strong> (ou avec <strong>Partager → Capturia</strong> depuis la galerie), vous choisissez les photos et l'appli les regroupe en prises selon l'heure à laquelle elles ont été prises ; avant d'importer, vous pouvez les séparer ou les regrouper. Sur Android, vous pouvez aussi choisir un dossier entier. Les prises importées arrivent sans spot et marquées <strong>en attente</strong> (bordure jaune dans la liste) jusqu'à ce que vous les complétiez. Elles n'ont pas le badge ✅ et respectent les limites de votre formule.</p>
+</div>
+<div class="tarjeta">
+<h2 id="bredouilles-et-grosses-touches">Bredouilles et grosses touches</h2>
+<p>Tout n'est pas prise : dans Bredouilles, vous gardez aussi les jours où rien n'a mordu. Une <strong>bredouille</strong> enregistre la date, le spot, les heures de pêche et les conditions du jour, comme une prise mais sans poisson. Avec le temps, elle vous aide à savoir quelles conditions ne marchent pas à chaque spot.</p>
+<p>Une <strong>grosse touche</strong>, c'est celle qui vous a échappé : vous avez senti la traction ou la ligne a cassé, mais le poisson n'est jamais sorti. Vous pouvez noter les espèces que vous soupçonnez et s'il y a eu casse. Les deux s'enregistrent depuis le même écran, avec l'interrupteur grosse touche, et la liste se filtre avec <strong>Toutes / Bredouilles / Touches</strong>.</p>
+<p>Dans une bredouille, vous pouvez indiquer l'<strong>espèce</strong> que vous cherchiez ; si vous n'en choisissez aucune, elle reste sur <strong>Toutes</strong>. En haut de la liste, à côté du filtre <strong>Spots</strong>, se trouve le filtre <strong>Espèces</strong> : il affiche les bredouilles de cette espèce (et celles sur « Toutes ») et les grosses touches où vous l'avez notée comme suspecte. Pour en enregistrer une nouvelle, appuyez sur le bouton <strong>+ 👎</strong>.</p>
+</div>
+<div class="tarjeta">
+<h2 id="calendrier">Calendrier</h2>
+<p><strong>Calendrier</strong> (barre inférieure &gt; Ma pêche) ouvre une vue mensuelle avec un point de couleur pour chaque jour où vous avez enregistré quelque chose : prises, bredouilles et grosses touches. Touchez un jour pour voir ce que vous avez noté et ouvrir cette fiche en lecture seule.</p>
+</div>
+<div class="tarjeta">
+<h2 id="especes">Espèces</h2>
+<p>L’écran Espèces affiche <strong>votre catalogue</strong> : les espèces présentes sur votre téléphone (les cinq de départ, celles que vous ajoutez depuis la liste publique et celles que vous créez vous-même). Chaque carte montre la photo, le type, votre nombre de prises et la <strong>taille minimale de votre zone</strong>. Il se synchronise avec votre copie dans le cloud manuellement ou automatiquement, selon les Réglages.</p>
+<p>Utilisez la <strong>loupe</strong>, à côté de « Toutes les espèces », pour chercher par nom commun ou scientifique. Touchez une carte pour ouvrir <strong>Voir l’espèce</strong> : en haut, vous avez <strong>Modifier</strong>, <strong>Supprimer</strong> et l’icône pour l’envoyer à un compagnon. En supprimant une espèce, le même avertissement que pour les Spots et les Prises s’affiche, avec l’option de la supprimer aussi du cloud. Si elle a des prises, elles sont supprimées avec elle : l’app vous indique combien et vous demande de taper le mot de confirmation.</p>
+<h3>Liste publique des espèces (catalogue officiel)</h3>
+<p>C’est le catalogue officiel de Capturia, vérifié par l’équipe, avec une photo de chaque espèce. Il se trouve sur l'Accueil, dans le raccourci <strong>🐟 Catalogue</strong>, à partir de la formule Plus.</p>
+<ul>
+<li><strong>Zone</strong> : la liste se filtre par zone (Atlantique européen, mer Cantabrique, Méditerranée…). La vôtre est choisie à l’ouverture ; vous pouvez en prendre une autre ou « Toutes les zones ». Vous pouvez aussi chercher par nom et filtrer par type.</li>
+<li><strong>Informations détaillées</strong> : touche le nom d’une espèce (ou la flèche ▾) pour déplier sa carte, avec la photo en grand, le nom, le nom scientifique, le type, son habitat et la taille minimale. <strong>📖 En détail</strong> ouvre sa fiche complète : chiffres clés, comment la reconnaître, où elle vit, ce qu’elle mange, sa reproduction, comment la pêcher et une anecdote. Si elle n’a pas encore de fiche, le bouton apparaît grisé.</li>
+<li><strong>Ajouter à votre catalogue</strong> : touchez ⊕. Vous obtenez votre propre copie, que vous pouvez modifier ou retirer quand vous voulez. Celles que vous avez déjà n’apparaissent pas ; activez « Afficher aussi celles que j’ai déjà » pour les voir avec un ✓.</li>
+</ul>
+<p><strong>L’espèce officielle ou la vôtre ?</strong> Si l’espèce est dans la liste publique, ajoutez-la depuis là : elle arrive avec sa photo, son nom dans votre langue, son nom scientifique et ses tailles par zone, tenues à jour par l’équipe Capturia. Ne créez une espèce vous-même que si elle n’y est pas ; si vous la rendez publique, vous la proposez pour le catalogue et l’équipe la vérifie. Quand vous choisissez une espèce officielle dans une prise (aussi avec Quel poisson est-ce ?), elle passe automatiquement dans votre catalogue, sans doublon si vous l’aviez déjà. Si le catalogue change la photo d’une espèce que vous avez, en la modifiant vous verrez <strong>Utiliser la photo officielle</strong> : votre photo ne change jamais si vous ne le choisissez pas.</p>
+<p>Si vous créez une espèce à la main et que son nom correspond à une espèce du catalogue officiel, l’app vous prévient : <strong>Utiliser l’officielle</strong> l’ajoute à vos espèces avec sa photo, ses tailles et sa fiche, et <strong>Créer la mienne</strong> continue avec la vôtre. Si vous proposez comme publique une espèce qui était déjà dans le catalogue, l’équipe vous le signalera au lieu de la vérifier.</p>
+<h3>Taille minimale selon votre zone</h3>
+<p>Une même espèce peut avoir des tailles minimales différentes selon l’endroit de pêche (par exemple, le pageot acarné : 17 cm en général et 25 cm en mer Cantabrique). C’est pourquoi les espèces officielles ont une taille par zone, et la fiche <strong>En détail</strong> les affiche toutes, avec la vôtre mise en avant.</p>
+<ul>
+<li><strong>Votre zone</strong> vient du pays et de la région choisis au départ. Vous la changez dans Réglages &gt; <strong>Ma zone de pêche</strong>.</li>
+<li><strong>Dans une prise</strong>, sous la mesure, vous voyez la taille minimale du spot choisi (sa zone est calculée à partir de sa position). Si la mesure ou le poids sont inférieurs, l’avertissement passe en rouge.</li>
+<li>La zone est calculée sur votre téléphone et n’est envoyée nulle part.</li>
+</ul>
+<p>Les tailles sont indicatives : vérifiez toujours la réglementation en vigueur dans votre zone. Les espèces que vous créez n’ont qu’une seule taille, celle que vous saisissez.</p>
+<p>Le nombre d'espèces que vous pouvez avoir dans votre catalogue dépend de votre formule (voir Formules). Les noms du catalogue officiel s'affichent dans votre langue quand une traduction existe ; les espèces que vous créez s'affichent telles que vous les avez écrites.</p>
+</div>
+<div class="tarjeta">
+<h2 id="que-pez-es">Quel poisson est-ce ? Identification par IA</h2>
+<p>Vous avez sorti un poisson et vous ne savez pas ce que c'est ? Prenez-le en photo et l'IA vous dit de quelle espèce il s'agit. L'outil se trouve sur l'Accueil (bouton <strong>Quel poisson est-ce ?</strong>, que vous pouvez masquer dans Réglages &gt; Boutons du haut), dans le bouton Capturia (centre de la barre inférieure) et dans <strong>Nouvelle prise</strong> et <strong>Nouvelle espèce</strong>, à côté du champ de l'espèce.</p>
+<p>Prenez une photo avec l'appareil ou choisissez-en une dans votre galerie et touchez <strong>Identifier l’espèce</strong>. En quelques secondes vous voyez jusqu'à 3 espèces possibles, de la plus à la moins probable, avec le % de certitude, votre photo à côté de celle du catalogue officiel, les caractères observés et la taille minimale indicative de votre zone (vérifiez-la toujours avec la réglementation en vigueur). Pour un meilleur résultat : le poisson entier et de profil, avec une bonne lumière et les nageoires bien visibles.</p>
+<p>Depuis une prise, <strong>C’est celui-ci</strong> remplit l'espèce et, si elle vient du catalogue officiel, l'ajoute à vos espèces. En créant une espèce, <strong>Utiliser cette espèce</strong> remplit le nom, le nom scientifique et le type. Depuis l'outil seul, vous pouvez <strong>partager</strong> le résultat avec un ami. Si vous n'êtes pas convaincu, <strong>Essayer Google Lens</strong> vous donne un deuxième avis gratuit.</p>
+<p>Identifications par mois : Free 2, Plus 10 et Premium 50. Le compteur repart à zéro chaque mois et, si une identification échoue à cause d'une erreur, elle n'est pas décomptée. La photo est envoyée réduite et sans données cachées (EXIF) uniquement pour l'analyser, et elle n'est pas conservée ; pour la taille minimale, on utilise votre zone approximative, jamais votre position exacte. Une connexion internet est nécessaire.</p>
+</div>
+<div class="tarjeta">
+<h2 id="estadisticas">Statistiques avancées</h2>
+<p>Les statistiques avancées (réservées à <strong>Premium</strong>) analysent vos prises pour vous dire quand et dans quelles conditions vous pêchez le plus. Elles sont dans la barre inférieure &gt; Planifier &gt; <strong>📊 Statistiques</strong> et dans le raccourci de l'Accueil.</p>
+<p>En haut, vous choisissez l'espèce (toutes ou une seule) et la période (dernière année, 3 dernières années ou tout). Le <strong>résumé</strong> affiche le nombre de prises, les spots différents, le poids moyen et le plus gros poids, et <strong>Quand ça mord le plus</strong> vous indique ce qui se répète le plus (heure, lune, marée, vent…) dès qu'au moins 3 prises ont cette donnée.</p>
+<p>En dessous, vous avez les prises par mois (le meilleur mois mis en avant), par moment de la journée (matin 6–14 h, après-midi 14–21 h, nuit 21–6 h) et deux sections dépliables sur la météo et la mer : vent, pluie, nuages, phase lunaire, état de la mer, houle, période de la houle, marée, clarté et couleur de l'eau. Plus vous notez de données dans vos prises, plus elles sont justes. Le mode <strong>Tous les utilisateurs</strong> affiche les statistiques des prises publiques de tous autour de votre position, d’un point de la carte ou de l’un de vos spots (de 10 à 100 km, espèces du catalogue officiel uniquement). Les données sont anonymes, sans noms ni points exacts, et il faut avoir apporté au moins 3 prises publiques pour les voir.</p>
+<p><strong>Par type de spot</strong> et <strong>Par type de leurre</strong> vous indiquent combien de prises vous avez et leur poids moyen pour chaque type (plage, rochers, port… ; leurre souple, jig, minnow…), y compris vos types personnels ★. Pour les leurres, seules les prises avec un leurre comptent.</p>
+</div>
+<div class="tarjeta">
+<h2 id="capturas-publicas">Prises publiques</h2>
+<p>Une carte avec les prises publiques de tous les pêcheurs de Capturia, regroupées par zones : quelles espèces sortent dans chaque zone, combien et avec quel poids moyen. Elle se trouve sur l'Accueil, dans le raccourci <strong>🌍 Prises publiques</strong>, et fait partie de <strong>Premium</strong>.</p>
+<ul>
+<li><strong>Pour la voir</strong>, vous devez avoir apporté au moins 3 prises publiques : réglez la visibilité d'une prise sur <strong>Publique (carte)</strong> ou <strong>Compagnons et publique</strong>. Il faut un spot avec une position, la date, l'heure et le poids. Toutes les formules peuvent contribuer.</li>
+<li><strong>Période</strong> : mois, 3 mois, année ou tout. <strong>Taille de zone</strong> : 10, 25, 50 ou 100 km.</li>
+<li>Touche une zone pour voir le total et, par espèce, le nombre de prises et le poids moyen.</li>
+</ul>
+<p>C'est toujours anonyme : seules les zones avec au moins 3 prises de 2 pêcheurs différents s'affichent, et on ne voit jamais qui a pêché ni le point exact. Quand vous apportez une prise, Capturia garde une copie anonyme (espèce, poids, lieu, date et heure, sans photos) même si vous la supprimez ensuite ou la rendez privée.</p>
+</div>
+<div class="tarjeta">
+<h2 id="planificando">Prévisions, météo et marées</h2>
+<p>L'onglet <strong>Planifier</strong> de la barre inférieure vous aide à décider quand et où sortir. Il vous faut des spots avec une position (GPS ou carte).</p>
+<h3>🔮 Activité de pêche</h3>
+<p>Elles notent chaque heure de 0 à 100 sur vos spots en combinant les périodes solunaires, le lever et le coucher du soleil et de la lune, la phase lunaire, la pression, le vent et, en mer, les marées et la houle. En haut, vous choisissez le spot et le jour (chaque jour avec ses étoiles, de 1 à 5) ; le graphique a une barre par heure et, quand vous la touchez, il vous explique ce qui ajoute et ce qui retire. En dessous apparaissent jusqu'à 3 créneaux mis en avant et, en mer, les pleines et basses mers. Avec Premium, la prévision apprend aussi de votre historique de prises sur ce spot. Le dernier spot consulté devient votre spot principal : il s'affiche sur la carte de l'Accueil et sert pour l'alerte de votre meilleure heure (interrupteur en bas de l'écran).</p>
+<h3>🌦️ Météo et mer</h3>
+<p>Préparez votre sortie : choisissez le spot, le jour, l'heure de début et la durée, et vous verrez un résumé (vent moyen et rafales, vagues, température de l'eau), des alertes de danger (orage, fortes rafales, mer forte, houle, brouillard), la pluie avec la plus longue fenêtre sans pluie, les marées pendant votre sortie, le temps heure par heure et l'évolution de la pression. Au-delà de 5 jours, ce n'est qu'une tendance. Les données de météo et de mer proviennent de Stormglass.</p>
+<h3>🌊 Tables des marées</h3>
+<p>Pour vos spots en mer : chaque pleine mer et basse mer avec son heure approximative à la minute près et sa hauteur, le marnage et la courbe du jour. Si la pression est basse ou haute, la table indique de combien de centimètres la mer sera plus haute ou plus basse. Ce sont les marées de la station la plus proche (Stormglass) et, sur les côtes à marée, vous voyez aussi le <strong>coefficient</strong>, calculé à partir des marées de Brest, comme dans les annuaires officiels. Elles sont indicatives : elles ne remplacent pas les tables officielles du port pour naviguer.</p>
+<p>Jours de prévision : <strong>Plus 4</strong> et <strong>Premium 8</strong> (pêche, météo et marées). Avec Free, vous voyez ce que propose chaque écran et sa formule.</p>
+</div>
+<div class="tarjeta">
+<h2 id="alertas">Alertes de conditions</h2>
+<p>Dites à Capturia quelle mer, quel temps et quelle marée vous cherchez sur un de vos spots et il vous enverra une notification, même avec l'appli fermée, quand la prévision correspond. Elles se trouvent dans la barre inférieure &gt; Planifier &gt; <strong>🔔 Mes alertes</strong> et sur la fiche de chaque spot avec une position (carte <strong>Alertes de conditions</strong>). Elles font partie de <strong>Premium</strong> : jusqu'à 3 actives à la fois.</p>
+<ul>
+<li><strong>Conditions</strong> (choisis seulement celles qui comptent) : hauteur et période de la vague, direction de la houle, ciel (dégagé ou nuageux), pluie (sans, faible ou forte), vent maximal et marée (montante, descendante, pleine mer ou basse mer ±1 h). En rivière, en lac ou en retenue, il n'y a pas de données de mer.</li>
+<li><strong>Avant et après</strong> : avant un changement brusque de pression (3, 4 ou 6 hPa dans les 6 heures suivantes), après une tempête (plusieurs jours de grosses vagues terminés hier ou avant-hier) ou après plusieurs jours de pluie.</li>
+<li><strong>Plage horaire</strong> (facultative), <strong>durée minimale</strong> d'affilée et jusqu'où regarder la prévision : aujourd'hui, jusqu'à demain ou les 3 prochains jours.</li>
+</ul>
+<p>Nous vérifions la prévision toutes les 6 heures et vous n'êtes prévenu qu'une fois par alerte et par jour ; en touchant la notification, vous voyez le créneau, pourquoi elle se réalise et les données heure par heure. Chaque alerte dure 1 mois : quelques jours avant la fin, on vous rappelle de la <strong>renouveler</strong> d'un toucher. Vous pouvez la mettre en pause quand vous voulez ; celles en pause ou expirées ne comptent pas dans la limite. Pour la vérifier, nous gardons sur notre serveur le nom et les coordonnées du spot, supprimés quand vous supprimez l'alerte.</p>
+</div>
+<div class="tarjeta">
+<h2 id="jornada">Journée de pêche</h2>
+<p>Pour quand vous êtes en train de pêcher : barre inférieure &gt; Planifier &gt; <strong>🏁 Journée de pêche</strong>. Choisissez le spot (si vous êtes à moins de 300 m de l'un d'eux, il est déjà sélectionné) et, si vous sortez avec un guide de Capturia, le guide. Puis touchez <strong>Commencer la journée</strong>.</p>
+<ul>
+<li>En haut, vous voyez le spot (touchez-le pour le changer si vous bougez) et le temps passé à pêcher. Tant qu'elle dure, l'Accueil affiche « Journée de pêche en cours ».</li>
+<li><strong>Conditions actuelles</strong> (à partir de Plus) : température de l'air, vent, vagues et prochaine pleine ou basse mer. Sur les rivières et les lacs de barrage, seulement l'air et le vent.</li>
+<li><strong>Enregistrer une prise</strong> ouvre Nouvelle prise avec le spot rempli et revient à la journée après l'enregistrement. Les prises du jour enregistrées depuis une autre partie de l'app pendant une journée en cours y sont aussi enregistrées.</li>
+<li><strong>Bredouille</strong> ouvre le formulaire avec le spot, l'heure de début et les heures déjà passées ; <strong>Quel poisson ?</strong> identifie une espèce à partir d'une photo, et <strong>Photo rapide</strong> prend la photo et l'enregistre aussitôt comme prise en attente, à compléter plus tard depuis Captures.</li>
+<li><strong>Terminer la journée</strong> : vous pouvez ajouter une note. Si vous n'avez rien enregistré, l'app vous propose de la noter comme bredouille.</li>
+</ul>
+<p>Sous « Commencer la journée » se trouvent vos <strong>journées précédentes</strong> (date, spot, durée et poissons) ; touchez-en une pour la supprimer, sans supprimer ses prises ni ses bredouilles. Les journées sont enregistrées sur votre téléphone et envoyées avec votre sauvegarde. Si vous êtes sorti avec un guide, la journée compte, de façon anonyme, dans les statistiques de sa fiche.</p>
+</div>
+<div class="tarjeta">
+<h2 id="aprendiendo">Nœuds et guides de pêche</h2>
+<p>Dans le menu (☰) &gt; <strong>Apprendre</strong>, pour toutes les formules et hors connexion :</p>
+<ul>
+<li><strong>🪢 Nœuds</strong> : les plus utilisés, regroupés par usage (attacher l'hameçon, relier des lignes, boucles, et leurres et hameçons à palette), chacun dessiné étape par étape. La tresse est en bleu et le bas de ligne en orange.</li>
+<li><strong>Guides de pêche</strong> : Équipement (hameçons, cannes, moulinets et accessoires), Appâts et leurres (appâts naturels, leurres durs et souples) et Préparer sa sortie (lire les prévisions). Ils s'enrichissent peu à peu.</li>
+</ul>
+<p>Sur l'Accueil, <strong>Apprenez à utiliser Capturia</strong> propose aussi des guides visuels pour chaque partie de l'appli.</p>
+</div>
+<div class="tarjeta">
+<h2 id="equipement">Équipement</h2>
+<p>Dans la barre inférieure &gt; Ma pêche, <strong>Mon équipement</strong> rassemble ce que vous emportez pour pêcher : appâts et leurres, cannes, moulinets et fils, et Autres.</p>
+<h3>Appâts et leurres</h3>
+<p>Vous y gardez votre propre catalogue d'appâts (vers, sardine, calmar…) et de leurres (leurres souples, minnows, jigs…). Le bouton du haut fait passer le filtre entre <strong>Tous</strong>, <strong>Leurres</strong> et <strong>Appâts</strong>, et à côté <strong>+ Nouveau</strong> en crée un :</p>
+<ul>
+<li>Choisis s'il s'agit d'un <strong>leurre</strong> ou d'un <strong>appât</strong> (impossible à changer ensuite).</li>
+<li><strong>Nom</strong> et <strong>description</strong> (couleur, taille, poids, utilisation…).</li>
+<li>Pour un leurre, son <strong>type</strong> (popper, leurre souple, cuiller, jig, minnow…), facultatif.</li>
+<li><strong>Photo</strong>, facultative.</li>
+</ul>
+<p>Chaque carte affiche la photo, le nom, la description et dans <strong>combien de prises</strong> vous l'avez utilisé. Quand vous enregistrez une prise, choisissez le leurre et/ou l'appât avec lequel vous l'avez faite (tous deux facultatifs) : avec le temps, vous saurez lequel marche le mieux. Si vous supprimez un élément déjà utilisé, vos prises ne sont pas supprimées : elles ne l'ont simplement plus.</p>
+<p>Limites : 5 appâts et leurres au total en Free, 100 en Plus et illimité en Premium.</p>
+<p><strong>Types de leurre personnels ★</strong> (à partir de la formule Plus) : si votre leurre n’entre dans aucun type, touchez <strong>+ Nouveau</strong> dans le sélecteur de type et créez le vôtre (par exemple « Turlutte »). Avec <strong>Mes types de leurre</strong>, vous les renommez ou les supprimez ; si vous en supprimez un, les leurres qui l’utilisaient passent à « Autre », qui fait aussi partie des types de Capturia.</p>
+<p><strong>Leurres d'artisan</strong> : si votre leurre est une pièce du catalogue d'un artisan de Capturia, choisissez-la dans le formulaire du leurre et il y sera lié. L'artisan ne voit que des statistiques anonymes des prises faites avec ses pièces.</p>
+<h3>🔧 Entretien des cannes et moulinets</h3>
+<p>Dans la fiche de chaque canne ou moulinet, la carte <strong>Entretien</strong> garde son historique : date, atelier (un atelier de Capturia ou le nom que vous saisissez), travail effectué, prix, jours à l'atelier et fin de la garantie. Avec <strong>Me rappeler l'entretien</strong> (tous les 3, 6, 12 ou 24 mois), le téléphone vous prévient le moment venu. C'est enregistré sur votre téléphone et envoyé avec votre sauvegarde. Si vous choisissez un atelier Capturia, votre réparation compte dans ses statistiques anonymes, jamais votre identité. Si vous supprimez la canne ou le moulinet, son historique est supprimé aussi.</p>
+</div>
+<div class="tarjeta">
+<h2 id="mis-documentos">Mes documents</h2>
+<p>Enregistrez votre permis de pêche, votre assurance ou vos autorisations pour les avoir toujours sous la main, même sans réseau. Ils se trouvent dans le menu de l'avatar (votre photo, en haut à droite) &gt; <strong>🪪 Mes documents</strong>.</p>
+<ul>
+<li><strong>Type</strong> (permis de pêche en mer, en eau douce ou fédéral, assurance, autorisation de lot, papiers du bateau, permis bateau ou autre), nom, numéro, organisme, zone, dates de délivrance et d'expiration, spot associé, notes et jusqu'à 4 photos.</li>
+<li><strong>Expiration</strong> : chaque document indique s'il est valide, s'il expire bientôt ou s'il a déjà expiré. On vous prévient 30 jours avant, 7 jours avant et le jour même, à 10 h. Si une autorisation associée à un spot a expiré, on vous le rappelle quand vous enregistrez une prise à cet endroit.</li>
+<li><strong>Verrou</strong> : activez « Demander l'empreinte ou le code pour ouvrir » et l'empreinte, le visage ou le code de votre téléphone sera demandé à l'ouverture.</li>
+</ul>
+<p>Vos documents et leurs photos sont enregistrés <strong>uniquement sur ce téléphone</strong> : ils ne vont pas dans le cloud, ne font pas partie de la sauvegarde et ne peuvent pas être partagés. Si vous désinstallez l'appli ou changez de téléphone, ils sont perdus. Limite : Free 2, Plus 10 et Premium illimité.</p>
+</div>
+<div class="tarjeta">
+<h2 id="mes-annotations">Mes annotations</h2>
+<p>Votre carnet de pêche : notez ce que vous voulez retenir (montages, idées, ce qu'un autre pêcheur vous a raconté, ce qu'il faut essayer la prochaine fois…). Il se trouve dans le menu de l'avatar (votre photo, en haut à droite) &gt; <strong>📝 Mes annotations</strong>, pour toutes les formules.</p>
+<ul>
+<li><strong>+ Nouvelle</strong> crée une annotation avec un titre facultatif et le texte. Touchez-en une pour la voir : en haut, vous avez Modifier et Supprimer.</li>
+<li>Les <strong>annotations de vos prises</strong> (le champ Annotations du formulaire) apparaissent aussi ici, avec l'espèce et la date ; depuis l'annotation, vous pouvez ouvrir la prise. Si vous supprimez la prise, son annotation est supprimée avec elle.</li>
+<li>En haut, vous cherchez n'importe quel mot et filtrez entre <strong>Toutes</strong>, <strong>Libres</strong> et <strong>Prises</strong>.</li>
+</ul>
+<p>Les annotations sont <strong>toujours privées</strong> : vos compagnons ne les voient pas, elles ne sont pas envoyées, ne vont pas sur la carte des Prises publiques et n'apparaissent pas quand vous partagez. Elles sont enregistrées sur votre téléphone et, si vous avez la sauvegarde (dès Plus), aussi dans votre copie cloud : vous les retrouvez sur un nouveau téléphone.</p>
+</div>
+<div class="tarjeta">
+<h2 id="compagnons">Compagnons</h2>
+<p>À partir de la formule Premium, vous pouvez ajouter des compagnons (barre inférieure &gt; Communauté &gt; Mes compagnons, en cherchant par nom d'utilisateur) et leur envoyer, avec le bouton <strong>Envoyer</strong> de chaque fiche, des prises avec toutes leurs informations (y compris météo et mer), des spots, des espèces et des grosses touches. Les utilisateurs Plus ou supérieur peuvent les recevoir.</p>
+<ul>
+<li><strong>Quand vous recevez quelque chose</strong>, l'app vous prévient à l'ouverture (ou tout de suite si elle est déjà ouverte). Vous pouvez l'enregistrer ou le refuser. Si vous avez déjà cette espèce ou ce spot, le vôtre est réutilisé au lieu de créer un doublon.</li>
+<li><strong>Quand quelqu'un vous ajoute comme compagnon</strong>, vous recevez un avis tout de suite (même avec l'app ouverte), avec l'option <strong>Ajouter aussi</strong> si votre formule le permet.</li>
+<li><strong>Demandes en attente</strong> : tout en haut de Mes compagnons, vous avez toujours la carte des demandes. Dans <strong>Reçues</strong>, les personnes qui vous ont ajouté et à qui vous n'avez pas encore répondu : acceptez (et, si votre formule le permet, ajoutez-les aussi) ou refusez (vous quittez leur liste ; ce n'est pas un blocage). Dans <strong>Envoyées</strong>, les personnes que vous avez ajoutées et qui ne vous ont pas encore accepté ; d'ici là, elles ne reçoivent pas ce que vous envoyez et vous pouvez annuler la demande. Dans votre liste, celles qui ne vous ont pas encore accepté portent l'étiquette ⏳ En attente. Si vous n'êtes pas Premium, les demandes reçues se trouvent dans Communauté &gt; Demandes de compagnon.</li>
+<li><strong>Rechercher par zone</strong> : sous la barre de recherche, touchez <strong>Rechercher par zone</strong>, choisissez le pays et, si vous voulez, tapez la ville. Vous voyez les pêcheurs de cette zone qui ont rempli Ma zone et activé « Visible pour les autres utilisateurs ». Remplissez la vôtre pour qu'on vous trouve aussi.</li>
+<li><strong>Masquez-vous</strong> de la recherche publique en désactivant « Visible pour les autres utilisateurs » dans Mon profil (en bas de la carte Ma zone) si vous voulez utiliser Capturia seulement comme carnet de pêche : personne ne pourra vous trouver pour vous ajouter.</li>
+<li><strong>Retirer</strong> (X) : il n'est plus votre compagnon.</li>
+<li><strong>Bloquer</strong> (cadenas, sous le X) : en plus de le retirer, il ne pourra plus vous ajouter ni vous envoyer quoi que ce soit. Les envois qu'il n'avait pas encore acceptés sont annulés, et les prises et grosses touches qu'il avait déjà acceptées sont supprimées de son cloud et de son téléphone la prochaine fois qu'il ouvre l'app. Si quelqu'un vous envoie quelque chose que vous ne voulez pas, vous pouvez aussi le bloquer et le signaler depuis l'avis lui-même.</li>
+<li><strong>Débloquer</strong> : dans la carte dépliable « Utilisateurs bloqués ». Il ne redevient pas votre compagnon automatiquement et ce qui a été supprimé lors du blocage n'est pas récupéré.</li>
+</ul>
+<p><strong>Ce que vous partagez</strong> : dans Mes compagnons, chaque ligne a une icône de partage. En la touchant, vous voyez deux onglets : <strong>Vous partagez</strong>, vos prises avec la visibilité Compagnons ou Compagnons et publique (tous vos compagnons les voient), et <strong>Partage avec vous</strong>, celles que ce compagnon laisse voir aux siens. Ce que vous vous êtes envoyé directement apparaît toujours en touchant la ligne.</p>
+<h3>🌍 Profil public</h3><p>Dès Plus, vous pouvez créer votre <strong>profil public</strong>, une fiche pour que d’autres pêcheurs vous connaissent, dans Communauté &gt; <strong>Mon profil public</strong> (ou avec le 🌍 du bouton central). Il comporte une image de fond, votre avatar, votre zone et depuis quand vous pêchez, vos modalités, une courte description, jusqu’à 3 prises en vedette (seule une copie de la photo, de l’espèce et du poids est publiée ; jamais le spot ni la date), votre espèce et votre matériel favoris et vos réseaux. Si vous le souhaitez, aussi vos chiffres (prises, espèces, sorties et plus belle prise) et les professionnels que vous suivez, et vous gagnez des <strong>badges</strong> selon vos prises. Vous choisissez si <strong>seuls vos compagnons</strong> ou <strong>tous</strong> les utilisateurs Plus ou plus peuvent le voir, et vous pouvez le désactiver quand vous voulez. <strong>Partager mon profil</strong> crée une carte à publier sur les réseaux.</p><p>Si quelqu’un a un profil public que vous pouvez voir, un 🌍 apparaît à côté de son nom dans Mes compagnons et dans les résultats de recherche. Depuis son profil, vous pouvez l’ajouter comme compagnon, lui envoyer un message si vous l’êtes déjà, le signaler ou le bloquer. Les chiffres et les badges viennent des prises enregistrées dans le cloud.</p><h3>Messages</h3>
+<p>Un message est un avis ponctuel, sans ouvrir de discussion : votre numéro (carte de contact), un court texte ou un point de rendez-vous sur la carte. Ils se trouvent dans la barre inférieure &gt; Communauté &gt; <strong>✉️ Messages</strong> et, dès Plus, vous pouvez en envoyer et en recevoir. Le même message peut aller à plusieurs compagnons à la fois (jusqu'à 5 avec Plus et jusqu'à 50 avec Premium) ou à tout un groupe depuis sa discussion. Quand vous en recevez un, vous pouvez répondre, appeler, écrire sur WhatsApp, ouvrir le point sur la carte ou le retirer. Dans <strong>Messages envoyés</strong>, vous voyez qui l'a lu. Sans connexion, le message reste en attente et part tout seul au retour du réseau. Ne les confondez pas avec <strong>Mes annotations</strong>, des notes personnelles que vous seul voyez.</p>
+<h3>Groupes</h3>
+<p>Les groupes sont des discussions entre pêcheurs. Dès la formule Plus, vous pouvez voir vos groupes, <strong>chercher des groupes</strong> publics (en filtrant par eau : douce, salée ou générale, et par zone) et les rejoindre, jusqu'à 2 publics et 2 privés à la fois. Dès Premium, vous pouvez <strong>créer des groupes</strong> (jusqu'à 3, de 50 membres maximum), publics ou privés, et inviter d'abord vos compagnons puis toute personne trouvée par son nom d'utilisateur. Le créateur du groupe peut modérer la discussion et supprimer des messages. Les prises, spots et espèces partagés dans la discussion ne s'affichent en entier que pour les utilisateurs Premium.</p>
+<h3>Sorties</h3>
+<p>Une sortie est un projet de pêche avec une date, une heure, un lieu (ou votre position) et un commentaire. Dès Premium, vous la créez dans la barre inférieure &gt; Communauté &gt; <strong>📍 Sorties</strong> et vous invitez vos compagnons ; dès Plus, vous pouvez recevoir des invitations et répondre <strong>J'en suis</strong> ou <strong>Je ne peux pas</strong>. Dans la liste, vous voyez qui vient (✓), qui ne vient pas (✕) et qui n'a pas répondu (?). Vous pouvez changer votre réponse et l'organisateur peut l'annuler. Les sorties sont supprimées automatiquement 3 jours après leur date.</p>
+</div>
+<div class="tarjeta">
+<h2 id="profesionales">Professionnels</h2>
+<p>Dans la barre du bas &gt; <strong>Professionnels</strong>, vous avez l’annuaire des guides, boutiques de chasse sous-marine, influenceurs, ateliers de réparation, artisans et magasins de pêche vérifiés par Capturia. Chaque fiche montre ce que le professionnel a choisi de publier : contact, horaires et s’il est ouvert maintenant, ce qu’il propose, langues et réseaux. <strong>Itinéraire</strong> ouvre sa fiche Google Maps ou, s’il n’en a pas, cherche son nom et son adresse.</p>
+<ul>
+<li><strong>🚤 Guides</strong> : sorties avec durée et prix, ce qui est compris, techniques et espèces, saison, niveau, adapté ou non aux enfants, point de rendez-vous, bateau et comment réserver. Le badge <strong>🛡️ Documents vérifiés par Capturia</strong> indique que nous avons vérifié sa qualification et son assurance ; il ne s'affiche que tant que l'assurance est valide. En commençant une journée, vous pouvez indiquer avec quel guide vous sortez.</li><li><strong>🤿 Chasse sous-marine</strong> : boutiques spécialisées en chasse sous-marine, avec la même fiche qu’un magasin (horaires, services, marques…).</li>
+<li><strong>🔧 Réparations</strong> : ce qu'ils réparent, de quelles marques ils sont le service officiel, devis, délai, garantie, envois, tarifs indicatifs, galerie et les magasins où déposer et récupérer votre matériel.</li>
+<li><strong>🪝 Artisans</strong> : spécialités, façon de vendre (sur commande, en stock, personnalisé, envois) et leur catalogue de pièces, que vous pouvez lier à vos leurres.</li>
+<li><strong>📱 Influenceurs</strong> : leurs réseaux avec leurs abonnés, le contenu qu'ils publient, des vidéos à la une, des codes de réduction (touchez-les pour les copier) et s'ils collaborent avec des marques. Le badge <strong>✔️ Abonnés vérifiés par Capturia</strong> indique que nous avons vérifié leurs chiffres.</li>
+<li><strong>🏪 Magasins</strong> : horaires, fermetures pour congés, services (appâts vivants, permis, montage de bobines…) et les ateliers qui les utilisent comme point de dépôt.</li>
+</ul><p><strong>Filtres</strong> : dans Magasins et Chasse sous-marine, vous pouvez filtrer par ouvert maintenant, boutique en ligne, service, modalité et province ; dans Guides, par modalité et province.</p>
+<p><strong>Statistiques anonymes</strong> : la fiche d'un guide montre des données des journées faites avec lui ; celle d'un atelier, des entretiens notés avec lui ; et celle d'un artisan, des prises faites avec ses pièces. Elles ne s'affichent qu'avec des données de plusieurs personnes différentes et ne disent jamais qui que ce soit.</p>
+<p><strong>Suivre</strong> : avec le bouton <strong>Suivre</strong> d'une fiche, vous recevez les annonces de ce professionnel (2 par semaine au maximum) : une nouvelle vidéo, un concours, une sortie… Il sait seulement combien de personnes le suivent, jamais qui. Vous les voyez, et arrêtez de les suivre, dans Réglages &gt; Professionnels que vous suivez.</p>
+<p><strong>Masquer</strong> : si vous ne voulez pas voir un professionnel, ouvrez sa fiche et touchez <strong>Ne plus afficher ce professionnel</strong> ; vous pouvez aussi masquer un type entier. Vous l'annulez dans Réglages &gt; Professionnels masqués.</p>
+<p><strong>Vous êtes professionnel ?</strong> Avec Premium, vous pouvez créer votre fiche, de n’importe quel type, dans le menu de l’avatar &gt; <strong>🔧 Ma fiche professionnelle</strong>. Elle reste en attente jusqu’à ce que nous la vérifiions : écrivez-nous par WhatsApp ou par e-mail avec les boutons de l’écran. Une fois vérifiée, une section avec tout ce que vous pouvez faire en tant que professionnel apparaîtra dans ce manuel.</p>
+</div><div class="tarjeta solo-pro" hidden=""><h2 id="mi-ficha-profesional">🔧 Votre fiche professionnelle</h2><p>Vous ne voyez cette section que dans l’app, car votre fiche professionnelle est vérifiée.</p><ul><li><strong>Modifications</strong> : ce que vous modifiez dans Ma fiche professionnelle est publié tout de suite et nous le vérifions ensuite. Guides, ateliers, artisans et influenceurs ont en plus une partie avec leurs données propres ; les données internes (facturation, documents, tarifs pour les marques…) ne sont visibles que par vous et l’équipe Capturia.</li><li><strong>Itinéraire</strong> : collez le <strong>lien Google Maps</strong> de votre commerce (dans Google Maps, cherchez votre commerce et touchez Partager &gt; Copier le lien). Le bouton « Chercher mon commerce dans Google Maps » l’ouvre déjà recherché. Sans lien, on cherchera votre nom et votre adresse.</li><li><strong>📱 Votre QR pour lier des clients</strong> : dans Ma fiche professionnelle, sous l’état de la fiche, vous avez votre QR et votre code. Qui le scanne arrive sur capturia.es avec votre code et, s’il s’inscrit avec, il vous est lié ; s’il utilise déjà Capturia, il peut se lier dans Mon profil &gt; Professionnel qui vous a recommandé Capturia. Touchez-le pour l’afficher en plein écran ou partagez-le pour l’imprimer. La carte de la fiche indique combien d’utilisateurs sont arrivés par vous.</li><li><strong>Mon QR à portée de main</strong> : ajoutez le raccourci <strong>📱 Mon QR</strong> à votre Accueil (Réglages &gt; Organisation de l’écran d’accueil) ou au bouton central (Réglages &gt; Bouton central de la barre) pour l’ouvrir en grand en deux touches.</li><li><strong>Messages à vos abonnés</strong> : depuis Ma fiche professionnelle, vous pouvez envoyer des avis à ceux qui vous suivent (2 par semaine au maximum).</li><li><strong>Guides</strong> : nous vous prévenons 30 et 7 jours avant l’expiration de votre assurance, et le jour même.</li></ul></div>
+<div class="tarjeta">
+<h2 id="offres">Formules</h2>
+<p>Capturia propose trois formules. Voici leurs principales limites :</p>
+<div class="tabla-scroll"><table>
+<tr><th>Formule</th><th>Spots et espèces</th><th>Captures, bredouilles et grosses touches</th><th>Photos par prise</th><th>Cloud</th></tr>
+<tr><td>Free</td><td>5 de chaque</td><td>10 de chaque</td><td>1</td><td>Sans cloud</td></tr>
+<tr><td>Plus</td><td>250 spots / 200 espèces</td><td>500 de chaque</td><td>3</td><td>500 Mo</td></tr>
+<tr><td>Premium</td><td>Illimité</td><td>Illimité</td><td>8 + vidéo</td><td>2 Go</td></tr>
+</table></div>
+<p><strong>Plus</strong> ajoute la sauvegarde, le catalogue officiel, les groupes et les messages, les fonds de l'appli et 4 jours de prévisions de pêche, de météo et de marées. <strong>Premium</strong> ajoute tout sans limites, la vidéo, les filtres avancés, les compagnons (envoyer prises, spots et espèces), la création de groupes et de sorties, les statistiques avancées, la carte des prises publiques, les alertes de conditions, 8 jours de prévisions, l'organisation de votre Accueil et votre propre photo de fond.</p><p>Dès <strong>Plus</strong>, vous avez aussi votre <strong>profil public</strong>, et avec <strong>Premium</strong> vous choisissez les raccourcis du <strong>bouton central</strong> de la barre.</p>
+<p><strong>Plus et Premium sont des abonnements</strong>, mensuels ou annuels (l'annuel revient moins cher). Si vous n'avez jamais eu d'abonnement, le premier mois d'une formule mensuelle est gratuit (un seul essai par personne). Vous payez avec votre compte Google Play ou App Store ; l'abonnement se renouvelle automatiquement sauf si vous l'annulez au moins 24 heures avant la fin de la période, et si vous annulez, vous gardez votre formule jusqu'à la fin de la période payée. Vous pouvez passer directement de Free à Premium. Tout se trouve dans le menu de l'avatar &gt; <strong>Abonnement et forfait</strong>, où vous pouvez aussi gérer ou annuler votre abonnement et <strong>restaurer vos achats</strong> sur un nouveau téléphone.</p>
+<p>Hors connexion, l'appli respecte votre formule jusqu'à la date où se termine ce que vous avez payé ou reçu en cadeau (30 jours maximum sans vous connecter) ; dès qu'il y a du réseau, c'est le serveur qui décide.</p>
+</div>
+<div class="tarjeta">
+<h2 id="reglages">Réglages</h2>
+<p>Depuis le menu de votre avatar, vous ouvrez les Réglages, où vous pouvez changer :</p>
+<ul>
+<li>La <strong>langue</strong> et le <strong>thème</strong> (clair ou sombre) de l'appli.</li>
+<li><strong>Personnalisation des couleurs</strong> : couleur de l'en-tête et de la barre inférieure, icônes de la barre en blanc ou en noir (toutes les formules ; en mode sombre, elles passent en blanc toutes seules) et couleur des cartes (dès Plus). « Rétablir les couleurs d'origine » revient aux couleurs par défaut.</li>
+<li><strong>Fond de l'appli</strong> : fonds prédéfinis ou une couleur (dès Plus), ou votre propre photo de l'appareil photo ou de la galerie (dès Premium). Les fonds prédéfinis viennent de Pixabay.</li>
+<li><strong>Boutons du haut</strong> : ce qui s'affiche en haut de l'Accueil (la prévision du jour, Apprenez à utiliser Capturia et Quel poisson est-ce ?).</li>
+<li><strong>Organisation de l'écran d'accueil</strong> (Premium) : quels raccourcis s'affichent sur l'Accueil et dans quel ordre ; <strong>Rétablir</strong> revient à la grille habituelle. C'est enregistré sur ce téléphone.</li><li><strong>Bouton central de la barre</strong> (Premium) : les 5 raccourcis qui s’affichent en touchant le bouton central ; la position 3 est la grande. « Rétablir » remet ceux par défaut. Enregistré sur ce téléphone.</li>
+<li><strong>Ordre du menu latéral</strong> : faites glisser les sections du menu latéral dans l'ordre que vous voulez.</li>
+<li><strong>Actions sur les cartes</strong> : pour revoir dans les listes le crayon et la corbeille, ou les icônes d'envoi et de partage.</li>
+<li><strong>Envoi automatique</strong> vers le cloud (dès Plus). Si vous ne l'activez pas, vous pouvez enregistrer et récupérer votre copie à la main depuis le menu latéral &gt; Sauvegarde ou depuis l'Accueil.</li>
+<li><strong>Ma zone de pêche</strong> : la zone utilisée pour afficher les tailles minimales. Par défaut, elle est « Automatique », selon le pays et la région choisis au départ. Elle n'est enregistrée que sur ce téléphone.</li>
+<li><strong>Professionnels masqués</strong> : quels types de professionnels vous voyez et les professionnels que vous avez masqués, avec « Réafficher ».</li>
+<li><strong>Professionnels que vous suivez</strong> : qui vous suivez, avec « Ne plus suivre ».</li>
+</ul>
+<p><strong>Notifications</strong> : elles ont leur propre carte dans les Réglages (touchez-la pour la déplier), avec un <strong>interrupteur général</strong> et, en dessous, un interrupteur par type d'alerte. Tout est activé par défaut. Le téléphone vous prévient même quand Capturia est fermée quand <strong>commence votre meilleure heure de pêche</strong> (jours à 3★ ou plus sur votre spot principal des Prévisions) et, dès Plus, quand un compagnon vous envoie quelque chose (prise, spot, espèce ou grosse touche), que vous recevez un message privé ou une sortie, que quelqu'un vous ajoute comme compagnon ou vous invite dans un groupe, qu'une de vos espèces est vérifiée ou, avec Premium, qu'une de vos alertes se réalise ou va expirer. Dès Plus, vous choisissez lesquelles de ces alertes vous voulez recevoir ; ce choix est enregistré dans votre compte et vaut pour tous vos téléphones. <strong>Si vous coupez l'interrupteur général, vous ne recevez plus aucune alerte</strong>, pas même celle de la meilleure heure. Quand vous vous déconnectez, ce téléphone cesse de les recevoir. Les rappels d'expiration de Mes documents viennent du téléphone lui-même.</p>
+</div>
+<div class="tarjeta">
+<h2 id="a-propos-de-capturia">À propos de Capturia</h2>
+<p>Dans le menu de l'avatar (votre photo, en haut à droite) &gt; 🧭 À propos de Capturia (ou le bouton À propos de l'Accueil), vous trouvez la version installée, les nouveautés, la politique de confidentialité, les crédits et licences, et comment nous écrire, noter l'app ou la partager avec vos amis.</p>
+</div>
+<div class="tarjeta">
+<h2 id="questions-frequentes">Questions fréquentes</h2>
+<p><strong>Est-ce que je perds mes données si je supprime l'app ou si je change de téléphone ?</strong> Non, tant que vous avez votre copie dans le cloud : vos données sont d'abord enregistrées sur votre téléphone et, avec la sauvegarde, aussi dans le cloud. Sur un nouveau téléphone, connectez-vous et utilisez Récupérer les données de pêche (menu latéral &gt; Sauvegarde, ou le bouton de l'Accueil).</p>
+<p><strong>Si je supprime une prise déjà dans le cloud, est-elle supprimée là aussi ?</strong> Oui, si vous laissez cochée la case « Supprimer aussi dans le cloud » en confirmant la suppression.</p>
+<p><strong>Puis-je utiliser Capturia hors connexion ?</strong> Oui, pour enregistrer et consulter vos données. La synchronisation avec le cloud (envois, sauvegardes et suppressions en attente) se fait toute seule dès que la connexion revient.</p>
+<p><strong>Que signifie le ✅ sur une photo ?</strong> Que la photo a été prise avec l'appareil photo depuis Capturia au moment d'enregistrer la prise, et non importée de la galerie. Ce n'est pas une preuve absolue, mais c'est un bon signe que la photo est authentique.</p>
+</div>
 </main>
 
 <footer>

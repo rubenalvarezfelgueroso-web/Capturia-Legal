@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="capturia-manual-version" content="2026-12-01">
+<meta name="capturia-manual-version" content="2026-12-03">
 <title>Capturia-Benutzerhandbuch</title>
 <link rel="icon" href="/assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -133,6 +133,7 @@
   ol { margin: 6px 0; padding-inline-start: 22px; }
   .tabla-scroll { overflow-x:auto; }
   [dir="rtl"] th, [dir="rtl"] td { text-align: right; }
+  .solo-pro[hidden] { display: none !important; }
 </style>
 <style>/* barra-capturia */
 .cw-barra{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:12px;padding:8px 16px;background:#0b2f40;color:#f7f1e1;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
@@ -149,7 +150,7 @@
 
 <header>
   <h1>🎣 Capturia-Benutzerhandbuch</h1>
-  <p>Aktualisiert am 22. November 2026</p>
+  <p>Aktualisiert am 3. Dezember 2026</p>
   <nav class="idiomas"><a href="es.html" hreflang="es">Español</a> <a href="en.html" hreflang="en">English</a> <a href="fr.html" hreflang="fr">Français</a> <a href="it.html" hreflang="it">Italiano</a> <a href="pt.html" hreflang="pt">Português</a> <a href="de.html" hreflang="de" class="activo">Deutsch</a> <a href="ar.html" hreflang="ar">العربية</a></nav>
 </header>
 
@@ -157,329 +158,363 @@
      (con copia guardada para leerlo sin conexión). Generado a partir del manual en Claude Docs. -->
 <main id="contenido-manual">
 <div class="tarjeta">
-    <h2 id="indice">Inhalt</h2>
-    <ul class="indice">
-      <li><a href="#bienvenida">Willkommen</a></li>
-      <li><a href="#primeros-pasos">Erste Schritte</a></li>
-      <li><a href="#moverse-por-la-app">Durch die App navigieren</a></li>
-      <li><a href="#sitios">Angelplätze</a></li>
-      <li><a href="#mein-profil">Mein Profil</a></li>
-      <li><a href="#capturas">Fänge</a></li>
-      <li><a href="#bolos-y-grandes-picadas">Schneidertage und große Bisse</a></li>
-      <li><a href="#calendario">Kalender</a></li>
-      <li><a href="#especies">Arten</a></li>
-      <li><a href="#que-pez-es">Welcher Fisch ist das?</a></li>
-      <li><a href="#estadisticas">Erweiterte Statistiken</a></li>
-      <li><a href="#capturas-publicas">Öffentliche Fänge</a></li>
-      <li><a href="#planificando">Prognose, Wetter und Gezeiten</a></li>
-      <li><a href="#alertas">Alarme</a></li>
-      <li><a href="#aprendiendo">Knoten und Ratgeber</a></li>
-      <li><a href="#equipamiento">Ausrüstung</a></li>
-      <li><a href="#mis-documentos">Meine Dokumente</a></li>
-      <li><a href="#meine-anmerkungen">Meine Anmerkungen</a></li>
-      <li><a href="#companeros">Angelfreunde</a></li>
-      <li><a href="#planes">Tarife</a></li>
-      <li><a href="#ajustes">Einstellungen</a></li>
-      <li><a href="#acerca-de-capturia">Über Capturia</a></li>
-      <li><a href="#preguntas-frecuentes">Häufige Fragen</a></li>
-    </ul>
-  </div>
-
-  <div class="tarjeta">
-    <h2 id="bienvenida">Willkommen</h2>
-    <p>Capturia ist dein digitales Angeltagebuch: Erfasse deine Angelplätze, deine Fänge (mit Fotos, Gewicht und den Bedingungen des Tages) und auch die Tage, an denen nichts gebissen hat. Alles wird auf deinem Handy gespeichert und, wenn du möchtest, in der Cloud gesichert. Mit der Zeit wird daraus deine eigene Angelgeschichte: welche Art an welchem Platz am besten beißt, bei welcher Tide, bei welchem Wind.</p>
-    <p>Dieses Handbuch wird nach und nach erweitert, während die App wächst.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="primeros-pasos">Erste Schritte</h2>
-    <ol>
-      <li>Beim Öffnen der App wählst du die Sprache (vorgeschlagen wird die deines Handys; du kannst sie später in den Einstellungen ändern) und ob du <strong>schon ein Konto hast</strong> oder <strong>neu bist</strong>. Hast du schon ein Konto, meldest du dich mit <strong>Weiter mit Google</strong> oder mit deiner E-Mail an und kommst direkt zur Startseite.</li>
-      <li>Bist du neu, wählst du dein <strong>Angelgebiet</strong> von Hand (Kontinent, Land und in Spanien die autonome Region), wo du meistens angelst und das Aussehen der App (hell oder dunkel, jederzeit in den Einstellungen änderbar).</li>
-      <li>Wähle deinen <strong>Anglertyp</strong>: Küste, Fluss, Boot oder Speerfischen. Das Fangformular passt sich deiner Art zu angeln an (siehe Mein Profil).</li>
-      <li>Wähle deinen <strong>Benutzernamen</strong>: Die App prüft sofort, ob er frei ist. Einmal festgelegt, kann er nicht mehr geändert werden. Auf demselben Bildschirm gibst du dein Land und deine Stadt an und ob andere Angler dich finden sollen. Danach erstellst du dein Konto mit Google oder mit deiner E-Mail.</li>
-      <li>Dein Katalog startet mit fünf bereits geladenen Arten: Goldbrasse, Wolfsbarsch, Kalmar, Krake und Lachs.</li>
-      <li>Du startest im Free-Tarif. Deinen Tarif findest du im Avatar-Menü &gt; Abo und Tarif.</li>
-    </ol>
-  </div>
-  <div class="tarjeta">
-    <h2 id="moverse-por-la-app">Durch die App navigieren</h2>
-    <ul>
-      <li><strong>Startbildschirm</strong>: oben die heutige Prognose für deinen Hauptplatz und die Schaltflächen <strong>Lerne, Capturia zu nutzen</strong> und <strong>Welcher Fisch ist das?</strong> (blendest du unter Einstellungen &gt; Obere Schaltflächen aus). Darunter ein Raster mit Verknüpfungen zu dem, was du am meisten nutzt; was dein Tarif nicht enthält, hat ein Schloss. Mit Premium wählst du, welche Verknüpfungen du siehst und in welcher Reihenfolge: Halte eine gedrückt oder gehe zu Einstellungen &gt; Startbildschirm anordnen.</li>
-      <li><strong>Untere Leiste</strong> mit fünf Tasten. Vier öffnen ein Ausklappmenü mit ihren Optionen (tippe auf eine, um sie zu öffnen; Optionen mit ⌄ klappen auf), und die mittlere mit dem Capturia-Logo öffnet einen Fächer mit Schnellaktionen. Zum Schließen tippe daneben oder noch einmal auf dieselbe Taste. Der Reiter des Bildschirms, auf dem du bist, bleibt hervorgehoben.
+<h2 id="indice">Inhalt</h2>
+<ul class="indice">
+<li><a href="#bienvenida">Willkommen</a></li>
+<li><a href="#primeros-pasos">Erste Schritte</a></li>
+<li><a href="#moverse-por-la-app">Durch die App navigieren</a></li>
+<li><a href="#sitios">Angelplätze</a></li>
+<li><a href="#mein-profil">Mein Profil</a></li>
+<li><a href="#capturas">Fänge</a></li>
+<li><a href="#bolos-y-grandes-picadas">Schneidertage und große Bisse</a></li>
+<li><a href="#calendario">Kalender</a></li>
+<li><a href="#especies">Arten</a></li>
+<li><a href="#que-pez-es">Welcher Fisch ist das?</a></li>
+<li><a href="#estadisticas">Erweiterte Statistiken</a></li>
+<li><a href="#capturas-publicas">Öffentliche Fänge</a></li>
+<li><a href="#planificando">Prognose, Wetter und Gezeiten</a></li>
+<li><a href="#alertas">Alarme</a></li>
+<li><a href="#jornada">Angeltag</a></li>
+<li><a href="#aprendiendo">Knoten und Ratgeber</a></li>
+<li><a href="#equipamiento">Ausrüstung</a></li>
+<li><a href="#mis-documentos">Meine Dokumente</a></li>
+<li><a href="#meine-anmerkungen">Meine Anmerkungen</a></li>
+<li><a href="#companeros">Angelfreunde</a></li>
+<li><a href="#profesionales">Profis</a></li><li class="solo-pro" hidden=""><a href="#mi-ficha-profesional">🔧 Dein Profi-Profil</a></li>
+<li><a href="#planes">Tarife</a></li>
+<li><a href="#ajustes">Einstellungen</a></li>
+<li><a href="#acerca-de-capturia">Über Capturia</a></li>
+<li><a href="#preguntas-frecuentes">Häufige Fragen</a></li>
+</ul>
+</div>
+<div class="tarjeta">
+<h2 id="bienvenida">Willkommen</h2>
+<p>Capturia ist dein digitales Angeltagebuch: Erfasse deine Angelplätze, deine Fänge (mit Fotos, Gewicht und den Bedingungen des Tages) und auch die Tage, an denen nichts gebissen hat. Alles wird auf deinem Handy gespeichert und, wenn du möchtest, in der Cloud gesichert. Mit der Zeit wird daraus deine eigene Angelgeschichte: welche Art an welchem Platz am besten beißt, bei welcher Tide, bei welchem Wind.</p>
+<p>Dieses Handbuch wird nach und nach erweitert, während die App wächst.</p>
+</div>
+<div class="tarjeta">
+<h2 id="primeros-pasos">Erste Schritte</h2>
+<ol>
+<li>Beim Öffnen der App wählst du die Sprache (vorgeschlagen wird die deines Handys; du kannst sie später in den Einstellungen ändern) und ob du <strong>schon ein Konto hast</strong> oder <strong>neu bist</strong>. Hast du schon ein Konto, meldest du dich mit <strong>Weiter mit Google</strong> oder mit deiner E-Mail an und kommst direkt zur Startseite.</li>
+<li>Bist du neu, wählst du dein <strong>Angelgebiet</strong> von Hand (Kontinent, Land und in Spanien die autonome Region), wo du meistens angelst und das Aussehen der App (hell oder dunkel, jederzeit in den Einstellungen änderbar).</li>
+<li>Wähle deinen <strong>Anglertyp</strong>: Küste, Fluss, Boot oder Speerfischen. Das Fangformular passt sich deiner Art zu angeln an (siehe Mein Profil).</li>
+<li>Wähle deinen <strong>Benutzernamen</strong>: Die App prüft sofort, ob er frei ist. Einmal festgelegt, kann er nicht mehr geändert werden. Auf demselben Bildschirm gibst du dein Land und deine Stadt an und ob andere Angler dich finden sollen. Danach erstellst du dein Konto mit Google oder mit deiner E-Mail.</li>
+<li>Dein Katalog startet mit fünf bereits geladenen Arten: Goldbrasse, Wolfsbarsch, Kalmar, Krake und Lachs.</li>
+<li>Du startest im Free-Tarif. Deinen Tarif findest du im Avatar-Menü &gt; Abo und Tarif.</li>
+</ol>
+</div>
+<div class="tarjeta">
+<h2 id="moverse-por-la-app">Durch die App navigieren</h2>
+<ul>
+<li><strong>Startbildschirm</strong>: oben die heutige Prognose für deinen Hauptplatz und die Schaltflächen <strong>Lerne, Capturia zu nutzen</strong> und <strong>Welcher Fisch ist das?</strong> (blendest du unter Einstellungen &gt; Obere Schaltflächen aus). Darunter ein Raster mit Verknüpfungen zu dem, was du am meisten nutzt; was dein Tarif nicht enthält, hat ein Schloss. Mit Premium wählst du, welche Verknüpfungen du siehst und in welcher Reihenfolge: Halte eine gedrückt oder gehe zu Einstellungen &gt; Startbildschirm anordnen.</li>
+<li><strong>Untere Leiste</strong> mit fünf Tasten. Vier öffnen ein Ausklappmenü mit ihren Optionen (tippe auf eine, um sie zu öffnen; Optionen mit ⌄ klappen auf), und die mittlere mit dem Capturia-Logo öffnet einen Fächer mit Schnellaktionen. Zum Schließen tippe daneben oder noch einmal auf dieselbe Taste. Der Reiter des Bildschirms, auf dem du bist, bleibt hervorgehoben.
         <ul>
-          <li><strong>Mein Angeln</strong>: Meine Ausrüstung (Ruten, Rollen und Schnüre, Köder und Kunstköder sowie Sonstiges), Kalender, Schneider und große Bisse, Arten, Plätze und Fänge.</li>
-          <li><strong>Planen</strong>: Meine Alarme, Statistiken, Gezeitentabellen, Angelprognose, Wettervorhersage und Angeltag (demnächst).</li>
-          <li><strong>Capturia-Taste</strong> (Mitte): Start, Foto importieren, Neuer Fang (die große Taste), Welcher Fisch? und Öffentliches Konto (demnächst).</li>
-          <li><strong>Community</strong>: Meine Angelfreunde, Nachrichten, Gruppen ansehen, Gruppen suchen, Gruppen erstellen und Treffen.</li>
-          <li><strong>Profis</strong>: Guide, Influencer, Reparaturen, Handwerker und Angelgeschäft (in Vorbereitung).</li>
-        </ul>
+<li><strong>Mein Angeln</strong>: Meine Ausrüstung (Ruten, Rollen und Schnüre, Köder und Kunstköder sowie Sonstiges), Kalender, Schneider und große Bisse, Arten, Plätze und Fänge.</li>
+<li><strong>Planen</strong>: Meine Alarme, Statistiken, Gezeitentabellen, Fischaktivität, Wetter &amp; Meer und Angeltag.</li>
+<li><strong>Capturia-Taste</strong> (Mitte): ein Fächer mit 5 Verknüpfungen. Standardmäßig Start, Foto importieren, Neuer Fang (die große Taste), Welcher Fisch? und Öffentliches Profil. Mit Premium wählst du unter Einstellungen &gt; Mittlere Taste der Leiste, welche erscheinen.</li>
+<li><strong>Community</strong>: Meine Angelfreunde, Mein öffentliches Profil, Nachrichten, Gruppen ansehen, Gruppen suchen, Gruppen erstellen und Treffen.</li>
+<li><strong>Profis</strong>: Guide, Speerfischen (Geschäfte für Speerfischen), Influencer, Reparaturen, Handwerker, Angelgeschäft und Meine Favoriten.</li>
+</ul>
         Optionen eines anderen Tarifs zeigen ihr Etikett (Plus oder Premium) und sagen dir beim Antippen, welcher Tarif sie enthält. Öffentliche Fänge und die Öffentliche Artenliste findest du unter den Verknüpfungen auf Start.</li>
-      <li><strong>Seitenmenü</strong> (☰), in aufklappbaren Bereichen (immer nur einer offen):
+<li><strong>Seitenmenü</strong> (☰), in aufklappbaren Bereichen (immer nur einer offen):
         <ul>
-          <li><strong>Deine Links</strong>: deine Lieblingswebsites, nur einen Tipp entfernt (Free 3, Plus 5 und Premium 8).</li>
-          <li><strong>Sicherung</strong>: deine Angeldaten in der Cloud sichern und wiederherstellen (ab Plus).</li>
-          <li><strong>Lernen</strong>: Knoten Schritt für Schritt und Angel-Ratgeber.</li>
-          <li><strong>Hilfe</strong>: häufige Fragen und dieses Handbuch.</li>
-        </ul>
+<li><strong>Deine Links</strong>: deine Lieblingswebsites, nur einen Tipp entfernt (Free 3, Plus 5 und Premium 8).</li>
+<li><strong>Sicherung</strong>: deine Angeldaten in der Cloud sichern und wiederherstellen (ab Plus).</li>
+<li><strong>Lernen</strong>: Knoten Schritt für Schritt und Angel-Ratgeber.</li>
+<li><strong>Hilfe</strong>: häufige Fragen und dieses Handbuch.</li>
+</ul>
         Die Reihenfolge der Bereiche änderst du unter Einstellungen &gt; Reihenfolge des Seitenmenüs. Oben hast du eine Verknüpfung zu 🏠 Start.</li>
-      <li><strong>Avatar-Menü</strong> (dein Foto, oben rechts): 🏠 Start, Mein Profil, Einstellungen, Abo und Tarif, Meine Dokumente, Meine Anmerkungen, Über Capturia sowie Abmelden.</li>
-    </ul>
-  </div>
-  <div class="tarjeta">
-    <h2 id="mein-profil">Mein Profil</h2>
-    <p>Dein Profil ist deine Visitenkarte in Capturia. Du findest es im Avatar-Menü (dein Foto, oben rechts) &gt; <strong>Mein Profil</strong>.</p>
-    <ul>
-      <li><strong>Foto</strong>: Tippe darauf, um eins mit der Kamera aufzunehmen, eins aus der Galerie zu wählen oder es zu löschen. Darunter siehst du deinen aktuellen Tarif.</li>
-      <li><strong>E-Mail und Benutzername</strong>: Deine E-Mail ist verborgen; tippe darauf und bestätige mit Fingerabdruck, Face ID oder Displaysperre, um sie zu sehen. Der Benutzername ist einzigartig, über ihn finden dich andere, und er lässt sich nicht ändern.</li>
-      <li><strong>Anglertyp</strong>: Tippe auf dein <strong>Hauptprofil</strong> (Küste, Fluss, Boot oder Speerfischen), mit dem deine neuen Fänge starten, und markiere darunter die <strong>anderen Arten</strong>, auf die du angelst, damit du sie bei jedem Fang wählen kannst. Es wird sofort gespeichert. Änderst du das Hauptprofil, wandert das bisherige zu den „anderen Arten“.</li>
-      <li><strong>Meine Gegend</strong>: dein Land und deine Stadt oder dein Ort. Unten auf der Karte entscheidet der Schalter <strong>Für andere Benutzer sichtbar</strong>, ob andere dich über Angelfreunde &gt; Nach Gegend suchen finden können.</li>
-      <li><strong>Mein Konto löschen</strong>: ganz unten im Profil. Zur Bestätigung tippst du LÖSCHEN ein. Dein Konto und alles, was du in der Cloud hast, werden endgültig gelöscht.</li>
-    </ul>
-  </div>
-  <div class="tarjeta">
-    <h2 id="sitios">Angelplätze</h2>
-    <p>Ein Angelplatz ist ein Ort, an dem du angelst: ein Stausee, ein Flussabschnitt, ein Strand. Tippe unter Plätze auf <strong>+ Neu</strong> und fülle aus:</p>
-    <ul>
-      <li><strong>Name</strong> und <strong>Art des Platzes</strong> (Stausee, Fluss, Meer usw.).</li>
-      <li><strong>Foto</strong>, optional.</li>
-      <li><strong>Standort</strong>: deine aktuelle GPS-Position oder ein Punkt, den du auf der Karte markierst.</li>
-      <li><strong>Sichtbarkeit</strong>: öffentlich oder privat. Einen öffentlichen Platz kann jeder sehen, der einen dort gemachten Fang von dir erhält; einen privaten nicht.</li>
-    </ul>
-    <p>Jeder Angelplatz zeigt, wie viele Fänge und Schneidertage du dort erfasst hast. Tippe auf die Karte, um <strong>Angelplatz ansehen</strong> zu öffnen: Oben findest du <strong>Bearbeiten</strong>, <strong>Löschen</strong> und <strong>✈️ Senden</strong> (Premium-Tarif), unten die Koordinaten und <strong>In Karten öffnen</strong>, um hinzufinden. Zwei Angelplätze mit demselben Namen sind nicht möglich: Wiederholst du einen, bittet dich die App, ihn zu ändern. Löschst du einen Angelplatz mit Fängen, Schneidertagen oder großen Bissen, werden diese nicht gelöscht: Sie bleiben ohne Angelplatz, als ausstehend markiert, und du kannst ihnen später einen anderen zuweisen. Mit der <strong>Lupe</strong> neben „Alle Angelplätze“ suchst du einen Angelplatz beim Tippen nach seinem Namen.</p>
-    <p><strong>Eigene Typen ★</strong> (ab dem Plus-Plan): Wenn keiner der Typen von Capturia passt, tippe bei der Typauswahl auf <strong>+ Neu</strong> und gib deinen eigenen ein (zum Beispiel „Buhne“). Er erscheint mit ★ neben den üblichen, wird mit deinen Daten und in deiner Cloud-Kopie gespeichert und zählt in den Statistiken. Mit <strong>Meine Platztypen</strong> in derselben Auswahl benennst du sie um oder löschst sie; wenn du einen löschst, wechseln die Angelplätze, die ihn nutzten, zu „Sonstiges“. Wenn du einem Angelfreund einen Angelplatz sendest, kommt sein eigener Typ mit dem Namen bei ihm an.</p>
-  <p><strong>Aus Google Maps importieren</strong>: Halte in Google Maps den Punkt gedrückt, an dem du angelst (oder öffne einen Ort), tippe auf <strong>Teilen</strong> und wähle Capturia. <strong>Neuer Angelplatz</strong> öffnet sich mit bereits ausgefülltem Namen und Standort: Wähle den Typ und tippe auf Angelplatz erstellen. Im Formular des Angelplatzes kannst du auch einen deiner in Maps gespeicherten Orte auswählen. So speicherst du Angelplätze, die du auf der Karte gesehen hast, ohne hinfahren zu müssen.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="capturas">Fänge</h2>
-    <p>Tippe unter Fänge auf <strong>+🎣</strong> neben der Suche (oder über die Capturia-Taste in der Mitte der unteren Leiste &gt; Neuer Fang), um einen Fisch zu erfassen. Du kannst hinzufügen:</p>
-    <ul>
-      <li><strong>Art</strong> und <strong>Angelplatz</strong> (Pflichtfelder), <strong>Gewicht</strong> und <strong>Länge</strong>.</li>
-      <li><strong>Angelart</strong>: Jeder neue Fang startet mit dem Hauptprofil aus Mein Profil; hast du dort weitere Arten zu angeln markiert, kannst du sie oben für diesen Fang ändern. Je nach Angelart ändern sich die Techniken und Daten:
+<li><strong>Avatar-Menü</strong> (dein Foto, oben rechts): 🏠 Start, Mein Profil, 🔧 Mein Profi-Profil, App-Einstellungen, Abo und Tarif, Meine Dokumente, Meine Anmerkungen, Über Capturia sowie Abmelden.</li>
+</ul>
+</div>
+<div class="tarjeta">
+<h2 id="mein-profil">Mein Profil</h2>
+<p>Dein Profil ist deine Visitenkarte in Capturia. Du findest es im Avatar-Menü (dein Foto, oben rechts) &gt; <strong>Mein Profil</strong>.</p>
+<ul>
+<li><strong>Foto</strong>: Tippe darauf, um eins mit der Kamera aufzunehmen, eins aus der Galerie zu wählen oder es zu löschen. Darunter siehst du deinen aktuellen Tarif.</li>
+<li><strong>E-Mail und Benutzername</strong>: Deine E-Mail ist verborgen; tippe darauf und bestätige mit Fingerabdruck, Face ID oder Displaysperre, um sie zu sehen. Der Benutzername ist einzigartig, über ihn finden dich andere, und er lässt sich nicht ändern.</li>
+<li><strong>Anglertyp</strong>: Tippe auf dein <strong>Hauptprofil</strong> (Küste, Fluss, Boot oder Speerfischen), mit dem deine neuen Fänge starten, und markiere darunter die <strong>anderen Arten</strong>, auf die du angelst, damit du sie bei jedem Fang wählen kannst. Es wird sofort gespeichert. Änderst du das Hauptprofil, wandert das bisherige zu den „anderen Arten“.</li>
+<li><strong>Meine Gegend</strong>: dein Land und deine Stadt oder dein Ort. Unten auf der Karte entscheidet der Schalter <strong>Für andere Benutzer sichtbar</strong>, ob andere dich über Angelfreunde &gt; Nach Gegend suchen finden können.</li>
+<li><strong>Profi, der dir Capturia empfohlen hat</strong>: Wenn dir ein Angelgeschäft, ein Guide oder ein anderer Profi von Capturia erzählt hat, wähle seine Art im Ausklappmenü und suche ihn unter den Profis dieser Art. Du kannst nur einmal mit einem Profi verknüpft werden.</li>
+<li><strong>Mein Konto löschen</strong>: ganz unten im Profil. Zur Bestätigung tippst du LÖSCHEN ein. Dein Konto und alles, was du in der Cloud hast, werden endgültig gelöscht.</li>
+</ul>
+</div>
+<div class="tarjeta">
+<h2 id="sitios">Angelplätze</h2>
+<p>Ein Angelplatz ist ein Ort, an dem du angelst: ein Stausee, ein Flussabschnitt, ein Strand. Tippe unter Plätze auf <strong>+ Neu</strong> und fülle aus:</p>
+<ul>
+<li><strong>Name</strong> und <strong>Art des Platzes</strong> (Stausee, Fluss, Meer usw.).</li>
+<li><strong>Foto</strong>, optional.</li>
+<li><strong>Standort</strong>: deine aktuelle GPS-Position oder ein Punkt, den du auf der Karte markierst.</li>
+<li><strong>Sichtbarkeit</strong>: öffentlich oder privat. Einen öffentlichen Platz kann jeder sehen, der einen dort gemachten Fang von dir erhält; einen privaten nicht.</li>
+</ul>
+<p>Jeder Angelplatz zeigt, wie viele Fänge und Schneidertage du dort erfasst hast. Tippe auf die Karte, um <strong>Angelplatz ansehen</strong> zu öffnen: Oben findest du <strong>Bearbeiten</strong>, <strong>Löschen</strong> und <strong>✈️ Senden</strong> (Premium-Tarif), unten die Koordinaten und <strong>In Karten öffnen</strong>, um hinzufinden. Zwei Angelplätze mit demselben Namen sind nicht möglich: Wiederholst du einen, bittet dich die App, ihn zu ändern. Löschst du einen Angelplatz mit Fängen, Schneidertagen oder großen Bissen, werden diese nicht gelöscht: Sie bleiben ohne Angelplatz, als ausstehend markiert, und du kannst ihnen später einen anderen zuweisen. Mit der <strong>Lupe</strong> neben „Alle Angelplätze“ suchst du einen Angelplatz beim Tippen nach seinem Namen.</p>
+<p><strong>Eigene Typen ★</strong> (ab dem Plus-Plan): Wenn keiner der Typen von Capturia passt, tippe bei der Typauswahl auf <strong>+ Neu</strong> und gib deinen eigenen ein (zum Beispiel „Buhne“). Er erscheint mit ★ neben den üblichen, wird mit deinen Daten und in deiner Cloud-Kopie gespeichert und zählt in den Statistiken. Mit <strong>Meine Platztypen</strong> in derselben Auswahl benennst du sie um oder löschst sie; wenn du einen löschst, wechseln die Angelplätze, die ihn nutzten, zu „Sonstiges“. Wenn du einem Angelfreund einen Angelplatz sendest, kommt sein eigener Typ mit dem Namen bei ihm an.</p>
+<p><strong>Aus Google Maps importieren</strong>: Halte in Google Maps den Punkt gedrückt, an dem du angelst (oder öffne einen Ort), tippe auf <strong>Teilen</strong> und wähle Capturia. <strong>Neuer Angelplatz</strong> öffnet sich mit bereits ausgefülltem Namen und Standort: Wähle den Typ und tippe auf Angelplatz erstellen. Im Formular des Angelplatzes kannst du auch einen deiner in Maps gespeicherten Orte auswählen. So speicherst du Angelplätze, die du auf der Karte gesehen hast, ohne hinfahren zu müssen.</p>
+</div>
+<div class="tarjeta">
+<h2 id="capturas">Fänge</h2>
+<p>Tippe unter Fänge auf <strong>+🎣</strong> neben der Suche (oder über die Capturia-Taste in der Mitte der unteren Leiste &gt; Neuer Fang), um einen Fisch zu erfassen. Du kannst hinzufügen:</p>
+<ul>
+<li><strong>Art</strong> und <strong>Angelplatz</strong> (Pflichtfelder), <strong>Gewicht</strong> und <strong>Länge</strong>.</li>
+<li><strong>Angelart</strong>: Jeder neue Fang startet mit dem Hauptprofil aus Mein Profil; hast du dort weitere Arten zu angeln markiert, kannst du sie oben für diesen Fang ändern. Je nach Angelart ändern sich die Techniken und Daten:
         <ul>
-          <li><strong>Küste</strong>: Techniken vom Ufer (Brandungsangeln, Spinnfischen, Rockfishing…), Tiefe und Wurfweite.</li>
-          <li><strong>Fluss</strong>: keine Gezeiten und kein Wellengang; stattdessen die Karte <strong>Wasserbedingungen</strong> (Art des Abschnitts, Abfluss und Wassertemperatur).</li>
-          <li><strong>Boot</strong>: Techniken vom Boot (vor Anker, Driften, Schleppangeln, Jigging…), Tiefe, Wassertemperatur und der Stand deiner Bordpapiere laut Meine Dokumente. In Spanien kommt die Karte <strong>Dokumente und PescaREC</strong> hinzu: Binnen- oder Außengewässer, ob es in einem Meeresschutzgebiet war und ob du den Fang schon in PescaREC gemeldet hast.</li>
-          <li><strong>Speerfischen</strong>: ohne Köder, Kunstköder und Kästchen „Zurückgesetzt“; du trägst Tiefe, Sicht, Wassertemperatur, Strömung ein und ob du vom Ufer oder vom Boot aus ins Wasser gegangen bist.</li>
-        </ul>
+<li><strong>Küste</strong>: Techniken vom Ufer (Brandungsangeln, Spinnfischen, Rockfishing…), Tiefe und Wurfweite.</li>
+<li><strong>Fluss</strong>: keine Gezeiten und kein Wellengang; stattdessen die Karte <strong>Wasserbedingungen</strong> (Art des Abschnitts, Abfluss und Wassertemperatur).</li>
+<li><strong>Boot</strong>: Techniken vom Boot (vor Anker, Driften, Schleppangeln, Jigging…), Tiefe, Wassertemperatur und der Stand deiner Bordpapiere laut Meine Dokumente. In Spanien kommt die Karte <strong>Dokumente und PescaREC</strong> hinzu: Binnen- oder Außengewässer, ob es in einem Meeresschutzgebiet war und ob du den Fang schon in PescaREC gemeldet hast.</li>
+<li><strong>Speerfischen</strong>: ohne Köder, Kunstköder und Kästchen „Zurückgesetzt“; du trägst Tiefe, Sicht, Wassertemperatur, Strömung ein und ob du vom Ufer oder vom Boot aus ins Wasser gegangen bist.</li>
+</ul>
         Bei allen Angelarten außer Speerfischen kannst du <strong>Zurückgesetzt</strong> markieren, wenn du den Fisch wieder ins Wasser gesetzt hast. Beim Wechsel der Angelart wird die gewählte Technik gelöscht.</li>
-      <li><strong>Mindestmaß</strong>: Sind Art und Angelplatz gewählt, siehst du unter der Länge das Mindestmaß dieses Gebiets, rot, wenn dein Fisch darunter liegt (siehe Arten).</li>
-      <li><strong>Fotos oder Video</strong> des Fangs.</li>
-      <li><strong>Mehrfachfang</strong>: Wenn du mehrere Fische auf einmal gefangen hast, erfasse sie als einen Eintrag; dann gibst du statt der Länge die <strong>Anzahl</strong> an.</li>
-      <li><strong>Kunstköder und Naturköder</strong> (unter der Anzahl bzw. Länge): wähle die verwendeten aus deiner Ausrüstungsliste. Beides ist optional; hast du noch keine angelegt, weist dich das Feld darauf hin, das unter Ausrüstung zu tun.</li>
-      <li><strong>Bedingungen des Tages</strong>: Mit der Wetter-Schaltfläche werden ausgehend vom Angelplatz oder deinem Standort das Wetter (Wind, Regen, Bewölkung und Mondphase) und das Meer (Seegang, Dünung und ihre Richtung, Wellenperiode, Gezeit und Gezeitentyp) automatisch ausgefüllt. Klarheit und Farbe des Wassers trägst du selbst ein, und du kannst jeden Wert korrigieren. Alles ist optional, aber je mehr du ausfüllst, desto nützlicher wird dein Verlauf mit der Zeit.</li>
-      <li><strong>Anmerkungen</strong> (am Ende, vor der Sichtbarkeit): was du dir zu diesem Fang merken willst (wie er gebissen hat, die Montage, was du ändern würdest…). Das ist <strong>immer privat</strong>: Nur du siehst es, auch wenn der Fang für deine Angelfreunde sichtbar ist oder auf die Karte geht, und es geht weder beim Senden noch beim Teilen mit. Es erscheint auch in Meine Anmerkungen.</li>
-      <li><strong>Sichtbarkeit</strong> mit vier Stufen, die du jederzeit ändern kannst:
+<li><strong>Mindestmaß</strong>: Sind Art und Angelplatz gewählt, siehst du unter der Länge das Mindestmaß dieses Gebiets, rot, wenn dein Fisch darunter liegt (siehe Arten).</li>
+<li><strong>Fotos oder Video</strong> des Fangs.</li>
+<li><strong>Mehrfachfang</strong>: Wenn du mehrere Fische auf einmal gefangen hast, erfasse sie als einen Eintrag; dann gibst du statt der Länge die <strong>Anzahl</strong> an.</li>
+<li><strong>Kunstköder und Naturköder</strong> (unter der Anzahl bzw. Länge): wähle die verwendeten aus deiner Ausrüstungsliste. Beides ist optional; hast du noch keine angelegt, weist dich das Feld darauf hin, das unter Ausrüstung zu tun.</li>
+<li><strong>Bedingungen des Tages</strong>: Mit der Wetter-Schaltfläche werden ausgehend vom Angelplatz oder deinem Standort das Wetter (Wind, Regen, Bewölkung und Mondphase) und das Meer (Seegang, Dünung und ihre Richtung, Wellenperiode, Gezeit und Gezeitentyp) automatisch ausgefüllt. Klarheit und Farbe des Wassers trägst du selbst ein, und du kannst jeden Wert korrigieren. Alles ist optional, aber je mehr du ausfüllst, desto nützlicher wird dein Verlauf mit der Zeit.</li>
+<li><strong>Anmerkungen</strong> (am Ende, vor der Sichtbarkeit): was du dir zu diesem Fang merken willst (wie er gebissen hat, die Montage, was du ändern würdest…). Das ist <strong>immer privat</strong>: Nur du siehst es, auch wenn der Fang für deine Angelfreunde sichtbar ist oder auf die Karte geht, und es geht weder beim Senden noch beim Teilen mit. Es erscheint auch in Meine Anmerkungen.</li>
+<li><strong>Sichtbarkeit</strong> mit vier Stufen, die du jederzeit ändern kannst:
         <ul>
-          <li><strong>Privat</strong>: Nur du siehst den Fang. So wird jeder neue Fang angelegt.</li>
-          <li><strong>Angelfreunde</strong>: Die Angelfreunde aus Meine Angelfreunde sehen ihn. Sie sehen Foto, Art und Gewicht; wenn du diese Stufe wählst, fragt Capturia, was du noch zeigen möchtest (Datum und Uhrzeit, Angelplatz, Länge, Wetter und Meer, Köder und Kunstköder, weitere Fotos).</li>
-          <li><strong>Öffentlich (Karte)</strong>: Er fließt anonym in die Karte Öffentliche Fänge ein; niemand weiß, dass er von dir ist, und deine Angelfreunde sehen ihn nicht. Gesendet werden nur Art, Gewicht, Ort, Datum und Uhrzeit, ohne Fotos und Video.</li>
-          <li><strong>Angelfreunde und öffentlich</strong>: beides zugleich.</li>
-        </ul>
+<li><strong>Privat</strong>: Nur du siehst den Fang. So wird jeder neue Fang angelegt.</li>
+<li><strong>Angelfreunde</strong>: Die Angelfreunde aus Meine Angelfreunde sehen ihn. Sie sehen Foto, Art und Gewicht; wenn du diese Stufe wählst, fragt Capturia, was du noch zeigen möchtest (Datum und Uhrzeit, Angelplatz, Länge, Wetter und Meer, Köder und Kunstköder, weitere Fotos).</li>
+<li><strong>Öffentlich (Karte)</strong>: Er fließt anonym in die Karte Öffentliche Fänge ein; niemand weiß, dass er von dir ist, und deine Angelfreunde sehen ihn nicht. Gesendet werden nur Art, Gewicht, Ort, Datum und Uhrzeit, ohne Fotos und Video.</li>
+<li><strong>Angelfreunde und öffentlich</strong>: beides zugleich.</li>
+</ul>
         Für die Karte braucht der Fang einen Angelplatz mit Standort, Datum, Uhrzeit und Gewicht; fehlt etwas, sagt dir Capturia, was. Fänge für Angelfreunde oder für die Karte werden in die Cloud hochgeladen, auch wenn das automatische Hochladen aus ist.</li>
-    </ul>
-    <p>Die Leiste oben unter Fänge hat zwei Zeilen. In der ersten filterst du nach <strong>Art</strong> oder <strong>Angelplatz</strong>, und über <strong>+ Filter</strong> kommst du zu den erweiterten Filtern (Datum, Gewicht, Fangart, Kunstköder, Köder und bestimmte Bedingungen), verfügbar ab dem Premium-Tarif. In der zweiten findest du die <strong>Suche</strong>, die beim Tippen nach dem Namen der Art filtert, die Schaltfläche <strong>+🎣</strong> zum Erfassen eines Fangs und die Schaltfläche <strong>👥🎣</strong> für die Fänge deiner Angelfreunde.</p>
-    <p>Die Fänge deiner Angelfreunde werden <strong>nie mit deinen gemischt</strong>, so kannst du deine Liste jedem zeigen. Um sie zu sehen, tippe auf <strong>👥🎣</strong>: Ihr Rand wird rot und die Liste zeigt nur Fänge deiner Angelfreunde. Die, die dir geschickt wurden und die du gespeichert hast, haben einen <strong>roten Rand links</strong>; die öffentlichen deiner Angelfreunde (ab Premium) einen <strong>hellblauen Rand</strong> und den Namen dessen, der sie erfasst hat. Tippe erneut auf die Schaltfläche, um wieder deine zu sehen. Fänge von Angelfreunden kannst du ansehen (und die empfangenen löschen), aber nicht bearbeiten oder weiterleiten.</p>
-    <p>Bei deinen Fängen bedeutet <strong>👥 Mit Angelfreunden geteilt</strong>, dass deine Angelfreunde ihn sehen (Sichtbarkeit Angelfreunde oder Angelfreunde und öffentlich), und <strong>✅ Auf der Karte veröffentlicht</strong>, dass er auf der Karte der öffentlichen Fänge erscheint. Bei den Fängen deiner Angelfreunde zeigen öffentliche <strong>Veröffentlicht von</strong> mit dem Namen dessen, der ihn erfasst hat, und empfangene <strong>Gesendet von</strong>. Hat dir ein Angelfreund einen Fang gesendet, den er auch veröffentlicht hat, erscheint er nur einmal, mit „Gesendet von … · auch veröffentlicht“. In <strong>+ Filter</strong> kannst du in der Karte <strong>👥 Angelfreunde</strong> ankreuzen, von welchen Angelfreunden du Fänge sehen willst; ohne Haken siehst du die von allen. Wenn du einen Fang sendest, geht er mit seinem Köder (und dessen Typ, auch einem eigenen) mit.</p>
-    <h3>In sozialen Netzwerken teilen</h3>
-    <p>Zeig deine Fänge auf WhatsApp, Instagram, Facebook oder wo du willst – mit einem Bild, das Capturia für dich vorbereitet. Halte in der Liste die Karte des Fangs gedrückt (oder tippe auf ⋮) und wähle <strong>Teilen</strong>; in einem geöffneten Fang nutzt du die Teilen-Schaltfläche oben neben Senden. Du wählst, wie das Bild aussieht:</p>
-    <ul>
-      <li><strong>Nur das Foto</strong>: so wie es ist, mit einem kleinen Capturia-Zeichen in einer Ecke. Aus dem geöffneten Fang werden alle seine Fotos geteilt.</li>
-      <li><strong>Foto mit meinen Daten</strong>: das Titelfoto mit einem Streifen darunter mit Art, Gewicht, Länge und Datum, dem Siegel für verifizierte Fotos, falls vorhanden, und einem QR-Code zum Herunterladen von Capturia.</li>
-      <li><strong>Story</strong>: dieselbe Karte im Hochformat für Storys und Status. Den Text oben („Petri Heil! 🎣“) kannst du ändern oder leer lassen.</li>
-    </ul>
-    <p>Der Angelplatz erscheint nur, wenn du ihn markierst: Dein Angelplatz gehört dir. Das Zeichen „Erstellt mit Capturia“ und der QR-Code sind immer dabei; mit Premium kannst du sie entfernen. Die Bilder gehen ohne den GPS-Standort des Fotos raus, und wer sie sieht, kann den QR-Code scannen, um zu capturia.es zu kommen.</p>
-    <h3>Verifizierte Fotos ✅</h3>
-    <p>Wenn du einem Fang ein Foto hinzufügst, fragt Capturia, ob du jetzt <strong>ein Foto aufnehmen</strong> oder <strong>eines aus der Galerie wählen</strong> möchtest. Fotos, die du in diesem Moment mit der Kamera aus Capturia aufnimmst, sind <strong>verifiziert</strong>: Sie tragen im Fang das Abzeichen ✅ und die Karte zeigt „Verifiziertes Foto“. Fotos aus der Galerie (und aus „Aus meiner Galerie importieren“) erhalten kein Abzeichen, da sie von überall stammen oder bearbeitet sein können. Wenn deine Angelfreunde wissen sollen, dass dein Fisch echt ist, mach das Foto aus Capturia.</p>
-    <h3>Einen Fang ansehen, bearbeiten oder löschen</h3>
-    <p>Tippe auf eine Karte, um <strong>Fang ansehen</strong> zu öffnen. Oben findest du <strong>Bearbeiten</strong>, <strong>Löschen</strong> und das Senden-Symbol. Wenn du auf Bearbeiten tippst, wird „Bearbeiten“ zu <strong>Speichern</strong> (aktiv, sobald du etwas änderst, auch Fotos, Titelbild oder Video) und „Löschen“ zu <strong>Abbrechen</strong> (verwirft die Änderungen). Arten und Angelplätze funktionieren genauso.</p>
-    <p>Beim Löschen entscheidet das Kästchen <strong>„Auch in der Cloud löschen“</strong> (standardmäßig aktiviert), ob auch deine Cloud-Kopie gelöscht wird, nicht nur die auf dem Handy. Bist du in dem Moment offline, warnt dich die App und erledigt es selbst, sobald du wieder online bist oder die App erneut öffnest. Das gilt auch für Angelplätze, Arten, Schneidertage und große Bisse.</p>
-    <p><strong>Mehrere auf einmal löschen</strong>: Halte eine Karte gedrückt (oder tippe auf ⋮) und wähle <strong>Mehrere löschen</strong>, die letzte Option im Menü. Der Bildschirm wechselt in den Auswahlmodus, diese Karte ist schon angehakt: Tippe die anderen an, die du willst, nutze <strong>Alle</strong>, um alle an- oder abzuhaken, und drücke den roten 🗑-Knopf mit der Zahl. Du bestätigst nur einmal, mit demselben Cloud-Kästchen, und sie werden nach denselben Regeln wie einzeln gelöscht. <strong>Abbrechen</strong> beendet den Auswahlmodus. Das gibt es bei Fängen, Arten (mit dem Kästchen „Auch ihre Fänge löschen“: ohne Haken werden Arten mit Fängen nicht gelöscht), Angelplätzen, Schneidertagen, Ködern und Kunstködern und dem Rest der Ausrüstung.</p>
-    <h3>Meine Fänge importieren</h3>
-    <p>Hast du in deiner Galerie Fotos von Fischen aus der Zeit vor Capturia? Über die Capturia-Taste (Mitte der unteren Leiste) &gt; <strong>🖼️ Foto importieren</strong> (oder mit <strong>Teilen → Capturia</strong> aus der Galerie) wählst du die Fotos aus, und die App gruppiert sie nach Aufnahmezeit zu Fängen; vor dem Import kannst du sie trennen oder zusammenführen. Unter Android kannst du auch einen ganzen Ordner wählen. Importierte Fänge kommen ohne Platz und als <strong>ausstehend</strong> (gelber Rand in der Liste) an, bis du sie vervollständigst. Sie tragen kein ✅-Siegel und halten die Grenzen deines Tarifs ein.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="bolos-y-grandes-picadas">Schneidertage und große Bisse</h2>
-    <p>Nicht alles sind Fänge: Unter Schneider speicherst du auch die Tage, an denen nichts gebissen hat. Ein <strong>Schneidertag</strong> erfasst Datum, Angelplatz, Angelstunden und die Bedingungen des Tages, genau wie ein Fang, nur ohne Fisch. So erkennst du mit der Zeit, welche Bedingungen an welchem Platz nicht funktionieren.</p>
-    <p>Ein <strong>großer Biss</strong> ist der, der dir entwischt ist: Du hast den Ruck gespürt oder die Schnur ist gerissen, aber der Fisch kam nicht raus. Du kannst eintragen, welche Arten du vermutest und ob die Schnur gerissen ist. Beides wird im selben Bildschirm erfasst, mit dem Schalter für große Bisse, und die Liste lässt sich mit <strong>Alle / Schneider / Bisse</strong> filtern.</p>
-    <p>Bei einem Schneidertag kannst du die <strong>Art</strong> angeben, auf die du aus warst; wählst du keine, bleibt <strong>Alle</strong> stehen. Oben in der Liste, neben dem Filter <strong>Plätze</strong>, gibt es den Filter <strong>Arten</strong>: Er zeigt die Schneidertage dieser Art (und die mit „Alle“) sowie die großen Bisse, bei denen du sie als vermutete Art markiert hast. Einen neuen erfasst du mit der Schaltfläche <strong>+ 👎</strong>.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="calendario">Kalender</h2>
-    <p>Der <strong>Kalender</strong> (untere Leiste &gt; Mein Angeln) öffnet eine Monatsansicht mit einem farbigen Punkt für jeden Tag, an dem du etwas erfasst hast: Fänge, Schneidertage und große Bisse. Wische nach links oder rechts, um den Monat zu wechseln. Tippe auf einen Tag, um zu sehen, was du eingetragen hast, und den Eintrag schreibgeschützt zu öffnen.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="especies">Arten</h2>
-    <p>Der Bildschirm Arten zeigt <strong>deinen Katalog</strong>: die Arten auf deinem Handy (die fünf vom Start, die du aus der öffentlichen Liste hinzufügst, und die du selbst anlegst). Jede Karte zeigt das Foto, den Typ, wie viele Fänge du hast und das <strong>Mindestmaß für dein Gebiet</strong>. Er wird je nach Einstellungen manuell oder automatisch mit deiner Kopie in der Cloud abgeglichen.</p>
-    <p>Nutze die <strong>Lupe</strong> neben „Alle Arten“, um nach deutschem oder wissenschaftlichem Namen zu suchen. Tippe auf eine Karte, um <strong>Art ansehen</strong> zu öffnen: Oben findest du <strong>Bearbeiten</strong>, <strong>Löschen</strong> und das Symbol zum Senden an einen Angelfreund. Beim Löschen einer Art erscheint derselbe Hinweis wie bei Angelplätzen und Fängen, mit der Option, sie auch in der Cloud zu löschen. Hat sie Fänge, werden diese mitgelöscht: Die App sagt dir, wie viele, und bittet dich, das Bestätigungswort einzugeben.</p>
-    <h3>Öffentliche Artenliste (offizieller Katalog)</h3>
-    <p>Das ist der offizielle Katalog von Capturia, vom Team geprüft und mit einem Foto jeder Art. Du findest ihn auf Start unter der Verknüpfung <strong>🐟 Offizieller Katalog</strong>, ab dem Plus-Tarif.</p>
-    <ul>
-      <li><strong>Gebiet</strong>: Die Liste wird nach Gebieten gefiltert (Europäischer Atlantik, Kantabrisches Meer, Mittelmeer …). Beim Öffnen ist deins ausgewählt; du kannst ein anderes oder „Alle Zonen“ wählen. Außerdem kannst du nach Namen suchen und nach Typ filtern.</li>
-      <li><strong>Mehr Infos</strong>: Tippe auf den Namen einer Art (oder den Pfeil ▾), um ihre Karte aufzuklappen, mit großem Foto, Namen, wissenschaftlichem Namen, Typ, Lebensraum und Mindestmaß. <strong>📖 Mehr erfahren</strong> öffnet das vollständige Porträt: Eckdaten, Erkennungsmerkmale, Lebensraum, Nahrung, Fortpflanzung, Angeltipps und eine Kuriosität. Gibt es noch kein Porträt, ist die Schaltfläche abgeblendet.</li>
-      <li><strong>Zu deinem Katalog hinzufügen</strong>: Tippe auf ⊕. Du bekommst deine eigene Kopie, die du jederzeit bearbeiten oder entfernen kannst. Arten, die du schon hast, erscheinen nicht; schalte „Auch die anzeigen, die ich schon habe“ ein, um sie mit ✓ zu sehen.</li>
-    </ul>
-    <p><strong>Offizielle Art oder eigene?</strong> Wenn die Art in der öffentlichen Liste steht, füge sie von dort hinzu: Sie kommt mit Foto, Namen in deiner Sprache, wissenschaftlichem Namen und Mindestmaßen pro Gebiet, die das Capturia-Team aktuell hält. Lege nur dann selbst eine an, wenn sie fehlt; machst du sie öffentlich, schlägst du sie für den Katalog vor und das Team prüft sie. Wählst du in einem Fang eine offizielle Art (auch mit Welcher Fisch ist das?), kommt sie automatisch in deinen Katalog, ohne Doppelung, falls du sie schon hattest. Ändert der Katalog das Foto einer Art, die du hast, bietet dir das Bearbeiten <strong>Offizielles Foto verwenden</strong> an: Dein Foto wird nie geändert, wenn du es nicht selbst wählst.</p>
-    <p>Wenn du eine Art von Hand anlegst und ihr Name zu einer im offiziellen Katalog passt, warnt dich die App: <strong>Offizielle nutzen</strong> fügt sie mit Foto, Mindestmaßen und Steckbrief zu deinen Arten hinzu, und <strong>Eigene anlegen</strong> macht mit deiner weiter. Schlägst du eine Art als öffentlich vor, die schon im Katalog war, sagt dir das Team Bescheid, statt sie zu prüfen.</p>
-    <h3>Mindestmaß je nach Gebiet</h3>
-    <p>Dieselbe Art kann je nach Fangort unterschiedliche Mindestmaße haben (zum Beispiel die Achselfleckbrasse: 17 cm allgemein und 25 cm im Kantabrischen Meer). Deshalb haben offizielle Arten ein Maß pro Gebiet, und das Porträt <strong>Mehr erfahren</strong> zeigt alle, deins hervorgehoben.</p>
-    <ul>
-      <li><strong>Dein Gebiet</strong> ergibt sich aus Land und Region, die du am Anfang gewählt hast. Du änderst es unter Einstellungen &gt; <strong>Mein Angelgebiet</strong>.</li>
-      <li><strong>In einem Fang</strong> siehst du unter der Länge das Mindestmaß des gewählten Angelplatzes (sein Gebiet wird aus seinem Standort berechnet). Liegen Länge oder Gewicht darunter, wird der Hinweis rot.</li>
-      <li>Das Gebiet wird auf deinem Handy berechnet und nirgendwohin gesendet.</li>
-    </ul>
-    <p>Die Maße sind nur Richtwerte: Prüfe immer die geltenden Vorschriften in deinem Gebiet. Selbst angelegte Arten haben nur ein Maß, das du eingibst.</p>
-    <p>Wie viele Arten du in deinem Katalog haben kannst, hängt von deinem Tarif ab (siehe Tarife). Die Namen des offiziellen Katalogs werden in deiner Sprache angezeigt, wenn es eine Übersetzung gibt; Arten, die du selbst anlegst, erscheinen so, wie du sie geschrieben hast.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="que-pez-es">Welcher Fisch ist das? KI-Bestimmung</h2>
-    <p>Einen Fisch gefangen und du weißt nicht, welcher es ist? Mach ein Foto und die KI sagt dir die Art. Das Werkzeug findest du auf der Startseite (Schaltfläche <strong>Welcher Fisch ist das?</strong>, die du unter Einstellungen &gt; Obere Schaltflächen ausblenden kannst), über die Capturia-Taste (Mitte der unteren Leiste) und in <strong>Neuer Fang</strong> und <strong>Neue Art</strong> neben dem Feld für die Art.</p>
-    <p>Mach ein Foto mit der Kamera oder wähle eines aus der Galerie und tippe auf <strong>Art bestimmen</strong>. Nach wenigen Sekunden siehst du bis zu 3 mögliche Arten, von der wahrscheinlichsten zur unwahrscheinlichsten, mit der Sicherheit in %, dein Foto neben dem des offiziellen Katalogs, die Merkmale, auf die sie achtet, und das ungefähre Mindestmaß deiner Region (prüfe es immer anhand der geltenden Vorschriften). Für bessere Ergebnisse: der ganze Fisch von der Seite, gutes Licht und gut sichtbare Flossen.</p>
-    <p>In einem Fang füllt <strong>Das ist er</strong> die Art aus und fügt sie, wenn sie aus dem offiziellen Katalog stammt, deinen Arten hinzu. Beim Anlegen einer Art füllt <strong>Diese Art verwenden</strong> Name, wissenschaftlichen Namen und Typ aus. Im eigenständigen Werkzeug kannst du das Ergebnis mit einem Freund <strong>teilen</strong>. Überzeugt es dich nicht, gibt dir <strong>Mit Google Lens probieren</strong> kostenlos eine zweite Meinung.</p>
-    <p>Bestimmungen pro Monat: Free 2, Plus 10 und Premium 50. Der Zähler wird jeden Monat zurückgesetzt, und schlägt eine Bestimmung wegen eines Fehlers fehl, wird sie nicht abgezogen. Das Foto wird verkleinert und ohne versteckte Daten (EXIF) nur zur Analyse gesendet und nicht gespeichert; für das Mindestmaß wird deine ungefähre Region verwendet, nie dein genauer Standort. Eine Internetverbindung ist nötig.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="estadisticas">Erweiterte Statistiken</h2>
-    <p>Die erweiterten Statistiken (nur <strong>Premium</strong>) werten deine Fänge aus und zeigen dir, wann und bei welchen Bedingungen du am meisten fängst. Du findest sie in der unteren Leiste &gt; Planen &gt; <strong>📊 Statistiken</strong> und unter der Verknüpfung auf Start.</p>
-    <p>Oben wählst du die Art (alle oder eine) und den Zeitraum (letztes Jahr, letzte 3 Jahre oder alles). Die <strong>Übersicht</strong> zeigt Anzahl der Fänge, verschiedene Angelplätze, Durchschnittsgewicht und größtes Gewicht, und <strong>Wann es am besten beißt</strong> sagt dir, was sich am häufigsten wiederholt (Uhrzeit, Mond, Gezeit, Wind…), sofern mindestens 3 Fänge diese Angabe haben.</p>
-    <p>Darunter siehst du die Fänge pro Monat (der beste Monat hervorgehoben), nach Tageszeit (Morgen 6–14 Uhr, Nachmittag 14–21 Uhr, Nacht 21–6 Uhr) und zwei aufklappbare Bereiche zu Wetter und Meer: Wind, Regen, Wolken, Mondphase, Seegang, Dünung, Wellenperiode, Gezeit, Klarheit und Farbe des Wassers. Je mehr Daten du bei deinen Fängen einträgst, desto genauer werden sie. Der Modus <strong>Alle Nutzer</strong> zeigt Statistiken zu den öffentlichen Fängen aller rund um deinen Standort, einen Punkt auf der Karte oder einen deiner Angelplätze (10 bis 100 km, nur Arten aus dem offiziellen Katalog). Die Daten sind anonym, ohne Namen oder genaue Punkte, und um sie zu sehen, musst du mindestens 3 öffentliche Fänge beitragen.</p>
-    <p><strong>Nach Platztyp</strong> und <strong>Nach Köder-Typ</strong> zeigen dir, wie viele Fänge du hast und ihr Durchschnittsgewicht je Typ (Strand, Felsen, Hafen…; Gummiköder, Jig, Wobbler…), einschließlich deiner eigenen Typen ★. Beim Köder-Typ zählen nur Fänge mit Köder.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="capturas-publicas">Öffentliche Fänge</h2>
-    <p>Eine Karte mit den öffentlichen Fängen aller Capturia-Angler, nach Gebieten gruppiert: welche Arten in jedem Gebiet gefangen werden, wie viele und mit welchem Durchschnittsgewicht. Du findest sie auf Start unter der Verknüpfung <strong>🌍 Öffentliche Fänge</strong>; sie gehört zu <strong>Premium</strong>.</p>
-    <ul>
-      <li><strong>Um sie zu sehen</strong>, musst du mindestens 3 öffentliche Fänge beigetragen haben: Stelle die Sichtbarkeit eines Fangs auf <strong>Öffentlich (Karte)</strong> oder <strong>Angelfreunde und öffentlich</strong>. Dafür braucht er einen Angelplatz mit Standort, Datum, Uhrzeit und Gewicht. Jeder Tarif kann beitragen.</li>
-      <li><strong>Zeitraum</strong>: Monat, 3 Monate, Jahr oder alles. <strong>Gebietsgröße</strong>: 10, 25, 50 oder 100 km.</li>
-      <li>Tippe auf ein Gebiet, um die Gesamtzahl und je Art die Anzahl der Fänge und das Durchschnittsgewicht zu sehen.</li>
-    </ul>
-    <p>Es ist immer anonym: Es erscheinen nur Gebiete mit mindestens 3 Fängen von 2 verschiedenen Anglern, und man sieht nie, wer gefangen hat, oder den genauen Punkt. Wenn du einen Fang beiträgst, behält Capturia eine anonyme Kopie (Art, Gewicht, Ort, Datum und Uhrzeit, ohne Fotos), auch wenn du ihn später löschst oder auf privat stellst.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="planificando">Prognose, Wetter und Gezeiten</h2>
-    <p>Der Reiter <strong>Planen</strong> in der unteren Leiste hilft dir zu entscheiden, wann und wohin du gehst. Du brauchst Plätze mit Standort (GPS oder Karte).</p>
-    <h3>🔮 Angelprognose</h3>
-    <p>Sie bewertet jede Stunde an deinen Plätzen von 0 bis 100 und kombiniert dafür Solunarzeiten, Sonnen- und Mondauf- und -untergang, Mondphase, Luftdruck, Wind und am Meer Gezeiten und Wellen. Oben wählst du Platz und Tag (jeder Tag mit seinen Sternen, von 1 bis 5); das Diagramm hat einen Balken pro Stunde und erklärt dir beim Antippen, was dafür und was dagegen spricht. Darunter stehen bis zu 3 hervorgehobene Zeitfenster und am Meer Hoch- und Niedrigwasser. Mit Premium lernt die Prognose zusätzlich aus deinen bisherigen Fängen an diesem Platz. Der zuletzt angesehene Platz wird dein Hauptplatz: Er erscheint auf der Karte des Startbildschirms und gilt für den Hinweis auf deine beste Stunde (Schalter unten auf dem Bildschirm).</p>
-    <h3>🌦️ Wettervorhersage</h3>
-    <p>Plane deinen Angeltag: Wähle Platz, Tag, Startzeit und Dauer, und du siehst eine Zusammenfassung (mittlerer Wind und Böen, Wellen, Wassertemperatur), Gefahrenhinweise (Gewitter, starke Böen, grobe See, Dünung, Nebel), den Regen mit dem längsten trockenen Fenster, die Gezeiten während deines Angeltags, das Wetter Stunde für Stunde und den Verlauf des Luftdrucks. Über 5 Tage hinaus ist es nur ein Trend. Die Wetter- und Meeresdaten stammen von Stormglass.</p>
-    <h3>🌊 Gezeitentabellen</h3>
-    <p>Für deine Angelplätze am Meer: jedes Hoch- und Niedrigwasser mit ungefährer Uhrzeit auf die Minute und Höhe, dazu Tidenhub und Kurve des Tages. Ist der Luftdruck niedrig oder hoch, zeigt dir die Tabelle, wie viele Zentimeter höher oder niedriger das Meer steht. Es sind die Gezeiten der nächstgelegenen Station (Stormglass), und an Küsten mit Gezeiten siehst du auch den <strong>Koeffizienten</strong>, der wie in den offiziellen Tafeln aus den Gezeiten von Brest berechnet wird. Es sind Richtwerte: Sie ersetzen nicht die offiziellen Gezeitentafeln des Hafens für die Navigation.</p>
-    <p>Vorhersagetage: <strong>Plus 4</strong> und <strong>Premium 8</strong> (Angeln, Wetter und Gezeiten). Mit Free siehst du, was jeder Bildschirm bietet und zu welchem Tarif er gehört.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="alertas">Bedingungsalarme</h2>
-    <p>Sag Capturia, welche See, welches Wetter und welche Gezeit du an einem deiner Plätze suchst, und du bekommst eine Benachrichtigung, auch bei geschlossener App, sobald die Vorhersage passt. Du findest sie in der unteren Leiste &gt; Planen &gt; <strong>🔔 Meine Alarme</strong> und in jedem Platz mit Standort (Karte <strong>Bedingungsalarme</strong>). Sie gehören zu <strong>Premium</strong>: bis zu 3 gleichzeitig aktiv.</p>
-    <ul>
-      <li><strong>Bedingungen</strong> (wähle nur, was dir wichtig ist): Wellenhöhe und -periode, Richtung der Dünung, Himmel (klar oder bewölkt), Regen (keiner, wenig oder viel), maximaler Wind und Gezeit (steigend, fallend, Hoch- oder Niedrigwasser ±1 h). An Flüssen, Stauseen und Seen gibt es keine Meeresdaten.</li>
-      <li><strong>Vorher und nachher</strong>: vor einem plötzlichen Druckwechsel (3, 4 oder 6 hPa in den nächsten 6 Stunden), nach einem Sturm (mehrere Tage mit hohen Wellen, die gestern oder vorgestern endeten) oder nach mehreren Regentagen.</li>
-      <li><strong>Zeitfenster</strong> (optional), <strong>Mindestdauer</strong> am Stück und wie weit die Vorhersage geprüft wird: heute, bis morgen oder die nächsten 3 Tage.</li>
-    </ul>
-    <p>Wir prüfen die Vorhersage alle 6 Stunden und benachrichtigen dich nur einmal pro Alarm und Tag; tippst du auf die Benachrichtigung, siehst du das Zeitfenster, warum er eintritt und die Daten Stunde für Stunde. Jeder Alarm gilt 1 Monat: Ein paar Tage vorher erinnern wir dich daran, ihn mit einem Tipp zu <strong>verlängern</strong>. Du kannst ihn jederzeit pausieren; pausierte oder abgelaufene Alarme zählen nicht zum Limit. Für die Prüfung speichern wir Namen und Koordinaten des Platzes auf unserem Server; sie werden gelöscht, wenn du den Alarm löschst.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="aprendiendo">Knoten und Angel-Ratgeber</h2>
-    <p>Im Menü (☰) &gt; <strong>Lernen</strong>, für alle Tarife und offline:</p>
-    <ul>
-      <li><strong>🪢 Knoten</strong>: die gängigsten, nach Verwendung gruppiert (Haken anbinden, Schnüre verbinden, Schlaufen sowie Kunstköder und Plättchenhaken), jeder Schritt für Schritt gezeichnet. Die geflochtene Schnur ist blau, das Vorfach orange.</li>
-      <li><strong>Angel-Ratgeber</strong>: Ausrüstung (Haken, Ruten, Rollen und Zubehör), Köder und Kunstköder (Naturköder, harte und weiche Kunstköder) und Vorbereitung (Vorhersagen richtig lesen). Sie wachsen nach und nach.</li>
-    </ul>
-    <p>Auf dem Startbildschirm bietet <strong>Lerne, Capturia zu nutzen</strong> außerdem bebilderte Anleitungen zu jedem Teil der App.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="equipamiento">Ausrüstung</h2>
-    <p>In der unteren Leiste &gt; Mein Angeln fasst <strong>Meine Ausrüstung</strong> zusammen, was du zum Angeln mitnimmst: Köder und Kunstköder, Ruten, Rollen und Schnüre sowie Sonstiges.</p>
-    <h3>Köder und Kunstköder</h3>
-    <p>Hier führst du deinen eigenen Katalog aus Naturködern (Würmer, Sardine, Kalmar…) und Kunstködern (Gummiköder, Wobbler, Jigs…). Die Schaltfläche oben wechselt den Filter zwischen <strong>Alle</strong>, <strong>Kunstköder</strong> und <strong>Naturköder</strong>, und daneben legt <strong>+ Neu</strong> einen an:</p>
-    <ul>
-      <li>Wähle, ob es ein <strong>Kunstköder</strong> oder ein <strong>Naturköder</strong> ist (lässt sich später nicht ändern).</li>
-      <li><strong>Name</strong> und <strong>Beschreibung</strong> (Farbe, Größe, Gewicht, wie du ihn einsetzt…).</li>
-      <li>Bei einem Kunstköder sein <strong>Typ</strong> (Popper, Gummiköder, Blinker, Jig, Wobbler…), optional.</li>
-      <li><strong>Foto</strong>, optional.</li>
-    </ul>
-    <p>Jede Karte zeigt Foto, Name, Beschreibung und in <strong>wie vielen Fängen</strong> du ihn verwendet hast. Wenn du einen Fang erfasst, wähle den Kunstköder und/oder Naturköder, mit dem du ihn gefangen hast (beides optional) – mit der Zeit siehst du, was am besten funktioniert. Löschst du einen bereits verwendeten Köder, werden deine Fänge nicht gelöscht: Sie haben ihn einfach nicht mehr.</p>
-    <p>Limits: insgesamt 5 Köder im Free-Tarif, 100 im Plus-Tarif und unbegrenzt im Premium-Tarif.</p>
-    <p><strong>Eigene Köder-Typen ★</strong> (ab dem Plus-Plan): Wenn dein Köder in keinen Typ passt, tippe in der Typauswahl auf <strong>+ Neu</strong> und lege deinen eigenen an (zum Beispiel „Tintenfischjig“). Mit <strong>Meine Köder-Typen</strong> benennst du sie um oder löschst sie; wenn du einen löschst, wechseln die Köder, die ihn nutzten, zu „Sonstiges“, das auch zu den Typen von Capturia gehört.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="mis-documentos">Meine Dokumente</h2>
-    <p>Speichere deinen Angelschein, deine Versicherung oder deine Erlaubnisse, um sie immer griffbereit zu haben, auch ohne Empfang. Du findest sie im Avatar-Menü (dein Foto, oben rechts) &gt; <strong>🪪 Meine Dokumente</strong>.</p>
-    <ul>
-      <li><strong>Art</strong> (Meeres-, Binnen- oder Verbandsangelschein, Versicherung, Gewässer-Erlaubnisschein, Bootspapiere, Bootsführerschein oder Sonstiges), Name, Nummer, Aussteller, Geltungsbereich, Ausstellungs- und Ablaufdatum, zugehöriger Platz, Notizen und bis zu 4 Fotos.</li>
-      <li><strong>Ablauf</strong>: Jedes Dokument zeigt, ob es gültig ist, bald abläuft oder schon abgelaufen ist. Wir erinnern dich 30 Tage vorher, 7 Tage vorher und am Tag selbst, um 10:00 Uhr. Ist eine Erlaubnis für einen Platz abgelaufen, erinnern wir dich daran, wenn du dort einen Fang einträgst.</li>
-      <li><strong>Sperre</strong>: Aktiviere „Zum Öffnen Fingerabdruck oder PIN verlangen“, dann werden beim Öffnen Fingerabdruck, Gesicht oder PIN deines Handys verlangt.</li>
-    </ul>
-    <p>Deine Dokumente und ihre Fotos werden <strong>nur auf diesem Handy</strong> gespeichert: Sie gehen nicht in die Cloud, sind nicht Teil der Sicherung und können nicht geteilt werden. Wenn du die App deinstallierst oder das Handy wechselst, gehen sie verloren. Limit: Free 2, Plus 10 und Premium unbegrenzt.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="meine-anmerkungen">Meine Anmerkungen</h2>
-    <p>Dein Angel-Notizbuch: Schreib auf, was du dir merken willst (Montagen, Ideen, was dir ein anderer Angler erzählt hat, was du nächstes Mal ausprobieren willst…). Du findest es im Avatar-Menü (dein Foto, oben rechts) &gt; <strong>📝 Meine Anmerkungen</strong>, in jedem Tarif.</p>
-    <ul>
-      <li><strong>+ Neu</strong> legt eine Anmerkung mit optionalem Titel und Text an. Tippe auf eine, um sie zu sehen: Oben hast du Bearbeiten und Löschen.</li>
-      <li>Hier erscheinen auch die <strong>Anmerkungen deiner Fänge</strong> (das Feld Anmerkungen im Formular), mit Art und Datum; aus der Anmerkung kannst du den Fang öffnen. Löschst du den Fang, wird seine Anmerkung mit gelöscht.</li>
-      <li>Oben suchst du nach jedem beliebigen Wort und filterst zwischen <strong>Alle</strong>, <strong>Freie</strong> und <strong>Fänge</strong>.</li>
-    </ul>
-    <p>Anmerkungen sind <strong>immer privat</strong>: Deine Angelfreunde sehen sie nicht, sie werden nicht gesendet, landen nicht auf der Karte Öffentliche Fänge und erscheinen nicht beim Teilen. Sie werden auf deinem Handy gespeichert und, wenn du die Sicherung hast (ab Plus), auch in deiner Cloud-Kopie, sodass du sie auf einem neuen Handy zurückbekommst.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="companeros">Angelfreunde</h2>
-    <p>Ab dem Premium-Tarif kannst du Angelfreunde hinzufügen (untere Leiste &gt; Community &gt; Meine Angelfreunde, Suche nach Benutzername) und ihnen über die Schaltfläche <strong>Senden</strong> in jedem Eintrag Fänge mit allen Infos (auch Wetter und Meer), Angelplätze, Arten und große Bisse schicken. Empfangen können sie Nutzer ab Plus.</p>
-    <ul>
-      <li><strong>Wenn dich jemand als Angelfreund hinzufügt</strong>, erhältst du sofort einen Hinweis (auch bei geöffneter App), mit der Option <strong>Auch hinzufügen</strong>, wenn dein Tarif es erlaubt.</li>
-      <li><strong>Offene Anfragen</strong>: Ganz oben in Meine Angelfreunde hast du immer die Karte mit den Anfragen. Unter <strong>Erhalten</strong> stehen alle, die dich hinzugefügt haben und denen du noch nicht geantwortet hast: Nimm an (und füge sie, wenn dein Tarif es erlaubt, ebenfalls hinzu) oder lehne ab (du verschwindest aus ihrer Liste; das ist keine Sperre). Unter <strong>Gesendet</strong> stehen alle, die du hinzugefügt hast und die dich noch nicht angenommen haben; bis dahin erhalten sie nicht, was du sendest, und du kannst die Anfrage zurückziehen. In deiner Liste trägt, wer dich noch nicht angenommen hat, das Etikett ⏳ Ausstehend. Bist du nicht Premium, findest du erhaltene Anfragen unter Community &gt; Angelfreund-Anfragen.</li>
-      <li><strong>Nach Gegend suchen</strong>: Tippe unter der Suche auf <strong>Nach Gegend suchen</strong>, wähle das Land und gib, wenn du willst, die Stadt ein. Es erscheinen die Angler dieser Gegend, die Meine Gegend ausgefüllt und „Für andere Benutzer sichtbar“ aktiviert haben. Füll deine aus, damit man dich auch findet.</li>
-      <li><strong>Wenn du etwas empfängst</strong>, meldet sich die App beim Öffnen (oder sofort, wenn sie schon offen ist). Du kannst es speichern oder verwerfen. Wenn du diese Art oder diesen Angelplatz schon hast, wird deiner verwendet, statt ihn doppelt anzulegen.</li>
-      <li><strong>Verstecke dich</strong> vor der öffentlichen Suche, indem du in Mein Profil (unten in der Karte „Meine Gegend“) „Für andere Benutzer sichtbar“ ausschaltest, wenn du Capturia nur als Angeltagebuch nutzen möchtest: Dann kann dich niemand finden, um dich hinzuzufügen.</li>
-      <li><strong>Entfernen</strong> (X): Er ist nicht mehr dein Angelfreund.</li>
-      <li><strong>Blockieren</strong> (Schloss, unter dem X): Er wird entfernt und kann dich außerdem nicht mehr hinzufügen oder dir etwas senden. Sendungen, die du noch nicht angenommen hast, werden storniert, und die Fänge und großen Bisse, die er schon von dir angenommen hat, werden beim nächsten Öffnen der App aus seiner Cloud und von seinem Handy gelöscht. Wenn dir jemand etwas schickt, das du nicht willst, kannst du ihn auch direkt im Hinweis blockieren und melden.</li>
-      <li><strong>Entsperren</strong>: in der aufklappbaren Karte „Blockierte Benutzer“. Er wird nicht automatisch wieder dein Angelfreund, und was beim Blockieren gelöscht wurde, kommt nicht zurück.</li>
-    </ul>
-    <p><strong>Was ihr teilt</strong>: In Meine Angelfreunde hat jede Zeile ein Teilen-Symbol. Tippst du darauf, siehst du zwei Reiter: <strong>Du teilst</strong>, deine Fänge mit der Sichtbarkeit Angelfreunde oder Angelfreunde und öffentlich (alle deine Angelfreunde sehen sie), und <strong>Teilt mit dir</strong>, die, die dieser Angelfreund seinen Angelfreunden zeigt. Was ihr euch direkt gesendet habt, erscheint weiterhin, wenn du auf die Zeile tippst.</p>
-    <h3>Nachrichten</h3>
-    <p>Eine Nachricht ist ein einzelner Hinweis, ohne einen Chat zu öffnen: deine Telefonnummer (Kontaktkarte), ein kurzer Text oder ein Treffpunkt auf der Karte. Du findest sie in der unteren Leiste &gt; Community &gt; <strong>✉️ Nachrichten</strong>; ab Plus kannst du sie senden und empfangen. Dieselbe Nachricht kann an mehrere Angelfreunde gleichzeitig gehen (bis zu 5 mit Plus und bis zu 50 mit Premium) oder aus dem Chat an eine ganze Gruppe. Wenn du eine bekommst, kannst du antworten, anrufen, per WhatsApp schreiben, den Punkt auf der Karte öffnen oder sie entfernen. Unter <strong>Gesendete Nachrichten</strong> siehst du, wer sie gelesen hat. Ohne Verbindung bleibt die Nachricht ausstehend und wird automatisch gesendet, sobald du wieder online bist. Verwechsle sie nicht mit <strong>Meine Anmerkungen</strong>, persönlichen Notizen, die nur du siehst.</p>
-    <h3>Gruppen</h3>
-    <p>Gruppen sind Chats zwischen Anglern. Ab dem Plus-Tarif kannst du deine Gruppen sehen, öffentliche Gruppen <strong>suchen</strong> (nach Wasser filtern: Süß-, Salzwasser oder allgemein, und nach Gebiet) und beitreten, bis zu 2 öffentliche und 2 private gleichzeitig. Ab Premium kannst du <strong>Gruppen erstellen</strong> (bis zu 3 mit bis zu 50 Mitgliedern), öffentlich oder privat, und zuerst deine Angelfreunde und dann beliebige Nutzer per Nutzername einladen. Wer die Gruppe erstellt, kann den Chat moderieren und Nachrichten löschen. Im Chat geteilte Fänge, Plätze und Arten sehen nur Premium-Nutzer vollständig.</p>
-    <h3>Angeltreffen</h3>
-    <p>Ein Angeltreffen ist ein Angelplan mit Datum, Uhrzeit, Ort (oder deinem Standort) und einem Kommentar. Ab Premium erstellst du es in der unteren Leiste &gt; Community &gt; <strong>📍 Angeltreffen</strong> und lädst deine Angelfreunde ein; ab Plus kannst du Einladungen erhalten und mit <strong>Bin dabei</strong> oder <strong>Kann nicht</strong> antworten. In der Liste siehst du, wer kommt (✓), wer nicht (✕) und wer noch nicht geantwortet hat (?). Du kannst deine Antwort ändern, und der Organisator kann das Treffen absagen. Angeltreffen werden 3 Tage nach ihrem Datum automatisch gelöscht.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="planes">Tarife</h2>
-    <p>Capturia hat drei Tarife. Das sind ihre wichtigsten Grenzen:</p>
-    <div class="tabla-scroll"><table>
-      <tr><th>Tarif</th><th>Plätze und Arten</th><th>Fänge, Schneider und große Bisse</th><th>Fotos pro Fang</th><th>Cloud</th></tr>
-      <tr><td>Free</td><td>je 5</td><td>je 10</td><td>1</td><td>Keine Cloud</td></tr>
-      <tr><td>Plus</td><td>250 Plätze / 200 Arten</td><td>je 500</td><td>3</td><td>500 MB</td></tr>
-      <tr><td>Premium</td><td>Unbegrenzt</td><td>Unbegrenzt</td><td>8 + Video</td><td>2 GB</td></tr>
-    </table></div>
-    <p><strong>Plus</strong> bietet zusätzlich die Sicherung, den offiziellen Katalog, Gruppen und Nachrichten, App-Hintergründe sowie 4 Tage Angel-, Wetter- und Gezeitenvorhersage. <strong>Premium</strong> bietet alles ohne Grenzen, Video, erweiterte Filter, Angelfreunde (Fänge, Plätze und Arten senden), Gruppen und Angeltreffen erstellen, erweiterte Statistiken, die Karte der öffentlichen Fänge, Bedingungsalarme, 8 Vorhersagetage, einen frei anordenbaren Startbildschirm und dein eigenes Hintergrundfoto.</p>
-    <p><strong>Plus und Premium sind Abos</strong>, monatlich oder jährlich (jährlich ist günstiger). Hattest du noch nie ein Abo, ist der erste Monat eines Monatstarifs kostenlos (eine Testphase pro Person). Du bezahlst über dein Google-Play- oder App-Store-Konto; das Abo verlängert sich automatisch, wenn du es nicht mindestens 24 Stunden vor Ende des Zeitraums kündigst, und nach einer Kündigung behältst du deinen Tarif bis zum Ende des bezahlten Zeitraums. Du kannst direkt von Free zu Premium wechseln. Alles findest du im Avatar-Menü &gt; <strong>Abo und Tarif</strong>, wo du dein Abo auch verwalten oder kündigen und auf einem neuen Handy <strong>Käufe wiederherstellen</strong> kannst.</p>
-    <p>Offline respektiert die App deinen Tarif bis zu dem Datum, an dem das Bezahlte oder Geschenkte endet (höchstens 30 Tage ohne Verbindung); sobald Netz da ist, entscheidet der Server.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="ajustes">Einstellungen</h2>
-    <p>Über dein Avatar-Menü öffnest du die Einstellungen. Dort kannst du ändern:</p>
-    <ul>
-      <li><strong>Sprache</strong> und <strong>Design</strong> (hell oder dunkel) der App.</li>
-      <li><strong>Farben anpassen</strong>: Farbe der Kopfzeile und der unteren Leiste, Symbole der Leiste in Weiß oder Schwarz (alle Tarife; im dunklen Modus werden sie automatisch weiß) und Farbe der Karten (ab Plus). „Originalfarben wiederherstellen“ stellt die Standardfarben wieder her.</li>
-      <li><strong>App-Hintergrund</strong>: vorgefertigte Hintergründe oder eine Farbe (ab Plus) oder dein eigenes Foto aus Kamera oder Galerie (ab Premium). Die vorgefertigten Hintergründe stammen von Pixabay.</li>
-      <li><strong>Obere Schaltflächen</strong>: was oben auf dem Startbildschirm erscheint (die heutige Prognose, Lerne, Capturia zu nutzen und Welcher Fisch ist das?).</li>
-      <li><strong>Startbildschirm anordnen</strong> (Premium): welche Verknüpfungen auf dem Startbildschirm erscheinen und in welcher Reihenfolge; <strong>Zurücksetzen</strong> stellt das übliche Raster wieder her. Wird auf diesem Handy gespeichert.</li>
-      <li><strong>Reihenfolge des Seitenmenüs</strong>: Ziehe die Bereiche des Seitenmenüs in die gewünschte Reihenfolge.</li>
-      <li><strong>Aktionen auf den Karten</strong>: falls du in den Listen wieder Stift und Papierkorb oder die Symbole zum Senden und Teilen sehen möchtest.</li>
-      <li><strong>Automatisches Hochladen</strong> in die Cloud (ab Plus). Wenn du es nicht aktivierst, kannst du deine Kopie von Hand über das Seitenmenü &gt; Sicherung oder über den Startbildschirm sichern und wiederherstellen.</li>
-      <li><strong>Mein Angelgebiet</strong>: das Gebiet, nach dem die Mindestmaße angezeigt werden. Standardmäßig „Automatisch“, nach Land und Region, die du am Anfang gewählt hast. Es wird nur auf diesem Handy gespeichert.</li>
-    </ul>
-    <p><strong>Benachrichtigungen</strong>: Sie haben eine eigene Karte in den Einstellungen (zum Aufklappen antippen) mit einem <strong>Hauptschalter</strong> und darunter einem Schalter pro Hinweisart. Alles ist standardmäßig aktiviert. Dein Handy benachrichtigt dich auch bei geschlossener App, wenn <strong>deine beste Angelstunde beginnt</strong> (Tage mit 3★ oder mehr an deinem Hauptplatz der Prognose), und ab Plus, wenn dir ein Angelfreund etwas sendet (Fang, Platz, Art oder großer Biss), du eine private Nachricht oder ein Angeltreffen erhältst, dich jemand als Angelfreund hinzufügt oder in eine Gruppe einlädt, eine deiner Arten geprüft wird oder, mit Premium, einer deiner Alarme eintritt oder bald abläuft. Ab Plus wählst du, welche dieser Hinweise du erhalten möchtest; die Auswahl wird in deinem Konto gespeichert und gilt für alle deine Handys. <strong>Schaltest du den Hauptschalter aus, bekommst du keine Hinweise mehr</strong>, auch nicht den zur besten Stunde. Wenn du dich abmeldest, bekommt dieses Handy keine mehr. Die Ablauferinnerungen von Meine Dokumente kommen vom Handy selbst.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="acerca-de-capturia">Über Capturia</h2>
-    <p>Im Avatar-Menü (dein Foto, oben rechts) &gt; 🧭 Über Capturia (oder über die Schaltfläche Über auf dem Startbildschirm) findest du die installierte Version, die Neuigkeiten, die Datenschutzerklärung, Quellen und Lizenzen sowie Möglichkeiten, uns zu schreiben, die App zu bewerten oder sie mit deinen Freunden zu teilen.</p>
-  </div>
-  <div class="tarjeta">
-    <h2 id="preguntas-frecuentes">Häufige Fragen</h2>
-    <p><strong>Gehen meine Daten verloren, wenn ich die App lösche oder das Handy wechsle?</strong> Nein, solange du eine Kopie in der Cloud hast: Deine Daten werden zuerst auf deinem Handy gespeichert und mit dem Backup auch in der Cloud. Melde dich auf einem neuen Handy an und verwende Angeldaten wiederherstellen (Seitenmenü &gt; Sicherung oder die Schaltfläche auf dem Startbildschirm).</p>
-    <p><strong>Wenn ich einen Fang lösche, der schon in der Cloud ist, wird er dort auch gelöscht?</strong> Ja, wenn das Kästchen „Auch in der Cloud löschen“ beim Bestätigen aktiviert bleibt.</p>
-    <p><strong>Kann ich Capturia ohne Verbindung nutzen?</strong> Ja, um deine Daten zu erfassen und anzusehen. Der Abgleich mit der Cloud (Uploads, Sicherungen und ausstehende Löschungen) erfolgt automatisch, sobald die Verbindung wieder da ist.</p>
-    <p><strong>Was bedeutet das ✅ auf einem Foto?</strong> Dass das Foto beim Erfassen des Fangs mit der Kamera aus Capturia aufgenommen und nicht aus der Galerie hochgeladen wurde. Das ist kein absoluter Beweis, aber ein gutes Zeichen dafür, dass das Foto echt ist.</p>
-  </div>
+</ul>
+<p>Die Leiste oben unter Fänge hat zwei Zeilen. In der ersten filterst du nach <strong>Art</strong> oder <strong>Angelplatz</strong>, und über <strong>+ Filter</strong> kommst du zu den erweiterten Filtern (Datum, Gewicht, Fangart, Kunstköder, Köder und bestimmte Bedingungen), verfügbar ab dem Premium-Tarif. In der zweiten findest du die <strong>Suche</strong>, die beim Tippen nach dem Namen der Art filtert, die Schaltfläche <strong>+🎣</strong> zum Erfassen eines Fangs und die Schaltfläche <strong>👥🎣</strong> für die Fänge deiner Angelfreunde.</p>
+<p>Die Fänge deiner Angelfreunde werden <strong>nie mit deinen gemischt</strong>, so kannst du deine Liste jedem zeigen. Um sie zu sehen, tippe auf <strong>👥🎣</strong>: Ihr Rand wird rot und die Liste zeigt nur Fänge deiner Angelfreunde. Die, die dir geschickt wurden und die du gespeichert hast, haben einen <strong>roten Rand links</strong>; die öffentlichen deiner Angelfreunde (ab Premium) einen <strong>hellblauen Rand</strong> und den Namen dessen, der sie erfasst hat. Tippe erneut auf die Schaltfläche, um wieder deine zu sehen. Fänge von Angelfreunden kannst du ansehen (und die empfangenen löschen), aber nicht bearbeiten oder weiterleiten.</p>
+<p>Bei deinen Fängen bedeutet <strong>👥 Mit Angelfreunden geteilt</strong>, dass deine Angelfreunde ihn sehen (Sichtbarkeit Angelfreunde oder Angelfreunde und öffentlich), und <strong>✅ Auf der Karte veröffentlicht</strong>, dass er auf der Karte der öffentlichen Fänge erscheint. Bei den Fängen deiner Angelfreunde zeigen öffentliche <strong>Veröffentlicht von</strong> mit dem Namen dessen, der ihn erfasst hat, und empfangene <strong>Gesendet von</strong>. Hat dir ein Angelfreund einen Fang gesendet, den er auch veröffentlicht hat, erscheint er nur einmal, mit „Gesendet von … · auch veröffentlicht“. In <strong>+ Filter</strong> kannst du in der Karte <strong>👥 Angelfreunde</strong> ankreuzen, von welchen Angelfreunden du Fänge sehen willst; ohne Haken siehst du die von allen. Wenn du einen Fang sendest, geht er mit seinem Köder (und dessen Typ, auch einem eigenen) mit.</p>
+<h3>In sozialen Netzwerken teilen</h3>
+<p>Zeig deine Fänge auf WhatsApp, Instagram, Facebook oder wo du willst – mit einem Bild, das Capturia für dich vorbereitet. Halte in der Liste die Karte des Fangs gedrückt (oder tippe auf ⋮) und wähle <strong>Teilen</strong>; in einem geöffneten Fang nutzt du die Teilen-Schaltfläche oben neben Senden. Du wählst, wie das Bild aussieht:</p>
+<ul>
+<li><strong>Nur das Foto</strong>: so wie es ist, mit einem kleinen Capturia-Zeichen in einer Ecke. Aus dem geöffneten Fang werden alle seine Fotos geteilt.</li>
+<li><strong>Foto mit meinen Daten</strong>: das Titelfoto mit einem Streifen darunter mit Art, Gewicht, Länge und Datum, dem Siegel für verifizierte Fotos, falls vorhanden, und einem QR-Code zum Herunterladen von Capturia.</li>
+<li><strong>Story</strong>: dieselbe Karte im Hochformat für Storys und Status. Den Text oben („Petri Heil! 🎣“) kannst du ändern oder leer lassen.</li>
+</ul>
+<p>Der Angelplatz erscheint nur, wenn du ihn markierst: Dein Angelplatz gehört dir. Das Zeichen „Erstellt mit Capturia“ und der QR-Code sind immer dabei; mit Premium kannst du sie entfernen. Die Bilder gehen ohne den GPS-Standort des Fotos raus, und wer sie sieht, kann den QR-Code scannen, um zu capturia.es zu kommen.</p>
+<h3>Verifizierte Fotos ✅</h3>
+<p>Wenn du einem Fang ein Foto hinzufügst, fragt Capturia, ob du jetzt <strong>ein Foto aufnehmen</strong> oder <strong>eines aus der Galerie wählen</strong> möchtest. Fotos, die du in diesem Moment mit der Kamera aus Capturia aufnimmst, sind <strong>verifiziert</strong>: Sie tragen im Fang das Abzeichen ✅ und die Karte zeigt „Verifiziertes Foto“. Fotos aus der Galerie (und aus „Aus meiner Galerie importieren“) erhalten kein Abzeichen, da sie von überall stammen oder bearbeitet sein können. Wenn deine Angelfreunde wissen sollen, dass dein Fisch echt ist, mach das Foto aus Capturia.</p>
+<h3>Einen Fang ansehen, bearbeiten oder löschen</h3>
+<p>Tippe auf eine Karte, um <strong>Fang ansehen</strong> zu öffnen. Oben findest du <strong>Bearbeiten</strong>, <strong>Löschen</strong> und das Senden-Symbol. Wenn du auf Bearbeiten tippst, wird „Bearbeiten“ zu <strong>Speichern</strong> (aktiv, sobald du etwas änderst, auch Fotos, Titelbild oder Video) und „Löschen“ zu <strong>Abbrechen</strong> (verwirft die Änderungen). Arten und Angelplätze funktionieren genauso.</p>
+<p>Beim Löschen entscheidet das Kästchen <strong>„Auch in der Cloud löschen“</strong> (standardmäßig aktiviert), ob auch deine Cloud-Kopie gelöscht wird, nicht nur die auf dem Handy. Bist du in dem Moment offline, warnt dich die App und erledigt es selbst, sobald du wieder online bist oder die App erneut öffnest. Das gilt auch für Angelplätze, Arten, Schneidertage und große Bisse.</p>
+<p><strong>Mehrere auf einmal löschen</strong>: Halte eine Karte gedrückt (oder tippe auf ⋮) und wähle <strong>Mehrere löschen</strong>, die letzte Option im Menü. Der Bildschirm wechselt in den Auswahlmodus, diese Karte ist schon angehakt: Tippe die anderen an, die du willst, nutze <strong>Alle</strong>, um alle an- oder abzuhaken, und drücke den roten 🗑-Knopf mit der Zahl. Du bestätigst nur einmal, mit demselben Cloud-Kästchen, und sie werden nach denselben Regeln wie einzeln gelöscht. <strong>Abbrechen</strong> beendet den Auswahlmodus. Das gibt es bei Fängen, Arten (mit dem Kästchen „Auch ihre Fänge löschen“: ohne Haken werden Arten mit Fängen nicht gelöscht), Angelplätzen, Schneidertagen, Ködern und Kunstködern und dem Rest der Ausrüstung.</p>
+<h3>Meine Fänge importieren</h3>
+<p>Hast du in deiner Galerie Fotos von Fischen aus der Zeit vor Capturia? Über die Capturia-Taste (Mitte der unteren Leiste) &gt; <strong>🖼️ Foto importieren</strong> (oder mit <strong>Teilen → Capturia</strong> aus der Galerie) wählst du die Fotos aus, und die App gruppiert sie nach Aufnahmezeit zu Fängen; vor dem Import kannst du sie trennen oder zusammenführen. Unter Android kannst du auch einen ganzen Ordner wählen. Importierte Fänge kommen ohne Platz und als <strong>ausstehend</strong> (gelber Rand in der Liste) an, bis du sie vervollständigst. Sie tragen kein ✅-Siegel und halten die Grenzen deines Tarifs ein.</p>
+</div>
+<div class="tarjeta">
+<h2 id="bolos-y-grandes-picadas">Schneidertage und große Bisse</h2>
+<p>Nicht alles sind Fänge: Unter Schneider speicherst du auch die Tage, an denen nichts gebissen hat. Ein <strong>Schneidertag</strong> erfasst Datum, Angelplatz, Angelstunden und die Bedingungen des Tages, genau wie ein Fang, nur ohne Fisch. So erkennst du mit der Zeit, welche Bedingungen an welchem Platz nicht funktionieren.</p>
+<p>Ein <strong>großer Biss</strong> ist der, der dir entwischt ist: Du hast den Ruck gespürt oder die Schnur ist gerissen, aber der Fisch kam nicht raus. Du kannst eintragen, welche Arten du vermutest und ob die Schnur gerissen ist. Beides wird im selben Bildschirm erfasst, mit dem Schalter für große Bisse, und die Liste lässt sich mit <strong>Alle / Schneider / Bisse</strong> filtern.</p>
+<p>Bei einem Schneidertag kannst du die <strong>Art</strong> angeben, auf die du aus warst; wählst du keine, bleibt <strong>Alle</strong> stehen. Oben in der Liste, neben dem Filter <strong>Plätze</strong>, gibt es den Filter <strong>Arten</strong>: Er zeigt die Schneidertage dieser Art (und die mit „Alle“) sowie die großen Bisse, bei denen du sie als vermutete Art markiert hast. Einen neuen erfasst du mit der Schaltfläche <strong>+ 👎</strong>.</p>
+</div>
+<div class="tarjeta">
+<h2 id="calendario">Kalender</h2>
+<p>Der <strong>Kalender</strong> (untere Leiste &gt; Mein Angeln) öffnet eine Monatsansicht mit einem farbigen Punkt für jeden Tag, an dem du etwas erfasst hast: Fänge, Schneidertage und große Bisse. Wische nach links oder rechts, um den Monat zu wechseln. Tippe auf einen Tag, um zu sehen, was du eingetragen hast, und den Eintrag schreibgeschützt zu öffnen.</p>
+</div>
+<div class="tarjeta">
+<h2 id="especies">Arten</h2>
+<p>Der Bildschirm Arten zeigt <strong>deinen Katalog</strong>: die Arten auf deinem Handy (die fünf vom Start, die du aus der öffentlichen Liste hinzufügst, und die du selbst anlegst). Jede Karte zeigt das Foto, den Typ, wie viele Fänge du hast und das <strong>Mindestmaß für dein Gebiet</strong>. Er wird je nach Einstellungen manuell oder automatisch mit deiner Kopie in der Cloud abgeglichen.</p>
+<p>Nutze die <strong>Lupe</strong> neben „Alle Arten“, um nach deutschem oder wissenschaftlichem Namen zu suchen. Tippe auf eine Karte, um <strong>Art ansehen</strong> zu öffnen: Oben findest du <strong>Bearbeiten</strong>, <strong>Löschen</strong> und das Symbol zum Senden an einen Angelfreund. Beim Löschen einer Art erscheint derselbe Hinweis wie bei Angelplätzen und Fängen, mit der Option, sie auch in der Cloud zu löschen. Hat sie Fänge, werden diese mitgelöscht: Die App sagt dir, wie viele, und bittet dich, das Bestätigungswort einzugeben.</p>
+<h3>Öffentliche Artenliste (offizieller Katalog)</h3>
+<p>Das ist der offizielle Katalog von Capturia, vom Team geprüft und mit einem Foto jeder Art. Du findest ihn auf Start unter der Verknüpfung <strong>🐟 Offizieller Katalog</strong>, ab dem Plus-Tarif.</p>
+<ul>
+<li><strong>Gebiet</strong>: Die Liste wird nach Gebieten gefiltert (Europäischer Atlantik, Kantabrisches Meer, Mittelmeer …). Beim Öffnen ist deins ausgewählt; du kannst ein anderes oder „Alle Zonen“ wählen. Außerdem kannst du nach Namen suchen und nach Typ filtern.</li>
+<li><strong>Mehr Infos</strong>: Tippe auf den Namen einer Art (oder den Pfeil ▾), um ihre Karte aufzuklappen, mit großem Foto, Namen, wissenschaftlichem Namen, Typ, Lebensraum und Mindestmaß. <strong>📖 Mehr erfahren</strong> öffnet das vollständige Porträt: Eckdaten, Erkennungsmerkmale, Lebensraum, Nahrung, Fortpflanzung, Angeltipps und eine Kuriosität. Gibt es noch kein Porträt, ist die Schaltfläche abgeblendet.</li>
+<li><strong>Zu deinem Katalog hinzufügen</strong>: Tippe auf ⊕. Du bekommst deine eigene Kopie, die du jederzeit bearbeiten oder entfernen kannst. Arten, die du schon hast, erscheinen nicht; schalte „Auch die anzeigen, die ich schon habe“ ein, um sie mit ✓ zu sehen.</li>
+</ul>
+<p><strong>Offizielle Art oder eigene?</strong> Wenn die Art in der öffentlichen Liste steht, füge sie von dort hinzu: Sie kommt mit Foto, Namen in deiner Sprache, wissenschaftlichem Namen und Mindestmaßen pro Gebiet, die das Capturia-Team aktuell hält. Lege nur dann selbst eine an, wenn sie fehlt; machst du sie öffentlich, schlägst du sie für den Katalog vor und das Team prüft sie. Wählst du in einem Fang eine offizielle Art (auch mit Welcher Fisch ist das?), kommt sie automatisch in deinen Katalog, ohne Doppelung, falls du sie schon hattest. Ändert der Katalog das Foto einer Art, die du hast, bietet dir das Bearbeiten <strong>Offizielles Foto verwenden</strong> an: Dein Foto wird nie geändert, wenn du es nicht selbst wählst.</p>
+<p>Wenn du eine Art von Hand anlegst und ihr Name zu einer im offiziellen Katalog passt, warnt dich die App: <strong>Offizielle nutzen</strong> fügt sie mit Foto, Mindestmaßen und Steckbrief zu deinen Arten hinzu, und <strong>Eigene anlegen</strong> macht mit deiner weiter. Schlägst du eine Art als öffentlich vor, die schon im Katalog war, sagt dir das Team Bescheid, statt sie zu prüfen.</p>
+<h3>Mindestmaß je nach Gebiet</h3>
+<p>Dieselbe Art kann je nach Fangort unterschiedliche Mindestmaße haben (zum Beispiel die Achselfleckbrasse: 17 cm allgemein und 25 cm im Kantabrischen Meer). Deshalb haben offizielle Arten ein Maß pro Gebiet, und das Porträt <strong>Mehr erfahren</strong> zeigt alle, deins hervorgehoben.</p>
+<ul>
+<li><strong>Dein Gebiet</strong> ergibt sich aus Land und Region, die du am Anfang gewählt hast. Du änderst es unter Einstellungen &gt; <strong>Mein Angelgebiet</strong>.</li>
+<li><strong>In einem Fang</strong> siehst du unter der Länge das Mindestmaß des gewählten Angelplatzes (sein Gebiet wird aus seinem Standort berechnet). Liegen Länge oder Gewicht darunter, wird der Hinweis rot.</li>
+<li>Das Gebiet wird auf deinem Handy berechnet und nirgendwohin gesendet.</li>
+</ul>
+<p>Die Maße sind nur Richtwerte: Prüfe immer die geltenden Vorschriften in deinem Gebiet. Selbst angelegte Arten haben nur ein Maß, das du eingibst.</p>
+<p>Wie viele Arten du in deinem Katalog haben kannst, hängt von deinem Tarif ab (siehe Tarife). Die Namen des offiziellen Katalogs werden in deiner Sprache angezeigt, wenn es eine Übersetzung gibt; Arten, die du selbst anlegst, erscheinen so, wie du sie geschrieben hast.</p>
+</div>
+<div class="tarjeta">
+<h2 id="que-pez-es">Welcher Fisch ist das? KI-Bestimmung</h2>
+<p>Einen Fisch gefangen und du weißt nicht, welcher es ist? Mach ein Foto und die KI sagt dir die Art. Das Werkzeug findest du auf der Startseite (Schaltfläche <strong>Welcher Fisch ist das?</strong>, die du unter Einstellungen &gt; Obere Schaltflächen ausblenden kannst), über die Capturia-Taste (Mitte der unteren Leiste) und in <strong>Neuer Fang</strong> und <strong>Neue Art</strong> neben dem Feld für die Art.</p>
+<p>Mach ein Foto mit der Kamera oder wähle eines aus der Galerie und tippe auf <strong>Art bestimmen</strong>. Nach wenigen Sekunden siehst du bis zu 3 mögliche Arten, von der wahrscheinlichsten zur unwahrscheinlichsten, mit der Sicherheit in %, dein Foto neben dem des offiziellen Katalogs, die Merkmale, auf die sie achtet, und das ungefähre Mindestmaß deiner Region (prüfe es immer anhand der geltenden Vorschriften). Für bessere Ergebnisse: der ganze Fisch von der Seite, gutes Licht und gut sichtbare Flossen.</p>
+<p>In einem Fang füllt <strong>Das ist er</strong> die Art aus und fügt sie, wenn sie aus dem offiziellen Katalog stammt, deinen Arten hinzu. Beim Anlegen einer Art füllt <strong>Diese Art verwenden</strong> Name, wissenschaftlichen Namen und Typ aus. Im eigenständigen Werkzeug kannst du das Ergebnis mit einem Freund <strong>teilen</strong>. Überzeugt es dich nicht, gibt dir <strong>Mit Google Lens probieren</strong> kostenlos eine zweite Meinung.</p>
+<p>Bestimmungen pro Monat: Free 2, Plus 10 und Premium 50. Der Zähler wird jeden Monat zurückgesetzt, und schlägt eine Bestimmung wegen eines Fehlers fehl, wird sie nicht abgezogen. Das Foto wird verkleinert und ohne versteckte Daten (EXIF) nur zur Analyse gesendet und nicht gespeichert; für das Mindestmaß wird deine ungefähre Region verwendet, nie dein genauer Standort. Eine Internetverbindung ist nötig.</p>
+</div>
+<div class="tarjeta">
+<h2 id="estadisticas">Erweiterte Statistiken</h2>
+<p>Die erweiterten Statistiken (nur <strong>Premium</strong>) werten deine Fänge aus und zeigen dir, wann und bei welchen Bedingungen du am meisten fängst. Du findest sie in der unteren Leiste &gt; Planen &gt; <strong>📊 Statistiken</strong> und unter der Verknüpfung auf Start.</p>
+<p>Oben wählst du die Art (alle oder eine) und den Zeitraum (letztes Jahr, letzte 3 Jahre oder alles). Die <strong>Übersicht</strong> zeigt Anzahl der Fänge, verschiedene Angelplätze, Durchschnittsgewicht und größtes Gewicht, und <strong>Wann es am besten beißt</strong> sagt dir, was sich am häufigsten wiederholt (Uhrzeit, Mond, Gezeit, Wind…), sofern mindestens 3 Fänge diese Angabe haben.</p>
+<p>Darunter siehst du die Fänge pro Monat (der beste Monat hervorgehoben), nach Tageszeit (Morgen 6–14 Uhr, Nachmittag 14–21 Uhr, Nacht 21–6 Uhr) und zwei aufklappbare Bereiche zu Wetter und Meer: Wind, Regen, Wolken, Mondphase, Seegang, Dünung, Wellenperiode, Gezeit, Klarheit und Farbe des Wassers. Je mehr Daten du bei deinen Fängen einträgst, desto genauer werden sie. Der Modus <strong>Alle Nutzer</strong> zeigt Statistiken zu den öffentlichen Fängen aller rund um deinen Standort, einen Punkt auf der Karte oder einen deiner Angelplätze (10 bis 100 km, nur Arten aus dem offiziellen Katalog). Die Daten sind anonym, ohne Namen oder genaue Punkte, und um sie zu sehen, musst du mindestens 3 öffentliche Fänge beitragen.</p>
+<p><strong>Nach Platztyp</strong> und <strong>Nach Köder-Typ</strong> zeigen dir, wie viele Fänge du hast und ihr Durchschnittsgewicht je Typ (Strand, Felsen, Hafen…; Gummiköder, Jig, Wobbler…), einschließlich deiner eigenen Typen ★. Beim Köder-Typ zählen nur Fänge mit Köder.</p>
+</div>
+<div class="tarjeta">
+<h2 id="capturas-publicas">Öffentliche Fänge</h2>
+<p>Eine Karte mit den öffentlichen Fängen aller Capturia-Angler, nach Gebieten gruppiert: welche Arten in jedem Gebiet gefangen werden, wie viele und mit welchem Durchschnittsgewicht. Du findest sie auf Start unter der Verknüpfung <strong>🌍 Öffentliche Fänge</strong>; sie gehört zu <strong>Premium</strong>.</p>
+<ul>
+<li><strong>Um sie zu sehen</strong>, musst du mindestens 3 öffentliche Fänge beigetragen haben: Stelle die Sichtbarkeit eines Fangs auf <strong>Öffentlich (Karte)</strong> oder <strong>Angelfreunde und öffentlich</strong>. Dafür braucht er einen Angelplatz mit Standort, Datum, Uhrzeit und Gewicht. Jeder Tarif kann beitragen.</li>
+<li><strong>Zeitraum</strong>: Monat, 3 Monate, Jahr oder alles. <strong>Gebietsgröße</strong>: 10, 25, 50 oder 100 km.</li>
+<li>Tippe auf ein Gebiet, um die Gesamtzahl und je Art die Anzahl der Fänge und das Durchschnittsgewicht zu sehen.</li>
+</ul>
+<p>Es ist immer anonym: Es erscheinen nur Gebiete mit mindestens 3 Fängen von 2 verschiedenen Anglern, und man sieht nie, wer gefangen hat, oder den genauen Punkt. Wenn du einen Fang beiträgst, behält Capturia eine anonyme Kopie (Art, Gewicht, Ort, Datum und Uhrzeit, ohne Fotos), auch wenn du ihn später löschst oder auf privat stellst.</p>
+</div>
+<div class="tarjeta">
+<h2 id="planificando">Prognose, Wetter und Gezeiten</h2>
+<p>Der Reiter <strong>Planen</strong> in der unteren Leiste hilft dir zu entscheiden, wann und wohin du gehst. Du brauchst Plätze mit Standort (GPS oder Karte).</p>
+<h3>🔮 Fischaktivität</h3>
+<p>Sie bewertet jede Stunde an deinen Plätzen von 0 bis 100 und kombiniert dafür Solunarzeiten, Sonnen- und Mondauf- und -untergang, Mondphase, Luftdruck, Wind und am Meer Gezeiten und Wellen. Oben wählst du Platz und Tag (jeder Tag mit seinen Sternen, von 1 bis 5); das Diagramm hat einen Balken pro Stunde und erklärt dir beim Antippen, was dafür und was dagegen spricht. Darunter stehen bis zu 3 hervorgehobene Zeitfenster und am Meer Hoch- und Niedrigwasser. Mit Premium lernt die Prognose zusätzlich aus deinen bisherigen Fängen an diesem Platz. Der zuletzt angesehene Platz wird dein Hauptplatz: Er erscheint auf der Karte des Startbildschirms und gilt für den Hinweis auf deine beste Stunde (Schalter unten auf dem Bildschirm).</p>
+<h3>🌦️ Wetter &amp; Meer</h3>
+<p>Plane deinen Angeltag: Wähle Platz, Tag, Startzeit und Dauer, und du siehst eine Zusammenfassung (mittlerer Wind und Böen, Wellen, Wassertemperatur), Gefahrenhinweise (Gewitter, starke Böen, grobe See, Dünung, Nebel), den Regen mit dem längsten trockenen Fenster, die Gezeiten während deines Angeltags, das Wetter Stunde für Stunde und den Verlauf des Luftdrucks. Über 5 Tage hinaus ist es nur ein Trend. Die Wetter- und Meeresdaten stammen von Stormglass.</p>
+<h3>🌊 Gezeitentabellen</h3>
+<p>Für deine Angelplätze am Meer: jedes Hoch- und Niedrigwasser mit ungefährer Uhrzeit auf die Minute und Höhe, dazu Tidenhub und Kurve des Tages. Ist der Luftdruck niedrig oder hoch, zeigt dir die Tabelle, wie viele Zentimeter höher oder niedriger das Meer steht. Es sind die Gezeiten der nächstgelegenen Station (Stormglass), und an Küsten mit Gezeiten siehst du auch den <strong>Koeffizienten</strong>, der wie in den offiziellen Tafeln aus den Gezeiten von Brest berechnet wird. Es sind Richtwerte: Sie ersetzen nicht die offiziellen Gezeitentafeln des Hafens für die Navigation.</p>
+<p>Vorhersagetage: <strong>Plus 4</strong> und <strong>Premium 8</strong> (Angeln, Wetter und Gezeiten). Mit Free siehst du, was jeder Bildschirm bietet und zu welchem Tarif er gehört.</p>
+</div>
+<div class="tarjeta">
+<h2 id="alertas">Bedingungsalarme</h2>
+<p>Sag Capturia, welche See, welches Wetter und welche Gezeit du an einem deiner Plätze suchst, und du bekommst eine Benachrichtigung, auch bei geschlossener App, sobald die Vorhersage passt. Du findest sie in der unteren Leiste &gt; Planen &gt; <strong>🔔 Meine Alarme</strong> und in jedem Platz mit Standort (Karte <strong>Bedingungsalarme</strong>). Sie gehören zu <strong>Premium</strong>: bis zu 3 gleichzeitig aktiv.</p>
+<ul>
+<li><strong>Bedingungen</strong> (wähle nur, was dir wichtig ist): Wellenhöhe und -periode, Richtung der Dünung, Himmel (klar oder bewölkt), Regen (keiner, wenig oder viel), maximaler Wind und Gezeit (steigend, fallend, Hoch- oder Niedrigwasser ±1 h). An Flüssen, Stauseen und Seen gibt es keine Meeresdaten.</li>
+<li><strong>Vorher und nachher</strong>: vor einem plötzlichen Druckwechsel (3, 4 oder 6 hPa in den nächsten 6 Stunden), nach einem Sturm (mehrere Tage mit hohen Wellen, die gestern oder vorgestern endeten) oder nach mehreren Regentagen.</li>
+<li><strong>Zeitfenster</strong> (optional), <strong>Mindestdauer</strong> am Stück und wie weit die Vorhersage geprüft wird: heute, bis morgen oder die nächsten 3 Tage.</li>
+</ul>
+<p>Wir prüfen die Vorhersage alle 6 Stunden und benachrichtigen dich nur einmal pro Alarm und Tag; tippst du auf die Benachrichtigung, siehst du das Zeitfenster, warum er eintritt und die Daten Stunde für Stunde. Jeder Alarm gilt 1 Monat: Ein paar Tage vorher erinnern wir dich daran, ihn mit einem Tipp zu <strong>verlängern</strong>. Du kannst ihn jederzeit pausieren; pausierte oder abgelaufene Alarme zählen nicht zum Limit. Für die Prüfung speichern wir Namen und Koordinaten des Platzes auf unserem Server; sie werden gelöscht, wenn du den Alarm löschst.</p>
+</div>
+<div class="tarjeta">
+<h2 id="jornada">Angeltag</h2>
+<p>Für unterwegs am Wasser: untere Leiste &gt; Planen &gt; <strong>🏁 Angeltag</strong>. Wähle den Angelplatz (bist du weniger als 300 m von einem entfernt, ist er schon ausgewählt) und, wenn du mit einem Capturia-Guide unterwegs bist, den Guide. Tippe dann auf <strong>Angeltag starten</strong>.</p>
+<ul>
+<li>Oben siehst du den Angelplatz (tippe darauf, um ihn zu wechseln, wenn du weiterziehst) und wie lange du schon angelst. Solange er läuft, zeigt Start den Hinweis „Angeltag läuft“.</li>
+<li><strong>Bedingungen jetzt</strong> (ab Plus): Lufttemperatur, Wind, Wellen und das nächste Hoch- oder Niedrigwasser. An Flüssen und Stauseen nur Luft und Wind.</li>
+<li><strong>Fang erfassen</strong> öffnet Neuer Fang mit dem Angelplatz und kehrt nach dem Speichern zum Angeltag zurück. Heutige Fänge, die du während eines laufenden Angeltags an anderer Stelle der App erfasst, werden ebenfalls darin gespeichert.</li>
+<li><strong>Schneidertag</strong> öffnet das Formular mit Angelplatz, Startzeit und bisherigen Stunden; <strong>Welcher Fisch?</strong> bestimmt eine Art anhand eines Fotos, und <strong>Schnellfoto</strong> macht das Foto und speichert es sofort als offenen Fang, den du später in Fänge in Ruhe vervollständigst.</li>
+<li><strong>Angeltag beenden</strong>: Du kannst eine Notiz hinzufügen. Hast du nichts erfasst, wird angeboten, ihn als Schneidertag einzutragen.</li>
+</ul>
+<p>Unter „Angeltag starten“ findest du deine <strong>früheren Angeltage</strong> (Datum, Angelplatz, Dauer und Fische); tippe auf einen, um ihn zu löschen, seine Fänge und Schneidertage bleiben erhalten. Angeltage werden auf deinem Handy gespeichert und mit deinem Backup hochgeladen. Warst du mit einem Guide unterwegs, zählt der Tag anonym in den Statistiken seines Profils.</p>
+</div>
+<div class="tarjeta">
+<h2 id="aprendiendo">Knoten und Angel-Ratgeber</h2>
+<p>Im Menü (☰) &gt; <strong>Lernen</strong>, für alle Tarife und offline:</p>
+<ul>
+<li><strong>🪢 Knoten</strong>: die gängigsten, nach Verwendung gruppiert (Haken anbinden, Schnüre verbinden, Schlaufen sowie Kunstköder und Plättchenhaken), jeder Schritt für Schritt gezeichnet. Die geflochtene Schnur ist blau, das Vorfach orange.</li>
+<li><strong>Angel-Ratgeber</strong>: Ausrüstung (Haken, Ruten, Rollen und Zubehör), Köder und Kunstköder (Naturköder, harte und weiche Kunstköder) und Vorbereitung (Vorhersagen richtig lesen). Sie wachsen nach und nach.</li>
+</ul>
+<p>Auf dem Startbildschirm bietet <strong>Lerne, Capturia zu nutzen</strong> außerdem bebilderte Anleitungen zu jedem Teil der App.</p>
+</div>
+<div class="tarjeta">
+<h2 id="equipamiento">Ausrüstung</h2>
+<p>In der unteren Leiste &gt; Mein Angeln fasst <strong>Meine Ausrüstung</strong> zusammen, was du zum Angeln mitnimmst: Köder und Kunstköder, Ruten, Rollen und Schnüre sowie Sonstiges.</p>
+<h3>Köder und Kunstköder</h3>
+<p>Hier führst du deinen eigenen Katalog aus Naturködern (Würmer, Sardine, Kalmar…) und Kunstködern (Gummiköder, Wobbler, Jigs…). Die Schaltfläche oben wechselt den Filter zwischen <strong>Alle</strong>, <strong>Kunstköder</strong> und <strong>Naturköder</strong>, und daneben legt <strong>+ Neu</strong> einen an:</p>
+<ul>
+<li>Wähle, ob es ein <strong>Kunstköder</strong> oder ein <strong>Naturköder</strong> ist (lässt sich später nicht ändern).</li>
+<li><strong>Name</strong> und <strong>Beschreibung</strong> (Farbe, Größe, Gewicht, wie du ihn einsetzt…).</li>
+<li>Bei einem Kunstköder sein <strong>Typ</strong> (Popper, Gummiköder, Blinker, Jig, Wobbler…), optional.</li>
+<li><strong>Foto</strong>, optional.</li>
+</ul>
+<p>Jede Karte zeigt Foto, Name, Beschreibung und in <strong>wie vielen Fängen</strong> du ihn verwendet hast. Wenn du einen Fang erfasst, wähle den Kunstköder und/oder Naturköder, mit dem du ihn gefangen hast (beides optional) – mit der Zeit siehst du, was am besten funktioniert. Löschst du einen bereits verwendeten Köder, werden deine Fänge nicht gelöscht: Sie haben ihn einfach nicht mehr.</p>
+<p>Limits: insgesamt 5 Köder im Free-Tarif, 100 im Plus-Tarif und unbegrenzt im Premium-Tarif.</p>
+<p><strong>Eigene Köder-Typen ★</strong> (ab dem Plus-Plan): Wenn dein Köder in keinen Typ passt, tippe in der Typauswahl auf <strong>+ Neu</strong> und lege deinen eigenen an (zum Beispiel „Tintenfischjig“). Mit <strong>Meine Köder-Typen</strong> benennst du sie um oder löschst sie; wenn du einen löschst, wechseln die Köder, die ihn nutzten, zu „Sonstiges“, das auch zu den Typen von Capturia gehört.</p>
+<p><strong>Köder von Handwerkern</strong>: Wenn dein Kunstköder ein Stück aus dem Katalog eines Capturia-Handwerkers ist, wähle es im Köderformular aus, dann ist er damit verknüpft. Der Handwerker sieht nur anonyme Statistiken der Fänge mit seinen Stücken.</p>
+<h3>🔧 Wartung von Ruten und Rollen</h3>
+<p>In jeder Rute und Rolle speichert die Karte <strong>Wartung</strong> den Verlauf: Datum, Werkstatt (eine Capturia-Werkstatt oder ein Name, den du eintippst), was gemacht wurde, Preis, Tage in der Werkstatt und wie lange die Garantie läuft. Mit <strong>An Wartung erinnern</strong> (alle 3, 6, 12 oder 24 Monate) meldet sich dein Handy, wenn es so weit ist. Das wird auf deinem Handy gespeichert und mit deinem Backup hochgeladen. Wählst du eine Capturia-Werkstatt, zählt deine Reparatur in ihren anonymen Statistiken, nie, wer du bist. Wenn du die Rute oder Rolle löschst, wird ihr Verlauf mitgelöscht.</p>
+</div>
+<div class="tarjeta">
+<h2 id="mis-documentos">Meine Dokumente</h2>
+<p>Speichere deinen Angelschein, deine Versicherung oder deine Erlaubnisse, um sie immer griffbereit zu haben, auch ohne Empfang. Du findest sie im Avatar-Menü (dein Foto, oben rechts) &gt; <strong>🪪 Meine Dokumente</strong>.</p>
+<ul>
+<li><strong>Art</strong> (Meeres-, Binnen- oder Verbandsangelschein, Versicherung, Gewässer-Erlaubnisschein, Bootspapiere, Bootsführerschein oder Sonstiges), Name, Nummer, Aussteller, Geltungsbereich, Ausstellungs- und Ablaufdatum, zugehöriger Platz, Notizen und bis zu 4 Fotos.</li>
+<li><strong>Ablauf</strong>: Jedes Dokument zeigt, ob es gültig ist, bald abläuft oder schon abgelaufen ist. Wir erinnern dich 30 Tage vorher, 7 Tage vorher und am Tag selbst, um 10:00 Uhr. Ist eine Erlaubnis für einen Platz abgelaufen, erinnern wir dich daran, wenn du dort einen Fang einträgst.</li>
+<li><strong>Sperre</strong>: Aktiviere „Zum Öffnen Fingerabdruck oder PIN verlangen“, dann werden beim Öffnen Fingerabdruck, Gesicht oder PIN deines Handys verlangt.</li>
+</ul>
+<p>Deine Dokumente und ihre Fotos werden <strong>nur auf diesem Handy</strong> gespeichert: Sie gehen nicht in die Cloud, sind nicht Teil der Sicherung und können nicht geteilt werden. Wenn du die App deinstallierst oder das Handy wechselst, gehen sie verloren. Limit: Free 2, Plus 10 und Premium unbegrenzt.</p>
+</div>
+<div class="tarjeta">
+<h2 id="meine-anmerkungen">Meine Anmerkungen</h2>
+<p>Dein Angel-Notizbuch: Schreib auf, was du dir merken willst (Montagen, Ideen, was dir ein anderer Angler erzählt hat, was du nächstes Mal ausprobieren willst…). Du findest es im Avatar-Menü (dein Foto, oben rechts) &gt; <strong>📝 Meine Anmerkungen</strong>, in jedem Tarif.</p>
+<ul>
+<li><strong>+ Neu</strong> legt eine Anmerkung mit optionalem Titel und Text an. Tippe auf eine, um sie zu sehen: Oben hast du Bearbeiten und Löschen.</li>
+<li>Hier erscheinen auch die <strong>Anmerkungen deiner Fänge</strong> (das Feld Anmerkungen im Formular), mit Art und Datum; aus der Anmerkung kannst du den Fang öffnen. Löschst du den Fang, wird seine Anmerkung mit gelöscht.</li>
+<li>Oben suchst du nach jedem beliebigen Wort und filterst zwischen <strong>Alle</strong>, <strong>Freie</strong> und <strong>Fänge</strong>.</li>
+</ul>
+<p>Anmerkungen sind <strong>immer privat</strong>: Deine Angelfreunde sehen sie nicht, sie werden nicht gesendet, landen nicht auf der Karte Öffentliche Fänge und erscheinen nicht beim Teilen. Sie werden auf deinem Handy gespeichert und, wenn du die Sicherung hast (ab Plus), auch in deiner Cloud-Kopie, sodass du sie auf einem neuen Handy zurückbekommst.</p>
+</div>
+<div class="tarjeta">
+<h2 id="companeros">Angelfreunde</h2>
+<p>Ab dem Premium-Tarif kannst du Angelfreunde hinzufügen (untere Leiste &gt; Community &gt; Meine Angelfreunde, Suche nach Benutzername) und ihnen über die Schaltfläche <strong>Senden</strong> in jedem Eintrag Fänge mit allen Infos (auch Wetter und Meer), Angelplätze, Arten und große Bisse schicken. Empfangen können sie Nutzer ab Plus.</p>
+<ul>
+<li><strong>Wenn dich jemand als Angelfreund hinzufügt</strong>, erhältst du sofort einen Hinweis (auch bei geöffneter App), mit der Option <strong>Auch hinzufügen</strong>, wenn dein Tarif es erlaubt.</li>
+<li><strong>Offene Anfragen</strong>: Ganz oben in Meine Angelfreunde hast du immer die Karte mit den Anfragen. Unter <strong>Erhalten</strong> stehen alle, die dich hinzugefügt haben und denen du noch nicht geantwortet hast: Nimm an (und füge sie, wenn dein Tarif es erlaubt, ebenfalls hinzu) oder lehne ab (du verschwindest aus ihrer Liste; das ist keine Sperre). Unter <strong>Gesendet</strong> stehen alle, die du hinzugefügt hast und die dich noch nicht angenommen haben; bis dahin erhalten sie nicht, was du sendest, und du kannst die Anfrage zurückziehen. In deiner Liste trägt, wer dich noch nicht angenommen hat, das Etikett ⏳ Ausstehend. Bist du nicht Premium, findest du erhaltene Anfragen unter Community &gt; Angelfreund-Anfragen.</li>
+<li><strong>Nach Gegend suchen</strong>: Tippe unter der Suche auf <strong>Nach Gegend suchen</strong>, wähle das Land und gib, wenn du willst, die Stadt ein. Es erscheinen die Angler dieser Gegend, die Meine Gegend ausgefüllt und „Für andere Benutzer sichtbar“ aktiviert haben. Füll deine aus, damit man dich auch findet.</li>
+<li><strong>Wenn du etwas empfängst</strong>, meldet sich die App beim Öffnen (oder sofort, wenn sie schon offen ist). Du kannst es speichern oder verwerfen. Wenn du diese Art oder diesen Angelplatz schon hast, wird deiner verwendet, statt ihn doppelt anzulegen.</li>
+<li><strong>Verstecke dich</strong> vor der öffentlichen Suche, indem du in Mein Profil (unten in der Karte „Meine Gegend“) „Für andere Benutzer sichtbar“ ausschaltest, wenn du Capturia nur als Angeltagebuch nutzen möchtest: Dann kann dich niemand finden, um dich hinzuzufügen.</li>
+<li><strong>Entfernen</strong> (X): Er ist nicht mehr dein Angelfreund.</li>
+<li><strong>Blockieren</strong> (Schloss, unter dem X): Er wird entfernt und kann dich außerdem nicht mehr hinzufügen oder dir etwas senden. Sendungen, die du noch nicht angenommen hast, werden storniert, und die Fänge und großen Bisse, die er schon von dir angenommen hat, werden beim nächsten Öffnen der App aus seiner Cloud und von seinem Handy gelöscht. Wenn dir jemand etwas schickt, das du nicht willst, kannst du ihn auch direkt im Hinweis blockieren und melden.</li>
+<li><strong>Entsperren</strong>: in der aufklappbaren Karte „Blockierte Benutzer“. Er wird nicht automatisch wieder dein Angelfreund, und was beim Blockieren gelöscht wurde, kommt nicht zurück.</li>
+</ul>
+<p><strong>Was ihr teilt</strong>: In Meine Angelfreunde hat jede Zeile ein Teilen-Symbol. Tippst du darauf, siehst du zwei Reiter: <strong>Du teilst</strong>, deine Fänge mit der Sichtbarkeit Angelfreunde oder Angelfreunde und öffentlich (alle deine Angelfreunde sehen sie), und <strong>Teilt mit dir</strong>, die, die dieser Angelfreund seinen Angelfreunden zeigt. Was ihr euch direkt gesendet habt, erscheint weiterhin, wenn du auf die Zeile tippst.</p>
+<h3>🌍 Öffentliches Profil</h3><p>Ab Plus kannst du dein <strong>öffentliches Profil</strong> anlegen, damit andere Angler dich kennenlernen: unter Community &gt; <strong>Mein öffentliches Profil</strong> (oder über das 🌍 der mittleren Taste). Es hat ein Hintergrundbild, deinen Avatar, dein Gebiet und seit wann du angelst, deine Angelarten, eine kurze Beschreibung, bis zu 3 hervorgehobene Fänge (veröffentlicht wird nur eine Kopie von Foto, Art und Gewicht; nie der Platz oder das Datum), deine Lieblingsart und -ausrüstung und deine Netzwerke. Wenn du willst, auch deine Zahlen (Fänge, Arten, Angeltage und bester Fang) und die Profis, denen du folgst, und du bekommst <strong>Abzeichen</strong> für deine Fänge. Du entscheidest, ob es <strong>nur deine Angelfreunde</strong> oder <strong>alle</strong> Nutzer ab Plus sehen, und kannst es jederzeit ausschalten. <strong>Mein Profil teilen</strong> erstellt eine Karte für soziale Netzwerke.</p><p>Hat jemand ein öffentliches Profil, das du sehen kannst, erscheint ein 🌍 neben seinem Namen in Meine Angelfreunde und in den Suchergebnissen. In seinem Profil kannst du ihn als Angelfreund hinzufügen, ihm eine Nachricht schicken, wenn ihr schon befreundet seid, ihn melden oder blockieren. Zahlen und Abzeichen stammen aus den in der Cloud gespeicherten Fängen.</p><h3>Nachrichten</h3>
+<p>Eine Nachricht ist ein einzelner Hinweis, ohne einen Chat zu öffnen: deine Telefonnummer (Kontaktkarte), ein kurzer Text oder ein Treffpunkt auf der Karte. Du findest sie in der unteren Leiste &gt; Community &gt; <strong>✉️ Nachrichten</strong>; ab Plus kannst du sie senden und empfangen. Dieselbe Nachricht kann an mehrere Angelfreunde gleichzeitig gehen (bis zu 5 mit Plus und bis zu 50 mit Premium) oder aus dem Chat an eine ganze Gruppe. Wenn du eine bekommst, kannst du antworten, anrufen, per WhatsApp schreiben, den Punkt auf der Karte öffnen oder sie entfernen. Unter <strong>Gesendete Nachrichten</strong> siehst du, wer sie gelesen hat. Ohne Verbindung bleibt die Nachricht ausstehend und wird automatisch gesendet, sobald du wieder online bist. Verwechsle sie nicht mit <strong>Meine Anmerkungen</strong>, persönlichen Notizen, die nur du siehst.</p>
+<h3>Gruppen</h3>
+<p>Gruppen sind Chats zwischen Anglern. Ab dem Plus-Tarif kannst du deine Gruppen sehen, öffentliche Gruppen <strong>suchen</strong> (nach Wasser filtern: Süß-, Salzwasser oder allgemein, und nach Gebiet) und beitreten, bis zu 2 öffentliche und 2 private gleichzeitig. Ab Premium kannst du <strong>Gruppen erstellen</strong> (bis zu 3 mit bis zu 50 Mitgliedern), öffentlich oder privat, und zuerst deine Angelfreunde und dann beliebige Nutzer per Nutzername einladen. Wer die Gruppe erstellt, kann den Chat moderieren und Nachrichten löschen. Im Chat geteilte Fänge, Plätze und Arten sehen nur Premium-Nutzer vollständig.</p>
+<h3>Angeltreffen</h3>
+<p>Ein Angeltreffen ist ein Angelplan mit Datum, Uhrzeit, Ort (oder deinem Standort) und einem Kommentar. Ab Premium erstellst du es in der unteren Leiste &gt; Community &gt; <strong>📍 Angeltreffen</strong> und lädst deine Angelfreunde ein; ab Plus kannst du Einladungen erhalten und mit <strong>Bin dabei</strong> oder <strong>Kann nicht</strong> antworten. In der Liste siehst du, wer kommt (✓), wer nicht (✕) und wer noch nicht geantwortet hat (?). Du kannst deine Antwort ändern, und der Organisator kann das Treffen absagen. Angeltreffen werden 3 Tage nach ihrem Datum automatisch gelöscht.</p>
+</div>
+<div class="tarjeta">
+<h2 id="profesionales">Profis</h2>
+<p>In der unteren Leiste &gt; <strong>Profis</strong> findest du das Verzeichnis der von Capturia geprüften Guides, Geschäfte für Speerfischen, Influencer, Reparaturwerkstätten, Handwerker und Angelgeschäfte. Jedes Profil zeigt, was der Profi veröffentlichen wollte: Kontakt, Öffnungszeiten und ob gerade geöffnet ist, Angebot, Sprachen und Netzwerke. <strong>Route</strong> öffnet seinen Google-Maps-Eintrag oder, wenn er keinen hat, sucht nach Name und Adresse.</p>
+<ul>
+<li><strong>🚤 Guides</strong>: Touren mit Dauer und Preis, was inklusive ist, Techniken und Arten, Saison, Niveau, ob für Kinder geeignet, Treffpunkt, Boot und wie man bucht. Das Abzeichen <strong>🛡️ Unterlagen von Capturia geprüft</strong> bedeutet, dass wir Qualifikation und Versicherung geprüft haben; es erscheint nur, solange die Versicherung gültig ist. Beim Starten eines Angeltags kannst du angeben, mit welchem Guide du unterwegs bist.</li><li><strong>🤿 Speerfischen</strong>: Fachgeschäfte für Speerfischen, mit demselben Profil wie ein Angelgeschäft (Öffnungszeiten, Leistungen, Marken…).</li>
+<li><strong>🔧 Reparaturen</strong>: was repariert wird, für welche Marken sie offizieller Kundendienst sind, Kostenvoranschlag, Dauer, Garantie, Versand, Richtpreise, Galerie und die Läden, in denen du deine Ausrüstung abgeben und abholen kannst.</li>
+<li><strong>🪝 Handwerker</strong>: Spezialgebiete, wie sie verkaufen (auf Bestellung, ab Lager, personalisiert, Versand) und ihr Katalog, den du mit deinen Kunstködern verknüpfen kannst.</li>
+<li><strong>📱 Influencer</strong>: ihre Netzwerke mit Followern, ihre Inhalte, ausgewählte Videos, Rabattcodes (zum Kopieren antippen) und ob sie mit Marken kooperieren. Das Abzeichen <strong>✔️ Follower von Capturia geprüft</strong> bedeutet, dass wir ihre Zahlen geprüft haben.</li>
+<li><strong>🏪 Angelgeschäfte</strong>: Öffnungszeiten, Betriebsferien, Leistungen (Lebendköder, Angelscheine, Schnur aufspulen…) und die Werkstätten, die sie als Abgabestelle nutzen.</li>
+</ul><p><strong>Filter</strong>: Bei Angelgeschäften und Speerfischen kannst du nach jetzt geöffnet, Onlineshop, Leistung, Angelart und Provinz filtern; bei Guides nach Angelart und Provinz.</p>
+<p><strong>Anonyme Statistiken</strong>: Im Profil eines Guides stehen Daten der Angeltage mit ihm, bei einer Werkstatt die dort erfassten Wartungen und bei einem Handwerker die Fänge mit seinen Stücken. Sie erscheinen nur mit Daten mehrerer verschiedener Personen und verraten nie, wer jemand ist.</p>
+<p><strong>Folgen</strong>: Mit der Taste <strong>Folgen</strong> in einem Profil bekommst du die Mitteilungen dieses Profis (höchstens 2 pro Woche): ein neues Video, ein Gewinnspiel, eine Tour… Er weiß nur, wie viele ihm folgen, nie wer. Du siehst sie, und entfolgst ihnen, unter Einstellungen &gt; Profis, denen du folgst.</p>
+<p><strong>Ausblenden</strong>: Wenn du einen Profi nicht sehen willst, öffne sein Profil und tippe auf <strong>Diesen Profi nicht anzeigen</strong>; du kannst auch eine ganze Art ausblenden. Rückgängig machst du das unter Einstellungen &gt; Ausgeblendete Profis.</p>
+<p><strong>Bist du Profi?</strong> Mit Premium kannst du dein Profil jeder Art im Avatar-Menü &gt; <strong>🔧 Mein Profi-Profil</strong> anlegen. Es bleibt ausstehend, bis wir es prüfen: Schreib uns über WhatsApp oder E-Mail mit den Tasten auf dem Bildschirm. Sobald es geprüft ist, erscheint in diesem Handbuch ein Abschnitt mit allem, was du als Profi tun kannst.</p>
+</div><div class="tarjeta solo-pro" hidden=""><h2 id="mi-ficha-profesional">🔧 Dein Profi-Profil</h2><p>Diesen Abschnitt siehst du nur in der App, weil dein Profi-Profil geprüft ist.</p><ul><li><strong>Änderungen</strong>: Was du in Mein Profi-Profil änderst, wird sofort veröffentlicht und danach von uns geprüft. Guides, Werkstätten, Handwerker und Influencer haben zusätzlich einen Bereich mit eigenen Angaben; interne Daten (Rechnung, Dokumente, Preise für Marken…) sehen nur du und das Capturia-Team.</li><li><strong>Route</strong>: Füge den <strong>Google-Maps-Link</strong> deines Geschäfts ein (in Google Maps dein Geschäft suchen, Teilen &gt; Link kopieren). Die Taste „Mein Geschäft in Google Maps suchen“ öffnet die Suche für dich. Ohne Link wird nach Name und Adresse gesucht.</li><li><strong>📱 Dein QR zum Verknüpfen von Kunden</strong>: In Mein Profi-Profil, unter dem Status, findest du deinen QR und deinen Code. Wer ihn scannt, landet mit deinem Code auf capturia.es und ist, wenn er sich damit registriert, mit dir verknüpft; nutzt er Capturia schon, kann er sich unter Mein Profil &gt; Profi, der dir Capturia empfohlen hat, verknüpfen. Tippe darauf für Vollbild oder teile ihn zum Drucken. Auf der Profilkarte siehst du, wie viele Nutzer über dich gekommen sind.</li><li><strong>Mein QR griffbereit</strong>: Füge die Verknüpfung <strong>📱 Mein QR</strong> zu deinem Startbildschirm (Einstellungen &gt; Startbildschirm anordnen) oder zur mittleren Taste (Einstellungen &gt; Mittlere Taste der Leiste) hinzu, um ihn mit zwei Tipps groß zu öffnen.</li><li><strong>Hinweise an deine Follower</strong>: In Mein Profi-Profil kannst du Hinweise an deine Follower senden (höchstens 2 pro Woche).</li><li><strong>Guides</strong>: Wir erinnern dich 30 und 7 Tage vor Ablauf deiner Versicherung und am Ablauftag.</li></ul></div>
+<div class="tarjeta">
+<h2 id="planes">Tarife</h2>
+<p>Capturia hat drei Tarife. Das sind ihre wichtigsten Grenzen:</p>
+<div class="tabla-scroll"><table>
+<tr><th>Tarif</th><th>Plätze und Arten</th><th>Fänge, Schneider und große Bisse</th><th>Fotos pro Fang</th><th>Cloud</th></tr>
+<tr><td>Free</td><td>je 5</td><td>je 10</td><td>1</td><td>Keine Cloud</td></tr>
+<tr><td>Plus</td><td>250 Plätze / 200 Arten</td><td>je 500</td><td>3</td><td>500 MB</td></tr>
+<tr><td>Premium</td><td>Unbegrenzt</td><td>Unbegrenzt</td><td>8 + Video</td><td>2 GB</td></tr>
+</table></div>
+<p><strong>Plus</strong> bietet zusätzlich die Sicherung, den offiziellen Katalog, Gruppen und Nachrichten, App-Hintergründe sowie 4 Tage Angel-, Wetter- und Gezeitenvorhersage. <strong>Premium</strong> bietet alles ohne Grenzen, Video, erweiterte Filter, Angelfreunde (Fänge, Plätze und Arten senden), Gruppen und Angeltreffen erstellen, erweiterte Statistiken, die Karte der öffentlichen Fänge, Bedingungsalarme, 8 Vorhersagetage, einen frei anordenbaren Startbildschirm und dein eigenes Hintergrundfoto.</p><p>Ab <strong>Plus</strong> hast du auch dein <strong>öffentliches Profil</strong>, und mit <strong>Premium</strong> wählst du die Verknüpfungen der <strong>mittleren Taste</strong> der Leiste.</p>
+<p><strong>Plus und Premium sind Abos</strong>, monatlich oder jährlich (jährlich ist günstiger). Hattest du noch nie ein Abo, ist der erste Monat eines Monatstarifs kostenlos (eine Testphase pro Person). Du bezahlst über dein Google-Play- oder App-Store-Konto; das Abo verlängert sich automatisch, wenn du es nicht mindestens 24 Stunden vor Ende des Zeitraums kündigst, und nach einer Kündigung behältst du deinen Tarif bis zum Ende des bezahlten Zeitraums. Du kannst direkt von Free zu Premium wechseln. Alles findest du im Avatar-Menü &gt; <strong>Abo und Tarif</strong>, wo du dein Abo auch verwalten oder kündigen und auf einem neuen Handy <strong>Käufe wiederherstellen</strong> kannst.</p>
+<p>Offline respektiert die App deinen Tarif bis zu dem Datum, an dem das Bezahlte oder Geschenkte endet (höchstens 30 Tage ohne Verbindung); sobald Netz da ist, entscheidet der Server.</p>
+</div>
+<div class="tarjeta">
+<h2 id="ajustes">Einstellungen</h2>
+<p>Über dein Avatar-Menü öffnest du die Einstellungen. Dort kannst du ändern:</p>
+<ul>
+<li><strong>Sprache</strong> und <strong>Design</strong> (hell oder dunkel) der App.</li>
+<li><strong>Farben anpassen</strong>: Farbe der Kopfzeile und der unteren Leiste, Symbole der Leiste in Weiß oder Schwarz (alle Tarife; im dunklen Modus werden sie automatisch weiß) und Farbe der Karten (ab Plus). „Originalfarben wiederherstellen“ stellt die Standardfarben wieder her.</li>
+<li><strong>App-Hintergrund</strong>: vorgefertigte Hintergründe oder eine Farbe (ab Plus) oder dein eigenes Foto aus Kamera oder Galerie (ab Premium). Die vorgefertigten Hintergründe stammen von Pixabay.</li>
+<li><strong>Obere Schaltflächen</strong>: was oben auf dem Startbildschirm erscheint (die heutige Prognose, Lerne, Capturia zu nutzen und Welcher Fisch ist das?).</li>
+<li><strong>Startbildschirm anordnen</strong> (Premium): welche Verknüpfungen auf dem Startbildschirm erscheinen und in welcher Reihenfolge; <strong>Zurücksetzen</strong> stellt das übliche Raster wieder her. Wird auf diesem Handy gespeichert.</li><li><strong>Mittlere Taste der Leiste</strong> (Premium): welche 5 Verknüpfungen erscheinen, wenn du die mittlere Taste antippst; Position 3 ist die große. „Wiederherstellen“ setzt die Standards zurück. Wird auf diesem Handy gespeichert.</li>
+<li><strong>Reihenfolge des Seitenmenüs</strong>: Ziehe die Bereiche des Seitenmenüs in die gewünschte Reihenfolge.</li>
+<li><strong>Aktionen auf den Karten</strong>: falls du in den Listen wieder Stift und Papierkorb oder die Symbole zum Senden und Teilen sehen möchtest.</li>
+<li><strong>Automatisches Hochladen</strong> in die Cloud (ab Plus). Wenn du es nicht aktivierst, kannst du deine Kopie von Hand über das Seitenmenü &gt; Sicherung oder über den Startbildschirm sichern und wiederherstellen.</li>
+<li><strong>Mein Angelgebiet</strong>: das Gebiet, nach dem die Mindestmaße angezeigt werden. Standardmäßig „Automatisch“, nach Land und Region, die du am Anfang gewählt hast. Es wird nur auf diesem Handy gespeichert.</li>
+<li><strong>Ausgeblendete Profis</strong>: welche Arten von Profis du siehst und die Profis, die du ausgeblendet hast, mit „Wieder anzeigen“.</li>
+<li><strong>Profis, denen du folgst</strong>: wem du folgst, mit „Nicht mehr folgen“.</li>
+</ul>
+<p><strong>Benachrichtigungen</strong>: Sie haben eine eigene Karte in den Einstellungen (zum Aufklappen antippen) mit einem <strong>Hauptschalter</strong> und darunter einem Schalter pro Hinweisart. Alles ist standardmäßig aktiviert. Dein Handy benachrichtigt dich auch bei geschlossener App, wenn <strong>deine beste Angelstunde beginnt</strong> (Tage mit 3★ oder mehr an deinem Hauptplatz der Prognose), und ab Plus, wenn dir ein Angelfreund etwas sendet (Fang, Platz, Art oder großer Biss), du eine private Nachricht oder ein Angeltreffen erhältst, dich jemand als Angelfreund hinzufügt oder in eine Gruppe einlädt, eine deiner Arten geprüft wird oder, mit Premium, einer deiner Alarme eintritt oder bald abläuft. Ab Plus wählst du, welche dieser Hinweise du erhalten möchtest; die Auswahl wird in deinem Konto gespeichert und gilt für alle deine Handys. <strong>Schaltest du den Hauptschalter aus, bekommst du keine Hinweise mehr</strong>, auch nicht den zur besten Stunde. Wenn du dich abmeldest, bekommt dieses Handy keine mehr. Die Ablauferinnerungen von Meine Dokumente kommen vom Handy selbst.</p>
+</div>
+<div class="tarjeta">
+<h2 id="acerca-de-capturia">Über Capturia</h2>
+<p>Im Avatar-Menü (dein Foto, oben rechts) &gt; 🧭 Über Capturia (oder über die Schaltfläche Über auf dem Startbildschirm) findest du die installierte Version, die Neuigkeiten, die Datenschutzerklärung, Quellen und Lizenzen sowie Möglichkeiten, uns zu schreiben, die App zu bewerten oder sie mit deinen Freunden zu teilen.</p>
+</div>
+<div class="tarjeta">
+<h2 id="preguntas-frecuentes">Häufige Fragen</h2>
+<p><strong>Gehen meine Daten verloren, wenn ich die App lösche oder das Handy wechsle?</strong> Nein, solange du eine Kopie in der Cloud hast: Deine Daten werden zuerst auf deinem Handy gespeichert und mit dem Backup auch in der Cloud. Melde dich auf einem neuen Handy an und verwende Angeldaten wiederherstellen (Seitenmenü &gt; Sicherung oder die Schaltfläche auf dem Startbildschirm).</p>
+<p><strong>Wenn ich einen Fang lösche, der schon in der Cloud ist, wird er dort auch gelöscht?</strong> Ja, wenn das Kästchen „Auch in der Cloud löschen“ beim Bestätigen aktiviert bleibt.</p>
+<p><strong>Kann ich Capturia ohne Verbindung nutzen?</strong> Ja, um deine Daten zu erfassen und anzusehen. Der Abgleich mit der Cloud (Uploads, Sicherungen und ausstehende Löschungen) erfolgt automatisch, sobald die Verbindung wieder da ist.</p>
+<p><strong>Was bedeutet das ✅ auf einem Foto?</strong> Dass das Foto beim Erfassen des Fangs mit der Kamera aus Capturia aufgenommen und nicht aus der Galerie hochgeladen wurde. Das ist kein absoluter Beweis, aber ein gutes Zeichen dafür, dass das Foto echt ist.</p>
+</div>
 </main>
 
 <footer>
